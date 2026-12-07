@@ -1,0 +1,16 @@
+{
+  "id": "./",
+  "name": "Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī (Juzuk 4) · al-Siyāsāt al-Da‘wiyyah al-Khārijiyyah",
+  "short_name": "Uṣūl al-Iftā’ J4",
+  "description": "Aplikasi Web Progresif (PWA) Dwibahasa Arab-Melayu bagi kitab Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī fī Naẓariyyāt Fiqh al-Da‘wah al-Islāmiyyah (Juzuk 4) karya Al-Syeikh Muḥammad Aḥmad al-Rāsyid raḥimahullāh — menghimpunkan 5 fasal teras dan penutup buku dalam polisi dakwah, jihad, perdamaian, pakatan luar dan fatwa siasah serta aplikasinya.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FCFBF7",
+  "theme_color": "#135D4B",
+  "lang": "ms",
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}

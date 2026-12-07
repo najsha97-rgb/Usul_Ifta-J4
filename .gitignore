@@ -1,0 +1,12 @@
+# Fasal 72: Kekalkan semua sumber kitab asal, imej halaman, dan draf induk (.docx/.pdf) di luar repositori Git awam!
+sumber_arab/
+*.docx
+*.pdf
+*.png
+!icons/*.png
+!images/*.png
+!docs/Ringkasan_*.docx
+!docs/SUMBANGAN_*.docx
+~$*.docx
+.DS_Store
+Thumbs.db

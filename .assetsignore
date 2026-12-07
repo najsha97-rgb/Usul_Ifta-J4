@@ -1,0 +1,7 @@
+# Sekat aset sumber persendirian daripada dimuat naik ke Cloudflare Assets (selaras Fasal 72)
+sumber_arab/
+*.pdf
+/*.docx
+~$*.docx
+.DS_Store
+Thumbs.db
