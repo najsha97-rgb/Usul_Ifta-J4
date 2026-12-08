@@ -908,7 +908,7 @@
             <div class="exec-umkn-callout">
               <div>
                 <strong>Sumbangan Utama kepada Ummah Fadhilah (UM), Kuasa Nasional (KN) &amp; Peradaban Baru Islam (PBI)</strong>
-                <span>Lihat pemetaan peranan Juzuk 4 melengkapkan Tetralogi Utama Syeikh al-Rāsyid menuju 100 Tahun Kedua.</span>
+                <span>Lihat pemetaan peranan Juzuk 4 melengkapkan Tetralogi Utama Syeikh al-Rashid menuju 100 Tahun Kedua.</span>
               </div>
               <button type="button" class="ctrl-btn primary" id="execOpenPeradabanBtn">${svgIcon('i-globe', 'ic ic-sm')} Terokai UM · KN · PBI</button>
             </div>
