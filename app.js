@@ -375,12 +375,15 @@
   function scrollToElementTop(el, behavior = 'smooth') {
     if (!el) return;
     const offset = getStickyHeaderOffset();
-    const y = window.scrollY + el.getBoundingClientRect().top - offset;
-    window.scrollTo({ top: Math.max(0, y), behavior });
+    const targetY = Math.max(0, window.scrollY + el.getBoundingClientRect().top - offset);
+    const resolved = Math.abs(targetY - window.scrollY) > 2200 ? 'instant' : behavior;
+    window.scrollTo({ top: targetY, behavior: resolved });
   }
 
   function scrollToReaderArticle(behavior = 'smooth') {
-    const target = $('#readerArticle') || $('#main-content');
+    const st = DATA.chapters[state.chIdx]?.subtopics[state.stIdx];
+    const subCard = (state.viewScope === 'chapter' && st) ? $(`.subtopic-card[data-sub-id="${st.id}"]`, $('#readerContent')) : null;
+    const target = subCard || $('#readerArticle') || $('#main-content');
     if (target) scrollToElementTop(target, behavior);
   }
 
@@ -391,7 +394,9 @@
   function goHomeToFrontpage() {
     if (state.focusMode) toggleFocusMode(false);
     if (state.heroCompact) applyHeroCompact(false);
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (state.activeTab !== 'reader') switchTab('reader');
+    const resolved = window.scrollY > 2200 ? 'instant' : 'smooth';
+    window.scrollTo({ top: 0, behavior: resolved });
   }
 
   function applyHeroCompact(compact) {
@@ -2775,15 +2780,18 @@
         [null, null], [null, null],
       ],
     },
+    { name: 'Surah al-Baqarah (25m) · Syeikh Mishary al-Afasy', type: 'audio', src: './audio/surah-al-baqarah-25m.mp3' },
   ];
 
   const musicBox = {
     ctx: null,
+    audioEl: null,
+    audioSrc: '',
     masterGain: null,
     playing: false,
     timer: null,
     step: 0,
-    trackIdx: Math.max(0, Math.min(2, parseInt(safeStorageGet(STORAGE_KEYS.musicTrack, '0'), 10) || 0)),
+    trackIdx: Math.max(0, Math.min(MUSIC_BOX_TRACKS.length - 1, parseInt(safeStorageGet(STORAGE_KEYS.musicTrack, '0'), 10) || 0)),
     volume: Math.max(0, Math.min(1, parseFloat(safeStorageGet(STORAGE_KEYS.musicVol, '0.38')) || 0.38)),
   };
 
@@ -2868,6 +2876,7 @@
   function tickMusicBox() {
     if (!musicBox.playing) return;
     const track = MUSIC_BOX_TRACKS[musicBox.trackIdx] || MUSIC_BOX_TRACKS[0];
+    if (track.type === 'audio' || !track.notes) return;
     const pair = track.notes[musicBox.step % track.notes.length];
     if (pair) {
       if (pair[0]) strikeMusicBoxNote(pair[0], 0.42);
@@ -2878,6 +2887,37 @@
   }
 
   function playMusicBox() {
+    window.clearTimeout(musicBox.timer);
+    if (musicBox.audioEl) {
+      musicBox.audioEl.pause();
+    }
+    const track = MUSIC_BOX_TRACKS[musicBox.trackIdx] || MUSIC_BOX_TRACKS[0];
+    if (track.type === 'audio' && track.src) {
+      if (!musicBox.audioEl) {
+        musicBox.audioEl = new Audio();
+        musicBox.audioEl.loop = true;
+        musicBox.audioEl.preload = 'none';
+      }
+      const targetSrc = track.src;
+      if (musicBox.audioSrc !== targetSrc) {
+        musicBox.audioEl.src = targetSrc;
+        musicBox.audioSrc = targetSrc;
+      }
+      musicBox.audioEl.volume = musicBox.volume;
+      musicBox.playing = true;
+      updateMusicBoxUI();
+      const p = musicBox.audioEl.play();
+      if (p && typeof p.catch === 'function') {
+        p.catch((err) => {
+          if (err && err.name === 'AbortError') return;
+          if (musicBox.audioSrc !== targetSrc) return;
+          musicBox.playing = false;
+          updateMusicBoxUI('Klik Mainkan untuk mula audio');
+        });
+      }
+      return;
+    }
+
     const ctx = ensureMusicAudio();
     if (!ctx) {
       updateMusicBoxUI('Audio tidak disokong pelayar ini');
@@ -2886,7 +2926,6 @@
     if (ctx.state === 'suspended') {
       ctx.resume().catch(() => {});
     }
-    window.clearTimeout(musicBox.timer);
     musicBox.playing = true;
     updateMusicBoxUI();
     tickMusicBox();
@@ -2894,6 +2933,9 @@
 
   function pauseMusicBox(customStatus = null) {
     window.clearTimeout(musicBox.timer);
+    if (musicBox.audioEl) {
+      musicBox.audioEl.pause();
+    }
     musicBox.playing = false;
     updateMusicBoxUI(customStatus);
   }
@@ -2911,13 +2953,11 @@
     });
 
     select?.addEventListener('change', (e) => {
-      musicBox.trackIdx = Math.max(0, Math.min(2, parseInt(e.target.value, 10) || 0));
+      musicBox.trackIdx = Math.max(0, Math.min(MUSIC_BOX_TRACKS.length - 1, parseInt(e.target.value, 10) || 0));
       safeStorageSet(STORAGE_KEYS.musicTrack, String(musicBox.trackIdx));
       musicBox.step = 0;
       if (musicBox.playing) {
-        window.clearTimeout(musicBox.timer);
-        updateMusicBoxUI();
-        tickMusicBox();
+        playMusicBox();
       } else {
         updateMusicBoxUI();
       }
@@ -2926,6 +2966,9 @@
     vol?.addEventListener('input', (e) => {
       musicBox.volume = Math.max(0, Math.min(1, parseInt(e.target.value, 10) / 100));
       safeStorageSet(STORAGE_KEYS.musicVol, String(musicBox.volume));
+      if (musicBox.audioEl) {
+        musicBox.audioEl.volume = musicBox.volume;
+      }
       if (musicBox.masterGain && musicBox.ctx) {
         musicBox.masterGain.gain.setTargetAtTime(musicBox.volume * 0.28, musicBox.ctx.currentTime, 0.04);
       }

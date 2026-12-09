@@ -1,4 +1,4 @@
-const CACHE_NAME = 'usul-ifta-juz4-v71';
+const CACHE_NAME = 'usul-ifta-juz4-v73';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -47,6 +47,7 @@ self.addEventListener('activate', (event) => {
 });
 
 self.addEventListener('fetch', (event) => {
+  if (event.request.headers.has('range') || /\.mp3(\?|$)/i.test(event.request.url)) return;
   if (event.request.method !== 'GET') return;
   event.respondWith(
     caches.match(event.request, { ignoreSearch: true }).then((cached) => {
