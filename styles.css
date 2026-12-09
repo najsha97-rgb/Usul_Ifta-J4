@@ -95,30 +95,30 @@
 
     /* Masjid Pekan Gurun Inspired Editorial Palette: Warm Ivory + Emerald-Teal + Honey Bronze-Gold */
     --bg-light: #fcfbf7;
-    --bg-dark: #0a1412;
+    --bg-dark: #040d0b;
     --surface-light: #ffffff;
-    --surface-dark: #101e1b;
+    --surface-dark: #091714;
     --surface-alt-light: #f4f1e8;
-    --surface-alt-dark: #162925;
+    --surface-alt-dark: #0e221e;
     --surface-elevated-light: #faf8f2;
-    --surface-elevated-dark: #13231f;
+    --surface-elevated-dark: #0b1c18;
 
-    --text-light: #11221e;
-    --text-dark: #e8efe9;
-    --text-muted-light: #263b36;
-    --text-muted-dark: #9db2aa;
+    --text-light: #02120e;
+    --text-dark: #ffffff;
+    --text-muted-light: #092c24;
+    --text-muted-dark: #d1fae5;
 
-    --primary-light: #135d4b;
-    --primary-dark: #34d399;
+    --primary-light: #033d30;
+    --primary-dark: #6ee7b7;
     --primary-contrast-light: #ffffff;
-    --primary-contrast-dark: #071913;
+    --primary-contrast-dark: #04120d;
     --primary-soft-light: #ecf5f2;
-    --primary-soft-dark: #123128;
+    --primary-soft-dark: #0f2c23;
 
-    --gold-light: #926226;
-    --gold-dark: #e8b85d;
-    --gold-bright-light: #b68028;
-    --gold-bright-dark: #f2c977;
+    --gold-light: #4a1c04;
+    --gold-dark: #fef08a;
+    --gold-bright-light: #78350f;
+    --gold-bright-dark: #fde047;
     --gold-pill-light: #f5cd82;
     --gold-pill-dark: #d9a441;
     --gold-soft-light: #fdf6e6;
@@ -138,18 +138,18 @@
     --btn-bg-dark: #13231f;
     --btn-border-light: #dfd8c8;
     --btn-border-dark: #233c35;
-    --btn-text-light: #172a26;
-    --btn-text-dark: #e6eee9;
+    --btn-text-light: #02120e;
+    --btn-text-dark: #ffffff;
     --btn-hover-bg-light: #f3efe4;
-    --btn-hover-bg-dark: #1a302a;
-    --btn-hover-border-light: #c5baa4;
+    --btn-hover-bg-dark: #142a24;
+    --btn-hover-border-light: #9e9179;
     --btn-hover-border-dark: #365a4f;
     --btn-active-bg-light: #e7e0cf;
-    --btn-active-bg-dark: #233f37;
-    --btn-active-border-light: #9e9179;
+    --btn-active-bg-dark: #1d3831;
+    --btn-active-border-light: #7c6f59;
     --btn-active-border-dark: #527d70;
-    --btn-active-text-light: #12211d;
-    --btn-active-text-dark: #f4f9f6;
+    --btn-active-text-light: #02120e;
+    --btn-active-text-dark: #ffffff;
 
     --bg: var(--bg-light);
     --surface: var(--surface-light);
