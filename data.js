@@ -6,7 +6,7 @@ window.USUL_IFTA_DATA = {
     "subtitle": "Bahagian Kelima: al-Siyāsāt al-Da‘wiyyah al-Khārijiyyah — Fasal 36 hingga Fasal 40 & Khatimah",
     "author": "Asy-Syeikh Muḥammad Aḥmad al-Rashid raḥimahullāh",
     "publisher": "Struktur Web-PWA Dwibahasa Arab-Melayu · Khidmat Ilmu Fiqh al-Da‘wah",
-    "credit": "Suntingan dan susunan web-WPA oleh: @Nagieb.SY",
+    "credit": "Suntingan dan susunan web-PWA oleh: @Nagieb.SY",
     "totalWords": 120801,
     "totalFootnotes": 555,
     "totalSubtopics": 150,

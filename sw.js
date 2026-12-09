@@ -1,4 +1,4 @@
-const CACHE_NAME = 'usul-ifta-juz4-v75-quiz5jenis';
+const CACHE_NAME = 'usul-ifta-juz4-v75-quiz5jenis-v2';
 const CORE_ASSETS = [
   './',
   './index.html',

@@ -839,7 +839,7 @@ ightarrow$ *pendukung*).
   3. **Bahan yang DIBENARKAN untuk Muat Turun dalam Web-PWA:**
      - **Ringkasan Eksklusif Buku** (`.docx` / `.pdf`): merangkumi Rumusan Eksekutif, Poster Infografik Visual, Ringkasan Subtopik Bab, Mutiara Kata Hikmah, dan Glosari Istilah Utama *(tanpa teks terjemahan penuh bab)*.
      - **Kertas Kajian / Pemetaan Sumbangan** (seperti Kertas Sumbangan *Ummah Fadhilah, 8 Tonggak Kuasa Nasional & Peradaban Baru Islam [PBI]*).
-  4. **Kredit Rasmi Web-PWA:** Setiap aplikasi Web-PWA siri ini hendaklah memaparkan kredit rasmi: **`Suntingan dan susunan web-WPA oleh: @Nagieb.SY`**.
+  4. **Kredit Rasmi Web-PWA:** Setiap aplikasi Web-PWA siri ini hendaklah memaparkan kredit rasmi: **`Suntingan dan susunan web-PWA oleh: @Nagieb.SY`**.
 
 ---
 
