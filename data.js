@@ -15298,7 +15298,8 @@ window.USUL_IFTA_DATA = {
         "Pewarisan takhta secara mutlak dalam keluarga pemerintah"
       ],
       "answer": 1,
-      "explain": "Rukun Pertama yang termaktub pada hlm. 7 ialah: memulakan pengislahan kehidupan dengan menyerahkan kuasa politik kepada seorang mukmin yang kuat lagi berpegang teguh kepada wahyu."
+      "explain": "Rukun Pertama yang termaktub pada hlm. 7 ialah: memulakan pengislahan kehidupan dengan menyerahkan kuasa politik kepada seorang mukmin yang kuat lagi berpegang teguh kepada wahyu.",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15311,7 +15312,8 @@ window.USUL_IFTA_DATA = {
         "Golongan ahli sastera pada zaman jahiliah"
       ],
       "answer": 1,
-      "explain": "Al-Qurṭubī menafsirkan al-rabbānī sebagai orang yang menghimpunkan ilmu pengetahuan dengan ketajaman pandangan siasah dalam mengislahkan urusan manusia (hlm. 9–10)."
+      "explain": "Al-Qurṭubī menafsirkan al-rabbānī sebagai orang yang menghimpunkan ilmu pengetahuan dengan ketajaman pandangan siasah dalam mengislahkan urusan manusia (hlm. 9–10).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15324,7 +15326,8 @@ window.USUL_IFTA_DATA = {
         "Al-Qāḍī Ibnu al-‘Arabī"
       ],
       "answer": 0,
-      "explain": "Dzū ‘Amr menasihati Jarīr bin ‘Abdillāh RA agar melantik pemimpin menerusi musyawarah, bukan dengan mata pedang yang melahirkan pemerintahan beraja zalim (hlm. 14)."
+      "explain": "Dzū ‘Amr menasihati Jarīr bin ‘Abdillāh RA agar melantik pemimpin menerusi musyawarah, bukan dengan mata pedang yang melahirkan pemerintahan beraja zalim (hlm. 14).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15337,7 +15340,8 @@ window.USUL_IFTA_DATA = {
         "Taqlīd al-muta’akhkhirīn"
       ],
       "answer": 1,
-      "explain": "Al-Mursyid al-Huḍaybī menegaskan prinsip «Du‘āt lā quḍāh» (pendakwah, bukan qāḍī) bahawa fokus dakwah ialah menafikan keabsahan sistem bukan syarak untuk membuka ruang perubahan, bukan memburu ketergelinciran lisan individu untuk mengkafirkannya (hlm. 17)."
+      "explain": "Al-Mursyid al-Huḍaybī menegaskan prinsip «Du‘āt lā quḍāh» (pendakwah, bukan qāḍī) bahawa fokus dakwah ialah menafikan keabsahan sistem bukan syarak untuk membuka ruang perubahan, bukan memburu ketergelinciran lisan individu untuk mengkafirkannya (hlm. 17).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15350,7 +15354,8 @@ window.USUL_IFTA_DATA = {
         "Beliau melarang para mujtahid membahaskan masalah amaliah"
       ],
       "answer": 1,
-      "explain": "Ibnu Taymiyyah menegaskan bahawa pembezaan antara usul dan furu‘ dalam soal keampunan kesilapan mujtahid ialah istilah baharu ahli kalam yang tiada pada zaman sahabat dan tabiin; kesilapan ijtihad tetap diampunkan dalam kedua-duanya (hlm. 25)."
+      "explain": "Ibnu Taymiyyah menegaskan bahawa pembezaan antara usul dan furu‘ dalam soal keampunan kesilapan mujtahid ialah istilah baharu ahli kalam yang tiada pada zaman sahabat dan tabiin; kesilapan ijtihad tetap diampunkan dalam kedua-duanya (hlm. 25).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15363,7 +15368,8 @@ window.USUL_IFTA_DATA = {
         "Mereka dianggap sebagai golongan mujtahid yang mendapat dua pahala"
       ],
       "answer": 0,
-      "explain": "Majoriti Ahli Sunnah menganggap Khawārij sebagai golongan fasik (dan ahl al-baghy apabila memberontak) yang diperangi kezalimannya sambil mengekalkan hukum Islam ke atas mereka atas dasar kewarakan dalam takfir (hlm. 29–30)."
+      "explain": "Majoriti Ahli Sunnah menganggap Khawārij sebagai golongan fasik (dan ahl al-baghy apabila memberontak) yang diperangi kezalimannya sambil mengekalkan hukum Islam ke atas mereka atas dasar kewarakan dalam takfir (hlm. 29–30).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15376,7 +15382,8 @@ window.USUL_IFTA_DATA = {
         "Kerana mereka menolak teori Kontrak Sosial sejak awal"
       ],
       "answer": 1,
-      "explain": "Berbeza dengan fuqaha seperti al-Māwardī dan Niẓām al-Mulk yang menjadi wazir dan negarawan kelas pertama, Plato, Aristotle, Hobbes, Locke, dan Rousseau tidak pernah memikul tanggungjawab pemerintahan sebenar (hlm. 33–34)."
+      "explain": "Berbeza dengan fuqaha seperti al-Māwardī dan Niẓām al-Mulk yang menjadi wazir dan negarawan kelas pertama, Plato, Aristotle, Hobbes, Locke, dan Rousseau tidak pernah memikul tanggungjawab pemerintahan sebenar (hlm. 33–34).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15389,7 +15396,8 @@ window.USUL_IFTA_DATA = {
         "Kerana gerakan dakwah dilarang sama sekali bergerak di Barat"
       ],
       "answer": 1,
-      "explain": "Di negara bermasyarakat majmuk seperti Sudan dan Malaysia, penduduk bukan Islam memiliki hak kewarganegaraan dan suara undi yang menentukan persamaan politik; justeru dakwah tersusun kepada mereka menutup pintu fitnah serta campur tangan musuh (hlm. 44)."
+      "explain": "Di negara bermasyarakat majmuk seperti Sudan dan Malaysia, penduduk bukan Islam memiliki hak kewarganegaraan dan suara undi yang menentukan persamaan politik; justeru dakwah tersusun kepada mereka menutup pintu fitnah serta campur tangan musuh (hlm. 44).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15402,7 +15410,8 @@ window.USUL_IFTA_DATA = {
         "Perjanjian antarabangsa, budaya Barat, dan undi parlimen"
       ],
       "answer": 1,
-      "explain": "Akhlak dalam Islam bersifat tetap kerana ditunjangi oleh baṣīrah fitrah dalaman, syariat yang memerintah secara qat‘i, serta akidah benar yang mengawal hawa nafsu daripada menyeleweng (hlm. 39)."
+      "explain": "Akhlak dalam Islam bersifat tetap kerana ditunjangi oleh baṣīrah fitrah dalaman, syariat yang memerintah secara qat‘i, serta akidah benar yang mengawal hawa nafsu daripada menyeleweng (hlm. 39).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15415,7 +15424,8 @@ window.USUL_IFTA_DATA = {
         "Hanya ahli falsafah Yunani yang layak mewarisi pengurusan negara"
       ],
       "answer": 1,
-      "explain": "Al-Fakhr al-Rāzī menerangkan bahawa apabila Nabi Muḥammad SAW diutuskan, cahaya kenabian (yang dahulu pada keturunan Ya‘qūb) dan cahaya kerajaan (keturunan ‘Īṣū) dipindahkan kepada Baginda dan kekal bagi pengikut Baginda hingga hari kiamat (hlm. 48–49)."
+      "explain": "Al-Fakhr al-Rāzī menerangkan bahawa apabila Nabi Muḥammad SAW diutuskan, cahaya kenabian (yang dahulu pada keturunan Ya‘qūb) dan cahaya kerajaan (keturunan ‘Īṣū) dipindahkan kepada Baginda dan kekal bagi pengikut Baginda hingga hari kiamat (hlm. 48–49).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15428,7 +15438,8 @@ window.USUL_IFTA_DATA = {
         "Kerana mereka terlebih dahulu memenangi pilihan raya umum"
       ],
       "answer": 1,
-      "explain": "Menurut Syeikh al-Rashid, dasar menuntut pengosongan laluan itu sahih menurut mantik syarak, tetapi kesilapan Ḥizb al-Taḥrīr ialah mengemukakannya ketika masih lemah lalu memancing tindak balas keras penguasa (hlm. 53)."
+      "explain": "Menurut Syeikh al-Rashid, dasar menuntut pengosongan laluan itu sahih menurut mantik syarak, tetapi kesilapan Ḥizb al-Taḥrīr ialah mengemukakannya ketika masih lemah lalu memancing tindak balas keras penguasa (hlm. 53).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15441,7 +15452,8 @@ window.USUL_IFTA_DATA = {
         "Tidak perlu mempedulikan kesan fitnah atau pertumpahan darah"
       ],
       "answer": 1,
-      "explain": "Al-Juwaynī memutuskan haram mendahulukan al-mafḍūl jika masih mampu melantik al-fāḍil; namun apabila al-mafḍūl sudah memiliki dukungan kekuatan pengikut dan mencabarnya membawa fitnah, wajib menjaga kesatuan dan maslahat umat (hlm. 54–55)."
+      "explain": "Al-Juwaynī memutuskan haram mendahulukan al-mafḍūl jika masih mampu melantik al-fāḍil; namun apabila al-mafḍūl sudah memiliki dukungan kekuatan pengikut dan mencabarnya membawa fitnah, wajib menjaga kesatuan dan maslahat umat (hlm. 54–55).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15454,7 +15466,8 @@ window.USUL_IFTA_DATA = {
         "Disahkan oleh badan antarabangsa bukan Islam"
       ],
       "answer": 1,
-      "explain": "Al-Juwaynī menegaskan bahawa meskipun tidak disyaratkan ijmak seluruh umat, pelantikan tidak sah dengan akad rahsia tanpa pengaruh; ia mesti didukung oleh *syawkah* dan *mana‘ah* agar tujuan kepimpinan iaitu terhasilnya ketaatan dapat dicapai (hlm. 63)."
+      "explain": "Al-Juwaynī menegaskan bahawa meskipun tidak disyaratkan ijmak seluruh umat, pelantikan tidak sah dengan akad rahsia tanpa pengaruh; ia mesti didukung oleh *syawkah* dan *mana‘ah* agar tujuan kepimpinan iaitu terhasilnya ketaatan dapat dicapai (hlm. 63).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15467,7 +15480,8 @@ window.USUL_IFTA_DATA = {
         "Kedua-duanya sebenarnya merujuk kepada larangan bermesyuarat"
       ],
       "answer": 1,
-      "explain": "Dr. Zaydān menjelaskan kepada Syeikh al-Rashid bahawa gerakan dakwah memerlukan ketangkasan pemimpin menghadapi tekanan semasa, manakala dalam daulah Islam penguasa tidak tertekan dari luar dan mengurus masyarakat berlapis, menjadikan syura mengikat jauh lebih sesuai (hlm. 67)."
+      "explain": "Dr. Zaydān menjelaskan kepada Syeikh al-Rashid bahawa gerakan dakwah memerlukan ketangkasan pemimpin menghadapi tekanan semasa, manakala dalam daulah Islam penguasa tidak tertekan dari luar dan mengurus masyarakat berlapis, menjadikan syura mengikat jauh lebih sesuai (hlm. 67).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15480,7 +15494,8 @@ window.USUL_IFTA_DATA = {
         "Kenyataan rasmi kesatuan buruh Eropah"
       ],
       "answer": 0,
-      "explain": "Sekitar tiga puluh tahun sebelum penulisan buku ini, Syeikh al-Rashid menelaah fatwa Ibnu Taymiyyah dalam *Majmū‘ Fatāwā* tentang kewajipan kekal mengurangkan kejahatan agar tempat tidak diisi oleh orang zalim, lalu mengqiaskan penyertaan dakwah ke atasnya (hlm. 68)."
+      "explain": "Sekitar tiga puluh tahun sebelum penulisan buku ini, Syeikh al-Rashid menelaah fatwa Ibnu Taymiyyah dalam *Majmū‘ Fatāwā* tentang kewajipan kekal mengurangkan kejahatan agar tempat tidak diisi oleh orang zalim, lalu mengqiaskan penyertaan dakwah ke atasnya (hlm. 68).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15493,7 +15508,8 @@ window.USUL_IFTA_DATA = {
         "Memulaukan seluruh masyarakat awam tanpa terkecuali"
       ],
       "answer": 1,
-      "explain": "Imam al-Ghazālī menggariskan empat bahaya bagi pengunjung istana penguasa zalim: terpesona kemewahan (*talaffut*), membisu mengampu (*mudāhanah*), memuji secara dusta (*buht*/*takalluf*), dan tamak dunia (*suḥt*) (hlm. 77)."
+      "explain": "Imam al-Ghazālī menggariskan empat bahaya bagi pengunjung istana penguasa zalim: terpesona kemewahan (*talaffut*), membisu mengampu (*mudāhanah*), memuji secara dusta (*buht*/*takalluf*), dan tamak dunia (*suḥt*) (hlm. 77).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15506,7 +15522,8 @@ window.USUL_IFTA_DATA = {
         "Beliau melarang pendakwah menggunakan sebarang dalil rasional"
       ],
       "answer": 1,
-      "explain": "Seruan *qawl layyin* dalam Surah Ṭāhā adalah permulaan dakwah; namun apabila penguasa zalim terus degil menolak hujah nyata dan bersandar kepada kuasa asing, Nabi Mūsā AS sendiri mengisytiharkan kehancurannya (hlm. 88)."
+      "explain": "Seruan *qawl layyin* dalam Surah Ṭāhā adalah permulaan dakwah; namun apabila penguasa zalim terus degil menolak hujah nyata dan bersandar kepada kuasa asing, Nabi Mūsā AS sendiri mengisytiharkan kehancurannya (hlm. 88).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15519,7 +15536,8 @@ window.USUL_IFTA_DATA = {
         "Kerana hasil minyak hanya milik penguasa wilayah sempit selama-lamanya"
       ],
       "answer": 0,
-      "explain": "Syeikh al-Qaraḍāwī menerangkan bahawa umat Islam bersolidariti tanpa mengenal sempadan wilayah ciptaan, maksud 'imam' ialah kepimpinan daulah bersatu, dan kadar *khums* (20%) diqiaskan kepada kewajipan zakat *rikāz* (hlm. 89–90)."
+      "explain": "Syeikh al-Qaraḍāwī menerangkan bahawa umat Islam bersolidariti tanpa mengenal sempadan wilayah ciptaan, maksud 'imam' ialah kepimpinan daulah bersatu, dan kadar *khums* (20%) diqiaskan kepada kewajipan zakat *rikāz* (hlm. 89–90).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15532,7 +15550,8 @@ window.USUL_IFTA_DATA = {
         "Hak Allah SWT langsung tidak perlu diingatkan kepada masyarakat"
       ],
       "answer": 1,
-      "explain": "Menurut Syeikh al-Rashid, kepimpinan umat tidak datang percuma melainkan kepada siapa yang memikul derita golongan lemah dan membela hak terampas pada fasa dakwah matang (hlm. 94–95)."
+      "explain": "Menurut Syeikh al-Rashid, kepimpinan umat tidak datang percuma melainkan kepada siapa yang memikul derita golongan lemah dan membela hak terampas pada fasa dakwah matang (hlm. 94–95).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15545,7 +15564,8 @@ window.USUL_IFTA_DATA = {
         "Kerana al-Qāḍī Ibnu al-‘Arabī mengharamkan semua bentuk pertahanan diri"
       ],
       "answer": 0,
-      "explain": "Beliau berlepas diri daripada penghalalan darah atas kesalahan seperti *ṭunbūr* atau arak, namun mempertahankan prinsip asalnya menentang gerombolan bersenjata penceroboh umat apabila penguasa lemah (hlm. 99–100)."
+      "explain": "Beliau berlepas diri daripada penghalalan darah atas kesalahan seperti *ṭunbūr* atau arak, namun mempertahankan prinsip asalnya menentang gerombolan bersenjata penceroboh umat apabila penguasa lemah (hlm. 99–100).",
+      "part": "p1"
     },
     {
       "chapterGroup": "f36",
@@ -15558,7 +15578,8 @@ window.USUL_IFTA_DATA = {
         "Syariat Islam boleh digantikan oleh pendapat ahli falsafah mengikut peredaran zaman"
       ],
       "answer": 1,
-      "explain": "Al-Juwaynī menegaskan pewarisan pasca-Khulafā’ al-Rāsyidīn tiada sandaran qat‘i, dan sesiapa yang membenarkan bunuh dalam *ta‘zīr* atau mengikut sangkaan akal melampaui syariat seumpama menjadikan adat Kisra sebagai asas agama (hlm. 105–107)."
+      "explain": "Al-Juwaynī menegaskan pewarisan pasca-Khulafā’ al-Rāsyidīn tiada sandaran qat‘i, dan sesiapa yang membenarkan bunuh dalam *ta‘zīr* atau mengikut sangkaan akal melampaui syariat seumpama menjadikan adat Kisra sebagai asas agama (hlm. 105–107).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15571,7 +15592,8 @@ window.USUL_IFTA_DATA = {
         "Hanya ahli politik sekular yang layak mengeluarkan fatwa perubahan"
       ],
       "answer": 1,
-      "explain": "Syeikh al-Rashid menegaskan penilaian nisbi antara mudarat kekalnya penzalim dengan risiko perubahan tidak boleh dibuat oleh seorang faqih tunggal, sebaliknya mesti menerusi fatwa kolektif ulama (hlm. 109–110)."
+      "explain": "Syeikh al-Rashid menegaskan penilaian nisbi antara mudarat kekalnya penzalim dengan risiko perubahan tidak boleh dibuat oleh seorang faqih tunggal, sebaliknya mesti menerusi fatwa kolektif ulama (hlm. 109–110).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15584,7 +15606,8 @@ window.USUL_IFTA_DATA = {
         "Hukum imamah sudah ditetapkan secara qat‘i tanpa sebarang ruang ijtihad"
       ],
       "answer": 0,
-      "explain": "Menurut al-Juwaynī, kefasikan yang berulang menjatuhkan kepercayaan kepada agama dan meracuni hati umat; Syeikh al-Rashid menegaskan jika al-Juwaynī hidup menyaksikan media dan kurikulum sekular hari ini pasti beliau memutuskannya secara qat‘i (hlm. 113)."
+      "explain": "Menurut al-Juwaynī, kefasikan yang berulang menjatuhkan kepercayaan kepada agama dan meracuni hati umat; Syeikh al-Rashid menegaskan jika al-Juwaynī hidup menyaksikan media dan kurikulum sekular hari ini pasti beliau memutuskannya secara qat‘i (hlm. 113).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15597,7 +15620,8 @@ window.USUL_IFTA_DATA = {
         "Kerana kemungkaran hanya terbatas kepada zina dan minum arak sahaja"
       ],
       "answer": 1,
-      "explain": "Al-Qaraḍāwī mengemukakan dua sebab: keluasan syariat dalam seluruh dasar negara serta kewajipan *amar ma‘rūf nahy munkar* dan penolakan terhadap kezaliman dalaman seperti memalsukan pilihan raya dan penyeksaan tahanan (hlm. 118–119)."
+      "explain": "Al-Qaraḍāwī mengemukakan dua sebab: keluasan syariat dalam seluruh dasar negara serta kewajipan *amar ma‘rūf nahy munkar* dan penolakan terhadap kezaliman dalaman seperti memalsukan pilihan raya dan penyeksaan tahanan (hlm. 118–119).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15610,7 +15634,8 @@ window.USUL_IFTA_DATA = {
         "Kedua-duanya bermaksud menjauhkan politik daripada agama"
       ],
       "answer": 1,
-      "explain": "Syeikh Mannā‘ al-Qaṭṭān menjelaskan bahawa kefahaman Islam syumul mesti dipegang untuk pengajian dan kesedaran, manakala pelan tindakan bergerak beransur-ansur daripada *tawjīh*, *tarbiah*, dan *i‘dād* hingga mencapai *tamakkun* (hlm. 125–126)."
+      "explain": "Syeikh Mannā‘ al-Qaṭṭān menjelaskan bahawa kefahaman Islam syumul mesti dipegang untuk pengajian dan kesedaran, manakala pelan tindakan bergerak beransur-ansur daripada *tawjīh*, *tarbiah*, dan *i‘dād* hingga mencapai *tamakkun* (hlm. 125–126).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15623,7 +15648,8 @@ window.USUL_IFTA_DATA = {
         "Dengan menolak semua bentuk ketaatan dalam negara Islam"
       ],
       "answer": 0,
-      "explain": "Al-Juwaynī menegaskan sekiranya ketaatan rakyat gugur dan kewibawaan pemerintah terputus seperti imam tertawan tanpa harapan bebas, wajib melantik pemimpin ditaati—sambil mendorong Niẓām al-Mulk bangkit memikul amanah tersebut (hlm. 130–131)."
+      "explain": "Al-Juwaynī menegaskan sekiranya ketaatan rakyat gugur dan kewibawaan pemerintah terputus seperti imam tertawan tanpa harapan bebas, wajib melantik pemimpin ditaati—sambil mendorong Niẓām al-Mulk bangkit memikul amanah tersebut (hlm. 130–131).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15636,7 +15662,8 @@ window.USUL_IFTA_DATA = {
         "Perang Malādzkird membuktikan kesucian sempurna tanpa sebarang kecacatan pentadbiran"
       ],
       "answer": 1,
-      "explain": "Menurut al-Juwaynī, tiada zaman bebas mutlak daripada kotoran; selagi teras agama, keadilan, dan benteng menghadapi musuh terpelihara—seperti Alp Arslan menumbangkan Qarmāṭiyyah dan di Malādzkird—kekurangan kecil dimaafkan (hlm. 132–135)."
+      "explain": "Menurut al-Juwaynī, tiada zaman bebas mutlak daripada kotoran; selagi teras agama, keadilan, dan benteng menghadapi musuh terpelihara—seperti Alp Arslan menumbangkan Qarmāṭiyyah dan di Malādzkird—kekurangan kecil dimaafkan (hlm. 132–135).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15649,7 +15676,8 @@ window.USUL_IFTA_DATA = {
         "Membubarkan semua aktiviti politik di peringkat masyarakat"
       ],
       "answer": 1,
-      "explain": "Pada `36.1` (hlm. 5), pengarang menegaskan jiwa manusia mudah cenderung menyeleweng melainkan jiwa yang tunduk kepada iman dan syariat—justeru titik mula pengislahan politik ialah kepimpinan mukmin yang kuat dan berautoriti."
+      "explain": "Pada `36.1` (hlm. 5), pengarang menegaskan jiwa manusia mudah cenderung menyeleweng melainkan jiwa yang tunduk kepada iman dan syariat—justeru titik mula pengislahan politik ialah kepimpinan mukmin yang kuat dan berautoriti.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15662,7 +15690,8 @@ window.USUL_IFTA_DATA = {
         "Kerana rakyat awam tidak berhak memberi nasihat kepada pemimpin"
       ],
       "answer": 1,
-      "explain": "Dalam `36.2`, nukilan Ibnu al-‘Arabī dan al-Qurṭubī membuktikan neraca Islam mewajibkan peletakan kuasa di tangan pemimpin beriman untuk menegakkan keadilan serta melaksanakan syariat."
+      "explain": "Dalam `36.2`, nukilan Ibnu al-‘Arabī dan al-Qurṭubī membuktikan neraca Islam mewajibkan peletakan kuasa di tangan pemimpin beriman untuk menegakkan keadilan serta melaksanakan syariat.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15675,7 +15704,8 @@ window.USUL_IFTA_DATA = {
         "Berdiam diri sepenuhnya terhadap kemungkaran penguasa"
       ],
       "answer": 0,
-      "explain": "Dalam `36.4`, Syeikh al-Rashid menekankan bahawa regim zalim mengekalkan kuasa melalui kejahilan dan media terarah; justeru media Islam menjadi pintu masuk utama pengislahan politik."
+      "explain": "Dalam `36.4`, Syeikh al-Rashid menekankan bahawa regim zalim mengekalkan kuasa melalui kejahilan dan media terarah; justeru media Islam menjadi pintu masuk utama pengislahan politik.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15688,7 +15718,8 @@ window.USUL_IFTA_DATA = {
         "Mengharamkan segala bentuk pilihan raya moden"
       ],
       "answer": 1,
-      "explain": "Pada `36.5` (#7), pengarang menetapkan tuntutan terhadap kebebasan (*ṭalab al-ḥurriyyah*) menerusi kajian ilmiah, perundangan, sastera, dan seni simbolik sebagai Rukun Ketiga teori politik Islam."
+      "explain": "Pada `36.5` (#7), pengarang menetapkan tuntutan terhadap kebebasan (*ṭalab al-ḥurriyyah*) menerusi kajian ilmiah, perundangan, sastera, dan seni simbolik sebagai Rukun Ketiga teori politik Islam.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15701,7 +15732,8 @@ window.USUL_IFTA_DATA = {
         "Hanya hakim mahkamah sivil tertakluk kepada hukum tersebut"
       ],
       "answer": 1,
-      "explain": "Dalam `36.6`, pengarang membezakan antara *istiḥlāl* (menganggap halal berhukum dengan selain hukum Allah) sebagai kufur besar dengan pelanggaran kes terpencil oleh pemerintah yang tetap mengimani kewajipan hukum Allah sebagai dosa besar."
+      "explain": "Dalam `36.6`, pengarang membezakan antara *istiḥlāl* (menganggap halal berhukum dengan selain hukum Allah) sebagai kufur besar dengan pelanggaran kes terpencil oleh pemerintah yang tetap mengimani kewajipan hukum Allah sebagai dosa besar.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15714,7 +15746,8 @@ window.USUL_IFTA_DATA = {
         "Memeriksa akidah setiap orang awam sebelum memberi salam"
       ],
       "answer": 1,
-      "explain": "Prinsip Ketujuh dalam `36.10` melarang penurunan lafaz majaz (seperti *«membunuh Muslim adalah kufur»*) kepada kufur akidah secara khusus tanpa menepati syarat dan ketiadaan *mawāni‘*."
+      "explain": "Prinsip Ketujuh dalam `36.10` melarang penurunan lafaz majaz (seperti *«membunuh Muslim adalah kufur»*) kepada kufur akidah secara khusus tanpa menepati syarat dan ketiadaan *mawāni‘*.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15727,7 +15760,8 @@ window.USUL_IFTA_DATA = {
         "Mengasingkan diri daripada seluruh masyarakat awam"
       ],
       "answer": 1,
-      "explain": "Dalam `36.11`, berpandukan pandangan al-‘Izz bin ‘Abd al-Salām dan ulama hadis, umat Islam wajib diterima berdasarkan zahir keislaman tanpa menguji-uji cabang halus akidah secara melampau."
+      "explain": "Dalam `36.11`, berpandukan pandangan al-‘Izz bin ‘Abd al-Salām dan ulama hadis, umat Islam wajib diterima berdasarkan zahir keislaman tanpa menguji-uji cabang halus akidah secara melampau.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15740,7 +15774,8 @@ window.USUL_IFTA_DATA = {
         "Mewujudkan parti tunggal seumur hidup tanpa pemantauan"
       ],
       "answer": 1,
-      "explain": "Rukun Kelapan (`36.17`) menetapkan tiga kewajipan besar negara Islam: dakwah kepada agama Allah, pengislahan masyarakat (*targhīb* dan ketegasan kuasa), serta jihad menyeluruh."
+      "explain": "Rukun Kelapan (`36.17`) menetapkan tiga kewajipan besar negara Islam: dakwah kepada agama Allah, pengislahan masyarakat (*targhīb* dan ketegasan kuasa), serta jihad menyeluruh.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15753,7 +15788,8 @@ window.USUL_IFTA_DATA = {
         "Hanya dibenarkan jika semua menteri lain berstatus mujtahid mutlak"
       ],
       "answer": 1,
-      "explain": "Dalam `36.32–36.34`, pengarang mengharuskan penyertaan bersyarat berdasarkan fatwa Ibnu Taymiyyah tentang Nabi Yūsuf AS dan Najāsyī serta fiqh *muwāzanāt*."
+      "explain": "Dalam `36.32–36.34`, pengarang mengharuskan penyertaan bersyarat berdasarkan fatwa Ibnu Taymiyyah tentang Nabi Yūsuf AS dan Najāsyī serta fiqh *muwāzanāt*.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15766,7 +15802,8 @@ window.USUL_IFTA_DATA = {
         "Menumpukan usaha politik kepada perebutan jawatan semata-mata"
       ],
       "answer": 0,
-      "explain": "Rukun 20 dan 21 (`36.40–36.41`) menuntut pembahagian adil hasil kekayaan minyak untuk rakyat serta dasar reformasi sosial membanteras rasuah."
+      "explain": "Rukun 20 dan 21 (`36.40–36.41`) menuntut pembahagian adil hasil kekayaan minyak untuk rakyat serta dasar reformasi sosial membanteras rasuah.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15779,7 +15816,8 @@ window.USUL_IFTA_DATA = {
         "Pembinaan ekonomi ummah dan tarbiyah kader"
       ],
       "answer": 1,
-      "explain": "Dalam `36.50`, pengarang menolak keras dua jalan rosak dalam tradisi politik: pewarisan takhta mutlak tanpa syura (`Rukun 27`) dan pertumpahan darah haram (`Rukun 28`)."
+      "explain": "Dalam `36.50`, pengarang menolak keras dua jalan rosak dalam tradisi politik: pewarisan takhta mutlak tanpa syura (`Rukun 27`) dan pertumpahan darah haram (`Rukun 28`).",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15792,7 +15830,8 @@ window.USUL_IFTA_DATA = {
         "Sebagai bukti bahawa pemimpin wajib maksum tanpa sebarang kesalahan"
       ],
       "answer": 1,
-      "explain": "Dalam `36.62–36.63`, al-Juwaynī menggesa Niẓām al-Mulk memikul amanah menggantikan kepimpinan lemah supaya maslahat umat tidak runtuh."
+      "explain": "Dalam `36.62–36.63`, al-Juwaynī menggesa Niẓām al-Mulk memikul amanah menggantikan kepimpinan lemah supaya maslahat umat tidak runtuh.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f36",
@@ -15805,7 +15844,8 @@ window.USUL_IFTA_DATA = {
         "Menutup semua dialog bersama masyarakat umum"
       ],
       "answer": 1,
-      "explain": "Al-Tilmisānī dan al-Qaraḍāwī (`36.60–36.61`) mengingatkan agar gerakan tidak terburu-buru dan mematuhi *al-tadarruj* serta kebijaksanaan masa."
+      "explain": "Al-Tilmisānī dan al-Qaraḍāwī (`36.60–36.61`) mengingatkan agar gerakan tidak terburu-buru dan mematuhi *al-tadarruj* serta kebijaksanaan masa.",
+      "part": "p2"
     },
     {
       "chapterGroup": "f37",
@@ -16846,6 +16886,578 @@ window.USUL_IFTA_DATA = {
       ],
       "answer": 1,
       "explain": "Pada penutup K.9 (hlm. 343), Syeikh al-Rashid merakamkan wasiat menyentuh jiwa: «Aku telah menghadiahkanmu ilmu... maka hadiahkanlah aku istighfar, sangka baik, dan doa di belakang solat fardumu»."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p1",
+      "subRef": "36.9 & 36.17",
+      "type": "multi",
+      "q": "Pilih SEMUA tanggungjawab negara Islam serta disiplin ahli fikir politik menurut Rukun Kelapan dan Prinsip Kelima dalam Fasal 36 (Bahagian A):",
+      "options": [
+        "Menjalankan dakwah ke agama Allah ke seluruh alam",
+        "Mengislahkan umat menerusi galakan kebaikan serta ketegasan kuasa",
+        "Menjalankan jihad mengikut kandungan syarak yang sah",
+        "Mengharuskan golongan mukhallaṭ mengabaikan langkah cermat tanpa perlu berwaspada"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "Rukun Kelapan (`36.17`) membebankan daulah Islam dengan tiga kewajipan besar iaitu dakwah, pengislahan umat, dan jihad, manakala Prinsip Kelima (`36.9`) mewajibkan langkah cermat berganda ke atas golongan *mukhallaṭ*."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p1",
+      "subRef": "36.6–36.25",
+      "type": "match",
+      "q": "Padankan istilah atau tokoh dalam Fasal 36 (Bahagian A) dengan huraian syaraknya yang tepat:",
+      "pairs": [
+        {
+          "prompt": "Golongan *mukhallaṭ* (`36.9`)",
+          "match": "Pelaku yang mencampuradukkan amal soleh dengan keburukan hingga hampir kepada kekufuran"
+        },
+        {
+          "prompt": "Rukun Kelapan Daulah Islam (`36.17`)",
+          "match": "Tiga kewajipan asasi: dakwah, pengislahan umat, dan jihad"
+        },
+        {
+          "prompt": "*Kufr dūna kufr* (`36.6`)",
+          "match": "Kufur amali atau maksiat besar yang tidak mengeluarkan pelakunya daripada agama Islam"
+        },
+        {
+          "prompt": "Imam al-Juwaynī dalam *al-Ghiyāthī* (`36.25`)",
+          "match": "Menggariskan syarat kekuatan serta keupayaan sebelum mengambil tindakan perubahan politik"
+        }
+      ],
+      "explain": "Padanan ini merangkum konsep disiplin takfir dan asas politik dalam Fasal 36 Bahagian A."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p1",
+      "subRef": "36.1–36.25",
+      "type": "tf",
+      "q": "Tandakan BETUL atau SALAH bagi setiap pernyataan berikut berdasarkan Fasal 36 (Bahagian A):",
+      "items": [
+        {
+          "statement": "Pengislahan kehidupan politik menurut pembuka Fasal 36 bermula daripada mukmin yang kuat, berautoriti, dan memimpin.",
+          "answer": true
+        },
+        {
+          "statement": "Kesilapan mujtahid yang ikhlas berijtihad dihukum sebagai dosa besar yang tidak diampunkan.",
+          "answer": false
+        },
+        {
+          "statement": "Dalam realiti penguasa sekular yang berdegil mengekalkan kezaliman, medan dakwah sering berdepan pertembungan politik.",
+          "answer": true
+        },
+        {
+          "statement": "Seseorang dianggap kafir akbar secara automatik hanya kerana melakukan satu maksiat amali walaupun masih beriktikad Islam.",
+          "answer": false
+        }
+      ],
+      "explain": "Kesilapan mujtahid diampunkan (`36.9`), maksiat amali termasuk *kufr dūna kufr* (`36.6`), manakala pengislahan bermula dengan kader mukmin yang berautoriti (`36.1`)."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p1",
+      "subRef": "36.9 & 36.17",
+      "type": "fill",
+      "q": "Lengkapkan prinsip politik Islam dalam Fasal 36 (Bahagian A) dengan memilih jawapan tepat:",
+      "template": "Menurut Fasal 36, golongan yang mencampuradukkan amal baik dan buruk sehingga hampir kepada kekufuran dikenali sebagai {0}, manakala **Rukun Kelapan** menetapkan tiga kewajipan negara Islam iaitu dakwah, pengislahan umat, dan {1}.",
+      "blanks": [
+        {
+          "options": [
+            "bughāh",
+            "mukhallaṭ",
+            "taḥāluf"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "taqlīd",
+            "hijrah songsang",
+            "jihad"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "Rujukan `36.9` membahaskan *mukhallaṭ* dan `36.17` merincikan tiga kewajipan asasi daulah Islam."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p2",
+      "subRef": "36.33, 36.41 & 36.57",
+      "type": "multi",
+      "q": "Pilih SEMUA pendirian fiqh siasah dakwah yang dihuraikan dalam Fasal 36 (Bahagian B):",
+      "options": [
+        "Majoriti fuqaha dakwah kontemporari termasuk al-Qaraḍāwī dan al-Ahdal mengharuskan penyertaan bersyarat dalam pemerintahan demi maslahah",
+        "Rukun Kedua Puluh Satu mewajibkan tuntutan reformasi sosial serta pencegahan rasuah pentadbiran dan keruntuhan moral",
+        "Pertarungan menentang penguasa zalim membenarkan pendakwah melupakan terus isu keruntuhan akhlak masyarakat",
+        "Al-Qaraḍāwī menyifatkan bicara al-Quran tentang Firaun, Hāmān, dan Qārūn membangkitkan pengingkaran terhadap kemungkaran politik besar"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Fasal 36 Bahagian B merangkum keharusan bersyarat penyertaan pemerintahan (`36.33`), reformasi sosial/anti-rasuah (`36.41`), dan kupasan kemungkaran politik dalam *Min Fiqh al-Dawlah* (`36.57`)."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p2",
+      "subRef": "36.33–36.64",
+      "type": "match",
+      "q": "Padankan tokoh atau prinsip dalam Fasal 36 (Bahagian B) dengan gagasan yang dikemukakan:",
+      "pairs": [
+        {
+          "prompt": "Rukun Kedua Puluh Satu (`36.41`)",
+          "match": "Dasar reformasi sosial, pencegahan rasuah pentadbiran, dan membendung keruntuhan moral"
+        },
+        {
+          "prompt": "Kebijaksanaan vs sifat waswas (`36.49`)",
+          "match": "Wajib berhati-hati dan tidak melulu tanpa tunduk kepada sifat pengecut atau berlebihan mengutamakan keselesaan"
+        },
+        {
+          "prompt": "al-Qaraḍāwī & al-Ahdal (`36.33`)",
+          "match": "Mengharuskan penyertaan pemerintahan serta dialog bersyarat demi membuka laluan dakwah"
+        },
+        {
+          "prompt": "Al-Juwaynī dalam *al-Ghiyāthī* (`36.54`)",
+          "match": "Menilai keabsahan tindakan terhadap pemerintah fasik berasaskan kemampuan dan neraca maslahat umat"
+        }
+      ],
+      "explain": "Padanan ini menyimpulkan asas fiqh penyertaan politik, anti-rasuah, dan keseimbangan langkah dalam Fasal 36 Bahagian B."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p2",
+      "subRef": "36.33–36.57",
+      "type": "tf",
+      "q": "Tandakan BETUL atau SALAH bagi setiap pernyataan berikut berdasarkan Fasal 36 (Bahagian B):",
+      "items": [
+        {
+          "statement": "Sifat berhati-hati (*ḥadhar*) tidak wajar bertukar menjadi waswas melampau atau sikap mementingkan keselesaan hingga melumpuhkan dakwah.",
+          "answer": true
+        },
+        {
+          "statement": "Semua fuqaha dakwah kontemporari mengharamkan secara mutlak sebarang bentuk penyertaan pilihan raya atau pemerintahan.",
+          "answer": false
+        },
+        {
+          "statement": "Pencegahan rasuah pentadbiran tergolong dalam Rukun Kedua Puluh Satu pemikiran politik Islam.",
+          "answer": true
+        },
+        {
+          "statement": "Kisah Firaun, Hāmān, dan Qārūn dalam al-Quran tidak mempunyai sebarang petunjuk terhadap politik pemerintahan.",
+          "answer": false
+        }
+      ],
+      "explain": "Bahagian B Fasal 36 membezakan kewaspadaan daripada waswas pengecut (`36.49`) serta mengangkat fatwa penyertaan bersyarat (`36.33`) dan pencegahan rasuah (`36.41`)."
+    },
+    {
+      "chapterGroup": "f36",
+      "part": "p2",
+      "subRef": "36.41 & 36.49",
+      "type": "fill",
+      "q": "Lengkapkan kupasan Fasal 36 (Bahagian B) dengan memilih pilihan jawapan tepat:",
+      "template": "Dalam **Rukun Kedua Puluh Satu**, gerakan dakwah dituntut memperjuangkan reformasi sosial dan membanteras {0} pentadbiran, sambil membezakan antara langkah kebijaksanaan dengan sifat {1} yang berpunca daripada terlalu mengutamakan keselesaan.",
+      "blanks": [
+        {
+          "options": [
+            "rasuah",
+            "muwāda‘ah",
+            "ta’awwul"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "iqtiḥām",
+            "waswas",
+            "tafwīḍ"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "Rujuk `36.41` (pencegahan rasuah) dan `36.49` (membezakan kebijaksanaan daripada waswas)."
+    },
+    {
+      "chapterGroup": "f37",
+      "subRef": "37.7, 37.13 & 37.19",
+      "type": "multi",
+      "q": "Pilih SEMUA rukun dan prinsip fiqh jihad serta peperangan menurut Fasal 37:",
+      "options": [
+        "Takwil (*al-ta’awwul*) dan keizinan syarak menggugurkan tanggungan ganti rugi (*al-ḍamān*) dalam konteks tertentu",
+        "Jihad pada zaman moden beralih watak menjadi jihad defensif (*jihād difā‘ī*) demi mempertahankan bumi dan hak umat Islam",
+        "Persiapan jihad mewajibkan penguasaan prestasi tamadun menyeluruh (*adā’ ḥaḍārī syumūlī*) serta kecerdikan politik",
+        "Pertempuran wajib dilancarkan sekalipun jelas tiada jangkaan kemenangan mahupun kesan kemudaratan terhadap musuh"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "Fasal 37 merumuskan kaedah gugurnya *ḍamān* dengan takwil (`37.7`), watak *jihād difā‘ī* (`37.13`), dan persiapan *adā’ ḥaḍārī syumūlī* (`37.19`), manakala `37.28` mensyaratkan jangkaan hasil/nikāyah."
+    },
+    {
+      "chapterGroup": "f37",
+      "subRef": "37.1–37.28",
+      "type": "match",
+      "q": "Padankan istilah atau rukun fiqh jihad dalam Fasal 37 dengan maksudnya yang tepat:",
+      "pairs": [
+        {
+          "prompt": "*Al-bāghī* (`37.1`)",
+          "match": "Penderhaka yang keluar menentang pemerintahan mukmin yang sah"
+        },
+        {
+          "prompt": "Rukun Ketujuh (`37.7`)",
+          "match": "Takwil dan keizinan syarak menggugurkan tanggungan ganti rugi (*al-ḍamān*)"
+        },
+        {
+          "prompt": "*Jihād difā‘ī* (`37.13`)",
+          "match": "Watak utama jihad kontemporari untuk mempertahankan agama, bumi Islam, dan hak umat"
+        },
+        {
+          "prompt": "Syarat menyahut pertempuran (`37.28`)",
+          "match": "Jangkaan kuat kemenangan atau terhasilnya *nikāyah* (kemudaratan besar ke atas musuh)"
+        }
+      ],
+      "explain": "Keempat-empat padanan ini ialah tonggak Teori Umum Jihad & Peperangan dalam Fasal 37."
+    },
+    {
+      "chapterGroup": "f37",
+      "subRef": "37.10–37.25",
+      "type": "tf",
+      "q": "Tandakan BETUL atau SALAH bagi setiap pernyataan berikut berdasarkan Fasal 37:",
+      "items": [
+        {
+          "statement": "Rukun Kesepuluh menetapkan jihad mempertahankan agama dan bumi Islam boleh menempati kedudukan *farḍu ‘ayn* atau *farḍu kifāyah* mengikut keadaan.",
+          "answer": true
+        },
+        {
+          "statement": "Konflik Islam–Yahudi di sekitar Palestin disamakan hukumnya dengan pertikaian sempadan biasa tanpa keutamaan.",
+          "answer": false
+        },
+        {
+          "statement": "Rukun Kelima Belas mengharuskan berjihad bersama pemerintah zalim sekiranya dia benar-benar bersungguh-sungguh melawan musuh demi maslahat umat.",
+          "answer": true
+        },
+        {
+          "statement": "Keputusan kehakiman oleh hakim dalam wilayah *bughāh* yang adil hukumnya terbatal secara mutlak dalam semua keadaan.",
+          "answer": false
+        }
+      ],
+      "explain": "Lihat Rukun 10 (`37.10`), status khusus Palestin (`37.16`), Rukun 15 (`37.25`), dan keabsahan keputusan kehakiman (`37.7`)."
+    },
+    {
+      "chapterGroup": "f37",
+      "subRef": "37.7 & 37.19",
+      "type": "fill",
+      "q": "Lengkapkan kaedah fiqh peperangan dan persiapan jihad dalam Fasal 37:",
+      "template": "Menurut **Rukun Ketujuh**, wujudnya takwil dan keizinan syarak menggugurkan tanggungan ganti rugi atau {0}, manakala **Rukun Kedua Belas** mewajibkan sokongan prestasi tamadun menyeluruh (*adā’ ḥaḍārī syumūlī*) serta kecerdikan {1}.",
+      "blanks": [
+        {
+          "options": [
+            "al-hijrah",
+            "al-muwāda‘ah",
+            "al-ḍamān"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "politik",
+            "perdagangan",
+            "puisi"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "Fasal 37 (`37.7` & `37.19`) menggabungkan kaedah *gugurnya al-ḍamān* dengan tuntutan prestasi tamadun dan kebijaksanaan politik."
+    },
+    {
+      "chapterGroup": "f38",
+      "subRef": "38.4, 38.10 & 38.19",
+      "type": "multi",
+      "q": "Pilih SEMUA hukum dan kaedah strategi dalam *Teori Umum Gencatan Senjata & Perdamaian* (Fasal 38):",
+      "options": [
+        "Imam al-Awzā‘ī dan al-Syaybānī mengharuskan perdamaian dengan pampasan harta apabila wujud desakan darurat fitnah",
+        "Hijrah songsang (*al-hijrah al-mu‘ākisah*) dari negara Islam ke negara bukan Islam tanpa keperluan syarie dibincangkan kritis dalam Rukun Kelima",
+        "Zina dan riba di *Dār al-Ḥarb* menjadi halal apabila berada di luar wilayah kekuasaan Islam",
+        "Rukun Kesebelas melarang pembatalan perjanjian damai (*muwāda‘ah*) kecuali sesudah memaklumkannya secara adil (*nabdh*)"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Fasal 38 membenarkan perjanjian bersyarat harta saat darurat (`38.4`), melarang pembatalan khianat (*akhfarū*, `38.19`), dan menegasakan pengharaman zina dan riba tetap kekal di *Dār al-Kufr* (`38.13`)."
+    },
+    {
+      "chapterGroup": "f38",
+      "subRef": "38.4–38.22",
+      "type": "match",
+      "q": "Padankan konsep atau tokoh dalam Fasal 38 dengan kedudukan hukum atau maknanya yang tepat:",
+      "pairs": [
+        {
+          "prompt": "Lafaz *akhfarū* (`38.19`)",
+          "match": "Membatalkan atau mengkhianati jaminan perjanjian gencatan senjata"
+        },
+        {
+          "prompt": "Rukun Kelapan (`38.13`)",
+          "match": "Pengharaman zina dan riba tetap berkuat kuasa di *Dār al-Kufr* sama seperti di *Dār al-Islām*"
+        },
+        {
+          "prompt": "Rukun Keenam Belas (`38.22`)",
+          "match": "Keharusan mengadakan perjanjian damai (*muwāda‘ah*) dengan golongan *bughāh* Muslim"
+        },
+        {
+          "prompt": "Analisis ‘Abd al-Ḥamīd al-Ṣā’igh (`38.16`)",
+          "match": "Kebergantungan membeli produk kepenggunaan daripada musuh menguatkan penguasaan ekonomi mereka"
+        }
+      ],
+      "explain": "Padanan ini menyaring empat hukum teras dalam Fasal 38 mengenai muwāda‘ah, ekonomi, dan akhlak antarabangsa."
+    },
+    {
+      "chapterGroup": "f38",
+      "subRef": "38.7–38.22",
+      "type": "tf",
+      "q": "Tandakan BETUL atau SALAH bagi setiap pernyataan berikut berdasarkan Fasal 38:",
+      "items": [
+        {
+          "statement": "Mengadakan gencatan senjata ketika umat lemah serta memecahkan pakatan musuh ialah strategi politik yang diiktiraf syarak.",
+          "answer": true
+        },
+        {
+          "statement": "Seorang Muslim harus berlemah lembut dan membalas budi baik seorang bukan Islam yang berlaku ihsan kepadanya.",
+          "answer": true
+        },
+        {
+          "statement": "Kaum Muslimin dibenarkan membatalkan perjanjian gencatan senjata secara mengejut tanpa pemberitahuan apabila merasa sudah cukup kuat.",
+          "answer": false
+        },
+        {
+          "statement": "Perjanjian damai (*muwāda‘ah*) dilarang sama sekali daripada dimeterai bersama golongan *bughāh* dalam kalangan umat Islam.",
+          "answer": false
+        }
+      ],
+      "explain": "Lihat strategi gencatan (`38.1`), neraca ihsan (`38.7`), larangan pengkhianatan janji (`38.19`), dan keharusan *muwāda‘ah* dengan *bughāh* (`38.22`)."
+    },
+    {
+      "chapterGroup": "f38",
+      "subRef": "38.10 & 38.19",
+      "type": "fill",
+      "q": "Lengkapkan istilah fiqh antarabangsa dan perjanjian damai dalam Fasal 38:",
+      "template": "Dalam perbahasan fiqh Barat, perpindahan menetap dari bumi Islam ke negara bukan Islam tanpa alasan syarak digelar {0}, manakala dalam bahasa Arab perbuatan mengkhianati jaminan perjanjian damai disebut {1}.",
+      "blanks": [
+        {
+          "options": [
+            "al-istifāḍah",
+            "al-hijrah al-mu‘ākisah",
+            "al-iqtiḥām"
+          ],
+          "answer": 1
+        },
+        {
+          "options": [
+            "khafarū",
+            "bāya‘ū",
+            "akhfarū"
+          ],
+          "answer": 2
+        }
+      ],
+      "explain": "Rujuk `38.10` (*al-hijrah al-mu‘ākisah* / hijrah songsang) dan `38.19` (perbezaan *khafarū* vs *akhfarū*)."
+    },
+    {
+      "chapterGroup": "f39",
+      "subRef": "39.1, 39.7 & 39.15",
+      "type": "multi",
+      "q": "Pilih SEMUA kaedah fiqh pakatan (*al-Taḥāluf*) dan *al-Isti‘ānah* dalam Fasal 39:",
+      "options": [
+        "Perjanjian pakatan (*al-ḥilf*) merangkumi dua sisi: meminta bantuan (*al-isti‘ānah*) dan memberi bantuan (*al-i‘ānah*)",
+        "Berpakat sesama negara atau jemaah Islam untuk menolak penindasan pihak luar boleh mencapai darjat wajib",
+        "Riwayat pakatan ketenteraan dengan Yahudi Madinah yang hanya diriwayatkan secara bersendirian oleh Ibnu Isḥāq dinilai lemah sebagai hujah mutlak",
+        "Dalam sebarang pakatan, kuasa Islam tidak perlu mengambil kira dominasi atau kebolehpercayaan pihak bersekutu"
+      ],
+      "answers": [
+        0,
+        1,
+        2
+      ],
+      "explain": "Fasal 39 mengimbangi fiqh *isti‘ānah* dan *i‘ānah* (`39.1`–`39.5`), kewajipan pakatan sesama Muslim (`39.7`), dan kritikan sanad riwayat Ibnu Isḥāq (`39.11`)."
+    },
+    {
+      "chapterGroup": "f39",
+      "subRef": "39.3–39.19",
+      "type": "match",
+      "q": "Padankan konsep atau duluan sirah dalam Fasal 39 dengan analisis fiqhnya yang tepat:",
+      "pairs": [
+        {
+          "prompt": "Syarat terpenting *isti‘ānah* (`39.3`)",
+          "match": "Kuasa Islam kekal dominan dan pihak luar yang membantu benar-benar dipercayai"
+        },
+        {
+          "prompt": "Qiyas *Ḥilf al-Fuḍūl* (`39.7`)",
+          "match": "Asas keharusan pakatan yang menegakkan keadilan serta nilai akhlak mulia"
+        },
+        {
+          "prompt": "Seruan kepada golongan sekular (`39.17`)",
+          "match": "Menggesa mereka mempertahankan kedaulatan tanah air menurut petunjuk zahir al-Quran"
+        },
+        {
+          "prompt": "Individu ikhlas dalam parti lain (`39.19`)",
+          "match": "Menyelamatkan mereka daripada tekanan atau kekeliruan melalui pergaulan dan dakwah hikmah"
+        }
+      ],
+      "explain": "Padanan ini menyimpulkan asas strategik *fiqh al-taḥāluf* dalam Fasal 39."
+    },
+    {
+      "chapterGroup": "f39",
+      "subRef": "39.3–39.17",
+      "type": "tf",
+      "q": "Tandakan BETUL atau SALAH bagi setiap pernyataan berikut berdasarkan Fasal 39:",
+      "items": [
+        {
+          "statement": "Penerapan fiqh *taḥāluf* dalam konteks semasa bersifat nisbi dan terikat dengan lapan syarat yang ketat.",
+          "answer": true
+        },
+        {
+          "statement": "Syeikh al-Qaraḍāwī dan Dr. Munīr al-Ghaḍbān mengharuskan pakatan bersyarat apabila wujud maslahat nyata bagi dakwah.",
+          "answer": true
+        },
+        {
+          "statement": "Membantu pihak bukan Islam menumpahkan darah sesama umat Islam adalah halal selagi dibayar pampasan.",
+          "answer": false
+        },
+        {
+          "statement": "Pendakwah dilarang sama sekali bergaul untuk menyelamatkan individu soleh yang tersilap menyertai parti lain.",
+          "answer": false
+        }
+      ],
+      "explain": "Lihat lapan syarat *taḥāluf* (`39.13`), pandangan al-Qaraḍāwī (`39.15`), batas bantuan (`39.5`), dan penyelamatan insan ikhlas (`39.19`)."
+    },
+    {
+      "chapterGroup": "f39",
+      "subRef": "39.3 & 39.7",
+      "type": "fill",
+      "q": "Lengkapkan istilah utama dalam *Teori Umum Pakatan & Bantuan Luar* (Fasal 39):",
+      "template": "Dalam fiqh pakatan, meminta pertolongan pihak luar disebut {0} yang mensyaratkan kuasa Islam kekal dominan, manakala pakatan menegakkan keadilan bersama pihak luar diqiyaskan kepada perjanjian jahiliah yang dipuji Nabi SAW iaitu {1}.",
+      "blanks": [
+        {
+          "options": [
+            "al-isti‘ānah",
+            "al-muwāda‘ah",
+            "al-istidrāj"
+          ],
+          "answer": 0
+        },
+        {
+          "options": [
+            "Ṣulḥ al-Ḥudaybiyyah",
+            "Ḥilf al-Fuḍūl",
+            "Bay‘ah al-‘Aqabah"
+          ],
+          "answer": 1
+        }
+      ],
+      "explain": "Rujuk `39.3` (syarat *al-isti‘ānah*) dan `39.7` (qiyas *Ḥilf al-Fuḍūl*)."
+    },
+    {
+      "chapterGroup": "f40k",
+      "subRef": "40.1–40.4 & K.8",
+      "type": "multi",
+      "q": "Pilih SEMUA fatwa pengarang dalam Fasal 40 dan gagasan kolektif dalam Khatimah:",
+      "options": [
+        "Fatwa Pertama (1994) membetulkan pendirian yang menolak perdamaian mutlak yang menggadaikan hak dengan Israel",
+        "Fatwa Ketiga (2002) menjelaskan kewajipan penyertaan Muslim dalam pilihan raya parlimen di negara bukan Islam berasaskan neraca maslahat-mafsadah",
+        "Khatimah (`K.2`) menegaskan maqasid syariah wajar dijadikan pengganti langsung yang membatalkan nas syarak yang qat‘i",
+        "Khatimah (`K.8`) menyeru ijtihad dakwah dijalankan secara kolektif menerusi majlis (*majma‘*) fiqh dakwah yang bebas secara ilmiah"
+      ],
+      "answers": [
+        0,
+        1,
+        3
+      ],
+      "explain": "Fasal 40 menghimpunkan fatwa kontekstual (`40.1`–`40.4`), manakala Khatimah menolak penyalahgunaan maqasid sebagai pengganti nas (`K.2`) dan menggesa penubuhan *Majma‘ Fiqh al-Da‘wah* (`K.8`)."
+    },
+    {
+      "chapterGroup": "f40k",
+      "subRef": "40.1–K.8",
+      "type": "match",
+      "q": "Padankan fatwa Fasal 40 atau seruan Khatimah berikut dengan tarikh atau inti patinya yang tepat:",
+      "pairs": [
+        {
+          "prompt": "Fatwa Kedua (1990 M)",
+          "match": "Penjelasan hukum syarak berhubung pencerobohan Iraq ke atas Kuwait"
+        },
+        {
+          "prompt": "Fatwa Ketiga (6 Mei 2002)",
+          "match": "Penyertaan Muslim dalam pilihan raya parlimen negara bukan Islam berteraskan maslahat"
+        },
+        {
+          "prompt": "Prinsip Usul Khatimah (`K.2`)",
+          "match": "Menolak kecenderungan menjadikan maqasid sebagai pengganti nas syarak"
+        },
+        {
+          "prompt": "Gagasan *Majma‘ Fiqh al-Da‘wah* (`K.8`)",
+          "match": "Ijtihad kolektif menangani isu baharu (*al-nawāzil*) dengan kebebasan ilmiah"
+        }
+      ],
+      "explain": "Padanan ini merangkum aplikasi fatwa siasah Fasal 40 dan wasiat penutup ensiklopedia dalam Khatimah."
+    },
+    {
+      "chapterGroup": "f40k",
+      "subRef": "40.4–K.9",
+      "type": "tf",
+      "q": "Tandakan BETUL atau SALAH bagi setiap pernyataan berikut berdasarkan Fasal 40 dan Khatimah:",
+      "items": [
+        {
+          "statement": "Fatwa Keempat (1992 M) menangani situasi kebangkitan generasi dakwah baharu di Iraq selepas pembekuan amal pada 1971.",
+          "answer": true
+        },
+        {
+          "statement": "Ensiklopedia *Iḥyā’ Fiqh al-Da‘wah* disusun oleh penulis sebagai himpunan bersepadu untuk menjadi silibus asas (*ta’ṣīl*) para da‘i.",
+          "answer": true
+        },
+        {
+          "statement": "Khatimah menggalakkan mufti dakwah bersandar kepada taklid buta dan sangkaan semata-mata apabila menghadapi *al-nawāzil*.",
+          "answer": false
+        },
+        {
+          "statement": "Pada penutup (`K.9`), pengarang menutup karya dengan kesombongan intelektual tanpa mengharapkan istighfar dan doa pembaca.",
+          "answer": false
+        }
+      ],
+      "explain": "Lihat `40.4`, seruan menolak kejahilan/taklid (`K.3`), matlamat silibus (`K.5`), dan wasiat rendah hati penulis memohon istighfar dan doa (`K.9`)."
+    },
+    {
+      "chapterGroup": "f40k",
+      "subRef": "K.2 & K.8",
+      "type": "fill",
+      "q": "Lengkapkan metodologi usul dan gagasan majlis ijtihad dalam Khatimah:",
+      "template": "Metodologi usul dalam *Uṣūl al-Iftā’* menolak pihak yang cuba menjadikan {0} sebagai pengganti nas syarak, dan mencadangkan agar fatwa isu-isu baharu (*al-nawāzil*) diputuskan melalui {1} kolektif yang dipelihara kebebasan ilmiahnya.",
+      "blanks": [
+        {
+          "options": [
+            "qiyas",
+            "ijmak",
+            "maqasid"
+          ],
+          "answer": 2
+        },
+        {
+          "options": [
+            "majlis fiqh dakwah",
+            "parti politik tunggal",
+            "perang saudara"
+          ],
+          "answer": 0
+        }
+      ],
+      "explain": "Rujuk `K.2` (menolak menjadikan maqasid pengganti nas) dan `K.8` (ijtihad kolektif melalui majlis fiqh dakwah)."
     }
   ],
   "footnotes": [
