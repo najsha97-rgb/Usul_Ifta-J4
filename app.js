@@ -1150,6 +1150,110 @@
     openDialog($('#peradabanModal'));
   }
 
+  /* ================== KAEDAH TRANSLITERASI MODAL ================== */
+  const TRANSLIT_CONSONANTS = [
+    ['ا / أ / إ', '— (awal) / ’', 'Aḥmad, Islām, al-Qur’ān, al-iftā’'],
+    ['ب', 'b', 'bāb, bay‘ah, al-baqā’'],
+    ['ت', 't', 'taṭbīqī, tahdīb, tadarruj'],
+    ['ث', 'th', 'thawābit, al-tsawrah, ḥadīth'],
+    ['ج', 'j', 'jihād, al-ijtihād, jamā‘ah'],
+    ['ح', 'ḥ', 'ḥudnah, aḥsan, Muḥammad, raḥimahullāh'],
+    ['خ', 'kh', 'al-khārijiyyah, khātimah, khilāfah'],
+    ['د', 'd', 'da‘wah, al-dawlah, dīn'],
+    ['ذ', 'dh', 'dhimmah, al-dhikr, al-nadhīr'],
+    ['ر', 'r', 'al-Rashid, ri‘āyah, al-rabbānī'],
+    ['ز', 'z', 'zaman, al-tawāzun, zakāh'],
+    ['س', 's', 'al-siyāsāt, islāmī, salām'],
+    ['ش', 'sy', 'al-syarī‘ah, syūrā, syurūṭ'],
+    ['ص', 'ṣ', 'al-maṣlaḥah, ṣulḥ, naṣṣ'],
+    ['ض', 'ḍ', 'al-ḍarūrah, faḍl, qaḍā’'],
+    ['ط', 'ṭ', 'al-taṭbīqī, al-ṭā‘ah, al-takhṭīṭ'],
+    ['ظ', 'ẓ', 'al-naẓariyyāt, ẓāhir, niẓām'],
+    ['ع', '‘', 'al-da‘wah, al-‘ālamī, syar‘ī'],
+    ['غ', 'gh', 'al-ghāyah, ghuluw, al-maghrib'],
+    ['ف', 'f', 'al-iftā’, fiqh, fatwā'],
+    ['ق', 'q', 'al-qānūn, qiyās, maqāṣid'],
+    ['ك', 'k', 'kitāb, al-kufr, ḥikmah'],
+    ['ل', 'l', 'al-latī hiya aḥsan, wilāyah, ‘adl'],
+    ['م', 'm', 'majma‘, al-mu‘āhadāt, al-ummah'],
+    ['ن', 'n', 'niẓām, al-naẓariyyah, al-naṣr'],
+    ['هـ', 'h', 'hudnah, hijrah, himmah'],
+    ['و', 'w', 'al-wafā’, al-waḥy, watan'],
+    ['ي', 'y', 'al-siyāsī, al-ḥarakī, al-islāmiyyah'],
+    ['ة', 'h / t', 'hudnah (waqaf) · siyāsat al-dawlah (iḍāfah)'],
+    ['ء', '’', 'al-iftā’, fuḍalā’, ‘ulamā’, al-arā’'],
+  ];
+
+  function renderTranslitModal() {
+    const body = $('#translitModalBody');
+    if (!body) return;
+    const half = Math.ceil(TRANSLIT_CONSONANTS.length / 2);
+    const colA = TRANSLIT_CONSONANTS.slice(0, half);
+    const colB = TRANSLIT_CONSONANTS.slice(half);
+    const renderRows = (rows) => rows.map(([ar, rumi, ex]) => `
+      <tr>
+        <td class="translit-ar-glyph" dir="rtl" lang="ar">${escHtml(ar)}</td>
+        <td><span class="translit-rumi-code">${escHtml(rumi)}</span></td>
+        <td><em>${escHtml(ex)}</em></td>
+      </tr>
+    `).join('');
+
+    body.innerHTML = `
+      <div class="translit-intro">
+        <h2>Piawaian Transliterasi Arab–Rumi <em>Uṣūl al-Iftā’ · Juzuk 4</em></h2>
+        <p>Aplikasi ini menggunakan sistem transliterasi ilmiah <strong>Akademik Nusantara / JAKIM–DBP</strong> (selari dengan siri <em>Iḥyā’ Fiqh al-Da‘wah</em>, berasaskan jadual Library of Congress dengan penyesuaian konsonan Melayu seperti <strong>sy</strong> bagi <em>ش</em>), supaya bacaan istilah siasah syar‘iyyah, nama tokoh ulama dan judul karya kekal tepat serta seragam dari Fasal 36 hingga Khatimah.</p>
+      </div>
+
+      <section class="translit-section" aria-label="Jadual Huruf Konsonan Arab">
+        <h3 class="translit-section-title">${svgIcon('i-glossary', 'ic sm')} 1. Jadual Padanan Konsonan Arab – Rumi (30 Huruf &amp; Tanda)</h3>
+        <div class="translit-two-col">
+          <div class="translit-table-wrap">
+            <table class="translit-table">
+              <thead><tr><th>Huruf</th><th>Rumi</th><th>Contoh dalam Aplikasi</th></tr></thead>
+              <tbody>${renderRows(colA)}</tbody>
+            </table>
+          </div>
+          <div class="translit-table-wrap">
+            <table class="translit-table">
+              <thead><tr><th>Huruf</th><th>Rumi</th><th>Contoh dalam Aplikasi</th></tr></thead>
+              <tbody>${renderRows(colB)}</tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <section class="translit-section" aria-label="Vokal, Mad, Diftong dan Syaddah">
+        <h3 class="translit-section-title">${svgIcon('i-book', 'ic sm')} 2. Vokal Pendek, Vokal Panjang (Mad), Diftong &amp; Syaddah</h3>
+        <div class="translit-table-wrap">
+          <table class="translit-table">
+            <thead><tr><th>Kategori</th><th>Tanda / Gabungan</th><th>Padanan Rumi</th><th>Contoh Penggunaan</th></tr></thead>
+            <tbody>
+              <tr><td>Vokal Pendek</td><td><span class="translit-ar-glyph" dir="rtl" lang="ar">فَتْحَة · كَسْرَة · ضَمَّة</span></td><td><span class="translit-rumi-code">a · i · u</span></td><td><em>fiqh, ‘ilm, ṣulḥ</em></td></tr>
+              <tr><td>Vokal Panjang (Mad)</td><td><span class="translit-ar-glyph" dir="rtl" lang="ar">ا / ى · ي · و</span></td><td><span class="translit-rumi-code">ā · ī · ū</span></td><td><em>al-iftā’, al-taṭbīqī, uṣūl</em></td></tr>
+              <tr><td>Diftong</td><td><span class="translit-ar-glyph" dir="rtl" lang="ar">ـَوْ · ـَيْ</span></td><td><span class="translit-rumi-code">aw · ay</span></td><td><em>dawlah, awlawiyyāt, bay‘ah</em></td></tr>
+              <tr><td>Syaddah / Tasydīd</td><td>Huruf berganda</td><td><span class="translit-rumi-code">bb, tt, -iyy / -iyyah</span></td><td><em>Muḥammad, al-taṭbīqī, al-siyāsāt al-da‘wiyyah</em></td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="translit-section" aria-label="Kaedah Penulisan Khas Aplikasi">
+        <h3 class="translit-section-title">${svgIcon('i-file', 'ic sm')} 3. Kaedah Penulisan &amp; Penyelarasan Bahasa Melayu</h3>
+        <ul class="translit-rules-list">
+          <li><strong>Kata Sandang (<em>Alif-Lām</em> / الـ):</strong> Ditulis secara seragam dengan <strong>al-</strong> tanpa asimilasi huruf syamsiah demi menjaga ketepatan akar kata Arab — cth: <em>al-Rashid</em>, <em>al-Siyāsāt</em>, <em>al-Taṭbīqī</em>, <em>al-Da‘wah</em> (berhuruf besar <em>Al-</em> hanya pada permulaan ayat atau tajuk).</li>
+          <li><strong>Pembezaan <em>‘Ayn</em> (‘) dan <em>Hamzah</em> (’):</strong> Konsonan <strong>ع</strong> diwakili tanda koma terbalik atas membuka (<strong>‘</strong>, cth: <em>da‘wah</em>, <em>ma‘āhidāt</em>, <em>syar‘ī</em>), manakala hamzah tengah/akhir <strong>ء</strong> diwakili tanda apostrof menutup (<strong>’</strong>, cth: <em>al-iftā’</em>, <em>al-arā’</em>, <em>‘ulamā’</em>). Hamzah pada awal kata digugurkan tandanya (<em>Aḥmad</em>, <em>Islām</em>).</li>
+          <li><strong>Kata Pinjaman Serapan DBP vs Istilah Teknikal:</strong> Kata pinjaman Arab yang telah dibakukan dalam ejaan rasmi Bahasa Melayu (DBP) dalam teks prosa terjemahan dikekalkan tanpa diakritik berat — seperti <em>al-Quran</em>, <em>hadis</em>, <em>solat</em>, <em>jihad</em>, <em>tarbiah</em>, <em>dakwah</em>, <em>akhlak</em>, <em>takwa</em>, <em>syariah</em> dan <em>da‘i</em>; manakala judul karya, nama tokoh ulama dan istilah khusus Arab dicondongkan dengan transliterasi penuh.</li>
+          <li><strong>Ayat al-Quran &amp; Teks Arab Asal:</strong> Setiap petikan ayat al-Quran dipaparkan dalam Rasm Uthmani bertanda kurungan wahyu <code>﴿...﴾</code> bersama teks Arab asal bertasykil penuh yang boleh ditogol (<em>Tasykil: HIDUP/PADAM</em>) serta disokong bacaan suara Arab (TTS).</li>
+        </ul>
+      </section>
+    `;
+  }
+
+  function openTranslitModal() {
+    renderTranslitModal();
+    openDialog($('#translitModal'));
+  }
+
   /* ================== QUOTES, GLOSSARY, QUIZ, FOOTNOTES ================== */
   const QUOTE_GROUPS = [
     { id: 'f36', short: 'Fasal 36', label: 'Fasal 36 · Fikr Siyasi & Polisi Dakwah', pages: 'hlm. 5–135', prefix: 'Fasal 36' },
@@ -3914,6 +4018,10 @@
     $('#openPeradabanBtn')?.addEventListener('click', openPeradabanModal);
     $('#heroPeradabanBtn')?.addEventListener('click', openPeradabanModal);
     $('#closePeradabanModal')?.addEventListener('click', () => closeDialog($('#peradabanModal')));
+    $('#openTranslitBtn')?.addEventListener('click', openTranslitModal);
+    $('#heroTranslitBtn')?.addEventListener('click', openTranslitModal);
+    $('#closeTranslitModal')?.addEventListener('click', () => closeDialog($('#translitModal')));
+    $('#footerCloseTranslitModal')?.addEventListener('click', () => closeDialog($('#translitModal')));
     $('#heroScholarsBtn')?.addEventListener('click', () => {
       state.archiveView = 'scholars';
       switchTab('footnotes');
