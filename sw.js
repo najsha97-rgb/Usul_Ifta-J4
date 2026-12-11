@@ -1,4 +1,4 @@
-const CACHE_NAME = 'usul-ifta-juz4-v76-translit';
+const CACHE_NAME = 'usul-ifta-juz4-v76-translit-drawer';
 const CORE_ASSETS = [
   './',
   './index.html',

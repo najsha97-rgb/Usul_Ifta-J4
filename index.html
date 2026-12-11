@@ -104,6 +104,10 @@
     <div class="topbar-corner corner-start" aria-hidden="true"></div>
     <div class="topbar-corner corner-end" aria-hidden="true"></div>
     <div class="topbar-inner">
+      <div class="topbar-start">
+        <button id="headerMenuBtn" class="header-menu-btn mobile-only" type="button" aria-label="Buka Menu Kandungan &amp; Navigasi" title="Buka Menu Kandungan (Bab &amp; Subtopik)" aria-expanded="false" aria-controls="readerSidebar">
+          <svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg>
+        </button>
       <button type="button" class="brand brand-home-btn" id="brandHomeBtn" title="Kembali ke Paparan Utama &amp; Pengenalan" aria-label="Kembali ke Paparan Utama (Home)">
         <div class="brand-emblem">
           <img src="./icons/icon-192.png" alt="Logo Uṣūl al-Iftā’ Juzuk 4" class="brand-logo" width="38" height="38" />
@@ -114,6 +118,7 @@
           <span class="brand-ar" dir="rtl" lang="ar">أُصُولُ الإِفْتَاءِ وَالِاجْتِهَادِ التَّطْبِيقِيِّ</span>
         </div>
       </button>
+      </div>
 
       <div class="header-nav-shell" id="headerNavShell">
         <button id="navScrollPrev" class="nav-arrow-btn" type="button" aria-label="Skrol menu ke kiri" disabled>
@@ -393,14 +398,32 @@
       </div>
 
       <div class="reader-layout">
-        <!-- Sidebar / Mobile Drawer -->
+        <!-- Sidebar / Mobile & Tablet Drawer -->
         <aside id="readerSidebar" class="reader-sidebar" aria-label="Isi Kandungan Fihris">
+          <div class="drawer-title-bar drawer-mobile-only">
+            <div class="drawer-brand-mini">
+              <img src="./icons/icon-192.png" alt="" class="drawer-brand-logo" width="28" height="28" />
+              <div>
+                <div class="drawer-title-main">Menu &amp; Fihris</div>
+                <div class="drawer-title-sub">Uṣūl al-Iftā’ · Juzuk 4</div>
+              </div>
+            </div>
+            <button id="closeSidebarBtn" class="ctrl-btn drawer-close-btn mobile-only" type="button" aria-label="Tutup Menu Kandungan"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
+          </div>
+          <nav class="drawer-nav-tabs drawer-mobile-only" aria-label="Navigasi Pantas Modul">
+            <button type="button" class="drawer-tab-btn active" data-tab="reader" aria-current="page">Pembaca</button>
+            <button type="button" class="drawer-tab-btn" data-tab="summary">Ringkasan</button>
+            <button type="button" class="drawer-tab-btn" data-tab="infographic">Modul &amp; Peta</button>
+            <button type="button" class="drawer-tab-btn" data-tab="quotes">Mutiara</button>
+            <button type="button" class="drawer-tab-btn" data-tab="glossary">Glosari</button>
+            <button type="button" class="drawer-tab-btn" data-tab="quiz">Kuiz</button>
+            <button type="button" class="drawer-tab-btn" data-tab="footnotes">Nota &amp; Arkib</button>
+          </nav>
           <div class="sidebar-header">
             <search class="sidebar-search-wrap">
               <label for="sidebarSearch" class="visually-hidden">Tapis tajuk subtopik</label>
               <input id="sidebarSearch" type="search" class="sidebar-search" placeholder="Tapis tajuk atau hlm..." />
             </search>
-            <button id="closeSidebarBtn" class="ctrl-btn mobile-only" type="button" aria-label="Tutup Senarai Fasal"><svg class="ic" aria-hidden="true"><use href="#i-close"/></svg></button>
           </div>
           <div id="sidebarTree" class="sidebar-tree"></div>
         </aside>

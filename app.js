@@ -478,6 +478,12 @@
         b.scrollIntoView({ block: 'nearest', inline: 'nearest', behavior: 'smooth' });
       }
     });
+    $$('.drawer-tab-btn').forEach(b => {
+      const active = b.dataset.tab === tabId;
+      b.classList.toggle('active', active);
+      if (active) b.setAttribute('aria-current', 'page');
+      else b.removeAttribute('aria-current');
+    });
     $$('.tab-panel').forEach(p => p.classList.toggle('active', p.id === `tab-${tabId}`));
     if (tabId !== 'reader') {
       stopTTS();
@@ -516,33 +522,112 @@
     }
   }
 
-  /* ================== MOBILE SIDEBAR DRAWER ================== */
-  const mobileMq = window.matchMedia('(max-width: 980px)');
+  /* ================== MOBILE & TABLET SIDEBAR DRAWER ================== */
+  const mobileMq = window.matchMedia('(max-width: 1024px)');
+  let lastSidebarTrigger = null;
 
-  function openMobileSidebar() {
+  function setOutsideDrawerInert(isInert) {
+    ['.install-strip', 'header.topbar', '#heroMasthead', '#main-content', '.app-footer'].forEach(sel => {
+      const el = $(sel);
+      if (el) el.inert = isInert;
+    });
+  }
+
+  function syncSidebarMount() {
     const sidebar = $('#readerSidebar');
     const backdrop = $('#sidebarBackdrop');
+    const layout = $('.reader-layout');
     const article = $('#readerArticle');
-    const openBtn = $('#toggleSidebarBtn');
+    if (!sidebar || !backdrop || !layout || !article) return;
+
+    if (mobileMq.matches) {
+      if (sidebar.parentElement !== document.body) {
+        document.body.appendChild(backdrop);
+        document.body.appendChild(sidebar);
+      }
+      sidebar.setAttribute('role', 'dialog');
+      if (!sidebar.classList.contains('open')) {
+        sidebar.inert = true;
+      }
+    } else {
+      closeMobileSidebar(false);
+      sidebar.removeAttribute('role');
+      sidebar.removeAttribute('aria-modal');
+      sidebar.inert = false;
+      if (sidebar.parentElement !== layout) {
+        layout.insertBefore(sidebar, article);
+        layout.insertBefore(backdrop, article);
+      }
+    }
+  }
+
+  function syncDrawerTriggerStates(isOpen) {
+    ['#headerMenuBtn', '#toggleSidebarBtn'].forEach(sel => {
+      const btn = $(sel);
+      if (btn) btn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+    });
+  }
+
+  function openMobileSidebar(triggerEl) {
+    const sidebar = $('#readerSidebar');
+    const backdrop = $('#sidebarBackdrop');
     const closeBtn = $('#closeSidebarBtn');
+    if (!sidebar || !backdrop) return;
+    if (triggerEl instanceof Element) lastSidebarTrigger = triggerEl;
+    if (mobileMq.matches) syncSidebarMount();
+    sidebar.inert = false;
     sidebar.classList.add('open');
     backdrop.classList.remove('hidden');
-    if (mobileMq.matches && article) article.inert = true;
-    if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
+    if (mobileMq.matches) {
+      sidebar.setAttribute('aria-modal', 'true');
+      setOutsideDrawerInert(true);
+      document.body.classList.add('drawer-open');
+    }
+    syncDrawerTriggerStates(true);
     if (closeBtn) closeBtn.focus();
   }
 
   function closeMobileSidebar(restoreFocus = true) {
     const sidebar = $('#readerSidebar');
     const backdrop = $('#sidebarBackdrop');
-    const article = $('#readerArticle');
-    const openBtn = $('#toggleSidebarBtn');
+    if (!sidebar || !backdrop) return;
     const wasOpen = sidebar.classList.contains('open');
     sidebar.classList.remove('open');
+    sidebar.removeAttribute('aria-modal');
     backdrop.classList.add('hidden');
-    if (article) article.inert = false;
-    if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
-    if (wasOpen && restoreFocus && openBtn && mobileMq.matches) openBtn.focus();
+    setOutsideDrawerInert(false);
+    document.body.classList.remove('drawer-open');
+    if (mobileMq.matches) sidebar.inert = true;
+    syncDrawerTriggerStates(false);
+    const targetBtn = (lastSidebarTrigger && document.contains(lastSidebarTrigger))
+      ? lastSidebarTrigger
+      : ($('#headerMenuBtn') || $('#toggleSidebarBtn'));
+    if (wasOpen && restoreFocus && targetBtn && mobileMq.matches) {
+      targetBtn.focus();
+    }
+  }
+
+  function setupDrawerSwipeGesture() {
+    const sidebar = $('#readerSidebar');
+    if (!sidebar) return;
+    let startX = 0;
+    let startY = 0;
+    let tracking = false;
+    sidebar.addEventListener('touchstart', (e) => {
+      if (!mobileMq.matches || !sidebar.classList.contains('open') || e.touches.length !== 1) return;
+      startX = e.touches[0].clientX;
+      startY = e.touches[0].clientY;
+      tracking = true;
+    }, { passive: true });
+    sidebar.addEventListener('touchend', (e) => {
+      if (!tracking || e.changedTouches.length !== 1) return;
+      tracking = false;
+      const dx = e.changedTouches[0].clientX - startX;
+      const dy = e.changedTouches[0].clientY - startY;
+      if (dx < -56 && Math.abs(dx) > Math.abs(dy) * 1.4) {
+        closeMobileSidebar(true);
+      }
+    }, { passive: true });
   }
 
   /* ================== READER & SIDEBAR ================== */
@@ -4158,9 +4243,26 @@
       });
     });
 
-    $('#toggleSidebarBtn').addEventListener('click', openMobileSidebar);
-    $('#closeSidebarBtn').addEventListener('click', () => closeMobileSidebar(true));
-    $('#sidebarBackdrop').addEventListener('click', () => closeMobileSidebar(true));
+    $('#headerMenuBtn')?.addEventListener('click', () => {
+      const btn = $('#headerMenuBtn');
+      if ($('#readerSidebar')?.classList.contains('open')) closeMobileSidebar(true);
+      else openMobileSidebar(btn);
+    });
+    $('#toggleSidebarBtn')?.addEventListener('click', () => openMobileSidebar($('#toggleSidebarBtn')));
+    $('#closeSidebarBtn')?.addEventListener('click', () => closeMobileSidebar(true));
+    $('#sidebarBackdrop')?.addEventListener('click', () => closeMobileSidebar(true));
+    $$('.drawer-tab-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const tab = btn.dataset.tab;
+        if (!tab) return;
+        closeMobileSidebar(false);
+        switchTab(tab);
+        scrollToElementTop($('#main-content'));
+      });
+    });
+    if (mobileMq.addEventListener) mobileMq.addEventListener('change', syncSidebarMount);
+    else if (mobileMq.addListener) mobileMq.addListener(syncSidebarMount);
+    setupDrawerSwipeGesture();
     $('#sidebarSearch').addEventListener('input', renderSidebar);
 
     $('#markReadBtn').addEventListener('click', () => {
@@ -4394,6 +4496,7 @@
     installDialogLightDismissFallback();
     setupInstallButton();
     restoreControlStates();
+    syncSidebarMount();
     bindEvents();
     setupHeaderNavScroll();
     initMusicBox();
