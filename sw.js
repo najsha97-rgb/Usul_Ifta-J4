@@ -1,4 +1,4 @@
-const CACHE_NAME = 'usul-ifta-juz4-v76-translit-drawer-tts5';
+const CACHE_NAME = 'usul-ifta-juz4-v76-translit-drawer-r2';
 const CORE_ASSETS = [
   './',
   './index.html',
@@ -49,6 +49,8 @@ self.addEventListener('activate', (event) => {
 self.addEventListener('fetch', (event) => {
   if (event.request.headers.has('range') || /\.mp3(\?|$)/i.test(event.request.url)) return;
   if (event.request.method !== 'GET') return;
+  const url = new URL(event.request.url);
+  if (url.origin !== self.location.origin) return;
   event.respondWith(
     caches.match(event.request, { ignoreSearch: true }).then((cached) => {
       const networkFetch = fetch(event.request).then((resp) => {
