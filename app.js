@@ -742,7 +742,7 @@
           <h2 class="subtopic-title-bm">${escHtml(st.num)} · ${escHtml(st.title)}</h2>
           ${st.titleAr ? `<p class="subtopic-title-ar" dir="rtl" lang="ar">${titleArHtml}</p>` : ''}
           <div class="subtopic-meta">
-            <span>Halaman kitab asal: <strong>hlm. ${st.page}</strong></span>
+            <span>Halaman buku asal: <strong>hlm. ${st.page}</strong></span>
             <span>${st.wordCount > 0 ? `${st.wordCount.toLocaleString()} perkataan` : 'Slot Struktur Sedia'}</span>
             <span>${fnCount} nota kaki takhrij</span>
             <button type="button" class="sub-intisari-btn ${isIntisariOpen ? 'active' : ''}" data-toggle-intisari="${escHtml(st.id)}" aria-expanded="${isIntisariOpen ? 'true' : 'false'}" aria-controls="intisari-${escHtml(st.id)}">
@@ -1209,6 +1209,10 @@
         </ul>
       </div>
       <div class="doc-download-row" style="margin-top:0.25rem;">
+        <a href="./Gagasan_Ummah_Fadhilah_Kuasa_Nasional_dan_PBI.pdf" target="_blank" rel="noopener" class="doc-pill-btn gold">
+          ${svgIcon('i-file', 'ic ic-sm')}
+          <span><strong>Dokumen Am PDF (.pdf · 425 KB)</strong><small>Gagasan Ummah Fadhilah, Kuasa Nasional &amp; PBI</small></span>
+        </a>
         <a href="./docs/SUMBANGAN_Usul_al-Ifta_4_UM_KN_PBI.docx" download class="doc-pill-btn gold">
           ${svgIcon('i-download', 'ic ic-sm')}
           <span><strong>Muat Turun Edisi Rasmi (.docx siap TOC)</strong><small>Sumbangan Uṣūl al-Iftā’ 4 kepada UM, KN &amp; PBI</small></span>
@@ -3167,7 +3171,7 @@
             ${cat.books.map(bk => `<li><strong>${escHtml(bk.title)}</strong> — ${formatRichSnippet(bk.author)}</li>`).join('')}
           </ol>
         </article>
-      `).join('') || '<div class="empty-state">Tiada kitab rujukan sepadan.</div>';
+      `).join('') || '<div class="empty-state">Tiada kitab atau buku rujukan sepadan.</div>';
     }
   }
 

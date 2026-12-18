@@ -162,7 +162,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Sebelum mereka berdua terdapat al-Ghazālī yang kata-katanya telah dinukilkan dalam kitab *Al-Masār* (*Haluan / Landasan Perjuangan*). Bentuk istinbat seperti ini menjadi bukti kebenaran pendekatan saya yang menjadikan pemanfaatan fenomena pergerakan kehidupan (*‘ilm ḥarakah al-ḥayāh*) sebagai sebahagian daripada metodologi ijtihad. Ketiga-tiga fuqaha ini dan selain mereka telah bersepakat memerhatikan kehidupan pada bahagian yang berkaitan dengan kesan-kesan kejiwaan manusia, lalu menjadikannya asas untuk menyimpulkan suatu makna syarak yang penting. Namun mereka tidak menyedari bahawa pemerhatian ini juga membantu mereka—atau boleh membantu orang lain—dalam mengistinbat hukum-hakam yang lain; mereka tidak menjadikannya satu usul daripada usul-usul fiqh. Maka saya datang menemukannya dan menetapkannya sebagai satu kaedah dalam metodologi istinbat."
+              "text": "Sebelum mereka berdua terdapat al-Ghazālī yang kata-katanya telah dinukilkan dalam buku *Al-Masār* (*Haluan / Landasan Perjuangan*). Bentuk istinbat seperti ini menjadi bukti kebenaran pendekatan saya yang menjadikan pemanfaatan fenomena pergerakan kehidupan (*‘ilm ḥarakah al-ḥayāh*) sebagai sebahagian daripada metodologi ijtihad. Ketiga-tiga fuqaha ini dan selain mereka telah bersepakat memerhatikan kehidupan pada bahagian yang berkaitan dengan kesan-kesan kejiwaan manusia, lalu menjadikannya asas untuk menyimpulkan suatu makna syarak yang penting. Namun mereka tidak menyedari bahawa pemerhatian ini juga membantu mereka—atau boleh membantu orang lain—dalam mengistinbat hukum-hakam yang lain; mereka tidak menjadikannya satu usul daripada usul-usul fiqh. Maka saya datang menemukannya dan menetapkannya sebagai satu kaedah dalam metodologi istinbat."
             },
             {
               "type": "p",
@@ -945,7 +945,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Al-Ghazālī pula berkata dalam kitab *al-Tafriqah bayna al-Īmān wa al-Zandaqah*: *«Yang sepatutnya ialah berwaspada daripada mengkafirkan selagi mana ditemui jalan untuk mengelaknya; sesungguhnya menghalalkan darah orang-orang yang bersolat lagi mengakui tauhid merupakan suatu kesilapan, dan tersilap membiarkan seribu orang kafir terus hidup jauh lebih ringan daripada tersilap menumpahkan darah seorang Muslim sahaja.»*[49] Saya cenderung kepada pandangan ini agar tidak mengkafirkan mereka; sekiranya mereka memberontak, mereka dianggap sebagai golongan penderhaka (*ahl al-baghy*) yang kita perangi sambil tetap meyakini mereka masih daripada kalangan umat Islam. Inilah mazhab yang paling cermat, paling selamat, dan selaras dengan keseluruhan mantik kitab *Du‘āt lā Quḍāh* (*Pendakwah Bukan Penghukum*). Kesilapan hanyalah berlaku apabila anak-anak muda mengulang-ulang lafaz takfir pada lidah mereka tanpa kawalan sifat warak yang menahan mereka daripada tergesa-gesa menyakiti orang beriman dengan tuduhan tersebut. Neraca pemutus dalam hal ini ialah memahami persoalan Khawārij sebagaimana kefahaman al-Faqīh al-Wazīr Yaḥyā bin Hubayrah al-Dūrī serta pandangannya tentang *«tegahan daripada mengambil zahir semua ayat yang menerima takwilan, yang apabila berpegang pada zahirnya semata-mata akan membawa kepada penyanggahan ijmak salaf.»*[50] Pengambilan zahir secara melulu inilah yang membinasakan Khawārij dahulu, dan inilah juga yang mengacau-bilaukan anak-anak muda berfahaman takfiri yang tandus kefahaman fiqh pada hari ini."
+              "text": "Al-Ghazālī pula berkata dalam kitab *al-Tafriqah bayna al-Īmān wa al-Zandaqah*: *«Yang sepatutnya ialah berwaspada daripada mengkafirkan selagi mana ditemui jalan untuk mengelaknya; sesungguhnya menghalalkan darah orang-orang yang bersolat lagi mengakui tauhid merupakan suatu kesilapan, dan tersilap membiarkan seribu orang kafir terus hidup jauh lebih ringan daripada tersilap menumpahkan darah seorang Muslim sahaja.»*[49] Saya cenderung kepada pandangan ini agar tidak mengkafirkan mereka; sekiranya mereka memberontak, mereka dianggap sebagai golongan penderhaka (*ahl al-baghy*) yang kita perangi sambil tetap meyakini mereka masih daripada kalangan umat Islam. Inilah mazhab yang paling cermat, paling selamat, dan selaras dengan keseluruhan mantik buku *Du‘āt lā Quḍāh* (*Pendakwah Bukan Penghukum*). Kesilapan hanyalah berlaku apabila anak-anak muda mengulang-ulang lafaz takfir pada lidah mereka tanpa kawalan sifat warak yang menahan mereka daripada tergesa-gesa menyakiti orang beriman dengan tuduhan tersebut. Neraca pemutus dalam hal ini ialah memahami persoalan Khawārij sebagaimana kefahaman al-Faqīh al-Wazīr Yaḥyā bin Hubayrah al-Dūrī serta pandangannya tentang *«tegahan daripada mengambil zahir semua ayat yang menerima takwilan, yang apabila berpegang pada zahirnya semata-mata akan membawa kepada penyanggahan ijmak salaf.»*[50] Pengambilan zahir secara melulu inilah yang membinasakan Khawārij dahulu, dan inilah juga yang mengacau-bilaukan anak-anak muda berfahaman takfiri yang tandus kefahaman fiqh pada hari ini."
             }
           ],
           "arabicBlocks": [
@@ -1212,7 +1212,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Mudah-mudahan kitab ini merealisasikan syarat pertama daripada ketiga-tiga perkara tersebut iaitu syarat keselarasan teori; maka di sinilah tersaji suatu usaha fiqh yang tersusun rapi bagi membentangkan teori menyeluruh dalam dakwah dan gerak kerja politik."
+              "text": "Mudah-mudahan buku ini merealisasikan syarat pertama daripada ketiga-tiga perkara tersebut iaitu syarat keselarasan teori; maka di sinilah tersaji suatu usaha fiqh yang tersusun rapi bagi membentangkan teori menyeluruh dalam dakwah dan gerak kerja politik."
             }
           ],
           "arabicBlocks": [
@@ -1406,7 +1406,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Saya tidak mengetahui ada kajian fiqh usul yang lebih lengkap mahupun lebih mendalam daripada kajian tesis kedoktoran tentang keunggulan umat Islam dan sifat wasatiahnya oleh saudara saya yang mulia al-Syeikh al-Qāḍī Dr. Mālik al-Sya‘‘ār *ḥafiẓahullāh*—beliau ialah tokoh terhormat Lubnan dan salah seorang pemuka ilmu syarak di sana. Beliau pernah memperlihatkan kepada saya sebahagian daripada huraian deskriptif dan analisisnya mengenai keunggulan umat Islam lalu saya dapati padanya kekukuhan dan keutuhan; namun tesis beliau tiada di tangan saya untuk saya nukil atau ringkaskan daripadanya ketika saya menulis kitab ini di negeri perantauan jauh daripada sumber-sumber rujukan demi menghindari kezaliman."
+              "text": "Saya tidak mengetahui ada kajian fiqh usul yang lebih lengkap mahupun lebih mendalam daripada kajian tesis kedoktoran tentang keunggulan umat Islam dan sifat wasatiahnya oleh saudara saya yang mulia al-Syeikh al-Qāḍī Dr. Mālik al-Sya‘‘ār *ḥafiẓahullāh*—beliau ialah tokoh terhormat Lubnan dan salah seorang pemuka ilmu syarak di sana. Beliau pernah memperlihatkan kepada saya sebahagian daripada huraian deskriptif dan analisisnya mengenai keunggulan umat Islam lalu saya dapati padanya kekukuhan dan keutuhan; namun tesis beliau tiada di tangan saya untuk saya nukil atau ringkaskan daripadanya ketika saya menulis buku ini di negeri perantauan jauh daripada sumber-sumber rujukan demi menghindari kezaliman."
             }
           ],
           "arabicBlocks": [
@@ -1443,7 +1443,7 @@ window.USUL_IFTA_DATA = {
           "keyPoints": [
             "Ikatan politik Islam lahir daripada gabungan ‘izzah īmāniyyah (al-Munāfiqūn: 8) dan karāmah insāniyyah (al-Isrā’: 70), bukan warna kulit, bahasa, atau bangsa.",
             "Kepelbagaian bangsa dan kabilah ialah ciptaan Ilahi untuk saling bekerjasama dalam kebaikan, bukan hujah kesombongan kaum atau penjajahan.",
-            "Penghargaan Syeikh al-Rashid terhadap kajian doktoral al-Qāḍī Dr. Mālik al-Sya‘‘ār tentang khayriyyah dan wasatiah umat sambil menyebut kitab ini ditulis di perantauan jauh daripada sumber pustaka."
+            "Penghargaan Syeikh al-Rashid terhadap kajian doktoral al-Qāḍī Dr. Mālik al-Sya‘‘ār tentang khayriyyah dan wasatiah umat sambil menyebut buku ini ditulis di perantauan jauh daripada sumber pustaka."
           ]
         },
         {
@@ -1485,7 +1485,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Adapun negara Islam pula, dalam melaksanakan kewajipan dakwahnya ia mampu menyeru kepada Islam dalam kalangan golongan lemah mahupun golongan pakar sekali gus, dan dalam kalangan majoriti mahupun minoriti sekali gus—dengan memanfaatkan kemudahan media yang ada berupa saluran satelit, radio, akhbar, dan buku, serta khidmat institusi pendidikan dan kemasyarakatan sambil melantik pakar sepenuh masa untuk tujuan tersebut. Perbicaraan perancangan dalam hal ini amat luas dan mempunyai ratusan seni serta kaedah, namun penghuraian terperinci hal itu bukanlah tugas kitab ini."
+              "text": "Adapun negara Islam pula, dalam melaksanakan kewajipan dakwahnya ia mampu menyeru kepada Islam dalam kalangan golongan lemah mahupun golongan pakar sekali gus, dan dalam kalangan majoriti mahupun minoriti sekali gus—dengan memanfaatkan kemudahan media yang ada berupa saluran satelit, radio, akhbar, dan buku, serta khidmat institusi pendidikan dan kemasyarakatan sambil melantik pakar sepenuh masa untuk tujuan tersebut. Perbicaraan perancangan dalam hal ini amat luas dan mempunyai ratusan seni serta kaedah, namun penghuraian terperinci hal itu bukanlah tugas buku ini."
             },
             {
               "type": "p",
@@ -4637,7 +4637,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Kemudian engkau mendaki bukit tinggi dan melaungkan azan bersama ‘Alī Juraysyah! Alangkah hebatnya [191]—betapa fasih lidahnya; beliau lebih fasih daripada kabilah Hudhayl dan lebih petah daripada al-Aṣma‘ī, malah dikurniakan sebahagian daripada mutiara kata padat bermakna (*jawāmi‘ al-kalim*), sambil menyedari bahawa bersama seruan perubahan beliau memiliki kesedaran jitu dan gema suara menggegar; beliau berpandangan perlunya melaksanakan dua fungsi pemberi khabar gembira (*basyīr*) dan pemberi amaran (*nadhīr*), di samping amat pakar menyingkap rintangan-rintangan di laluan dakwah sehingga tidak lengkap fiqhmu melainkan setelah merujuk karya-karyanya—ringkasan fiqhnya ialah beliau berpandangan seseorang pengembara menempuh stesen-stesen perjalanan hingga ke kemuncaknya. Al-Syahīd ‘Abd al-Qādir ‘Awdah turut memilih jalan perubahan dalam kitab *al-Islām wa Awḍā‘unā al-Siyāsiyyah*; dan perkara ini terang benderang di sisi Sayyid Quṭb serta al-Mawdūdī. Malah tokoh faqih Iraq, al-Syeikh Amjad al-Zahāwī *rahimahullāh*, pernah berkata kepada kami: *«Pertubuhan Ittiḥād wa Taraqqī telah merampasnya daripada Sultan ‘Abd al-Ḥamīd dengan kekuatan—adakah kamu menyangka kamu akan merampasnya semula daripada mereka sekadar dengan ceramah nasihat?!»*"
+              "text": "Kemudian engkau mendaki bukit tinggi dan melaungkan azan bersama ‘Alī Juraysyah! Alangkah hebatnya [191]—betapa fasih lidahnya; beliau lebih fasih daripada kabilah Hudhayl dan lebih petah daripada al-Aṣma‘ī, malah dikurniakan sebahagian daripada mutiara kata padat bermakna (*jawāmi‘ al-kalim*), sambil menyedari bahawa bersama seruan perubahan beliau memiliki kesedaran jitu dan gema suara menggegar; beliau berpandangan perlunya melaksanakan dua fungsi pemberi khabar gembira (*basyīr*) dan pemberi amaran (*nadhīr*), di samping amat pakar menyingkap rintangan-rintangan di laluan dakwah sehingga tidak lengkap fiqhmu melainkan setelah merujuk karya-karyanya—ringkasan fiqhnya ialah beliau berpandangan seseorang pengembara menempuh stesen-stesen perjalanan hingga ke kemuncaknya. Al-Syahīd ‘Abd al-Qādir ‘Awdah turut memilih jalan perubahan dalam buku *al-Islām wa Awḍā‘unā al-Siyāsiyyah*; dan perkara ini terang benderang di sisi Sayyid Quṭb serta al-Mawdūdī. Malah tokoh faqih Iraq, al-Syeikh Amjad al-Zahāwī *rahimahullāh*, pernah berkata kepada kami: *«Pertubuhan Ittiḥād wa Taraqqī telah merampasnya daripada Sultan ‘Abd al-Ḥamīd dengan kekuatan—adakah kamu menyangka kamu akan merampasnya semula daripada mereka sekadar dengan ceramah nasihat?!»*"
             },
             {
               "type": "p",
@@ -4754,11 +4754,11 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Seterusnya Syeikh ‘Abd al-Qādir al-Kīlānī sesudah mantapnya pemerintahan Saljūqiyyah: apabila mereka melantik al-Faqīh Yaḥyā bin Hubayrah al-Dūrī sebagai wazir dan golongan perosak berusaha melobi khalifah Abbasiyah yang lemah supaya memecatnya, tampil ‘Abd al-Qādir membela Ibnu Hubayrah hingga mula memberi ancaman tersirat terhadap nyawa khalifah, sehinggakan khalifah menghantar seorang faqih sebagai utusan menegur beliau dengan lembut dan memohon agar dihentikan ancaman tersebut—dalam sebuah kisah yang telah kubentangkan dalam kitabku yang bakal terbit *Mawsū‘ah al-Taṭawwur al-Da‘wī*."
+              "text": "Seterusnya Syeikh ‘Abd al-Qādir al-Kīlānī sesudah mantapnya pemerintahan Saljūqiyyah: apabila mereka melantik al-Faqīh Yaḥyā bin Hubayrah al-Dūrī sebagai wazir dan golongan perosak berusaha melobi khalifah Abbasiyah yang lemah supaya memecatnya, tampil ‘Abd al-Qādir membela Ibnu Hubayrah hingga mula memberi ancaman tersirat terhadap nyawa khalifah, sehinggakan khalifah menghantar seorang faqih sebagai utusan menegur beliau dengan lembut dan memohon agar dihentikan ancaman tersebut—dalam sebuah kisah yang telah kubentangkan dalam bukuku yang bakal terbit *Mawsū‘ah al-Taṭawwur al-Da‘wī*."
             },
             {
               "type": "p",
-              "text": "Kami juga telah menukilkan dalam kitab *al-Masār* kalam terang Ibnu Ḥajar al-‘Asqalānī sewaktu beliau menilai *thiqah* perawi Ṣāliḥ bin Ḥayy bahawa menentang penguasa (*al-khurūj*) merupakan satu mazhab silam yang masyhur dalam kalangan salaf; larangan hanya berlaku sesudah itu apabila banyak tertumpah darah demi menutup pintu kerosakan (*sadd al-dzarī‘ah*), manakala pada asal mantik syarak ia memang diharuskan."
+              "text": "Kami juga telah menukilkan dalam buku *al-Masār* kalam terang Ibnu Ḥajar al-‘Asqalānī sewaktu beliau menilai *thiqah* perawi Ṣāliḥ bin Ḥayy bahawa menentang penguasa (*al-khurūj*) merupakan satu mazhab silam yang masyhur dalam kalangan salaf; larangan hanya berlaku sesudah itu apabila banyak tertumpah darah demi menutup pintu kerosakan (*sadd al-dzarī‘ah*), manakala pada asal mantik syarak ia memang diharuskan."
             }
           ],
           "arabicBlocks": [
@@ -4818,7 +4818,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Lebih terang daripada sekadar ucapan-ucapan ulama ialah tindakan luhur lagi cemerlang oleh al-Syeikh al-Bukhārī al-Imām al-Baṭal Aḥmad bin Sayf bin Naṣr al-Khuzā‘ī, tokoh paling mulia dalam kalangan sahabat Imam Aḥmad bin Ḥanbal. Beliau bersembunyi selama seperempat abad penuh pada hari Khalifah al-Ma’mūn memasuki Baghdad sesudah menewaskan saudaranya al-Amīn; sepanjang tempoh penyembunyian positif tersebut beliau melengkapkan persediaan lalu bangkit menentang Khalifah al-Wāthiq, namun gagal akibat pengkhianatan sehingga al-Wāthiq membunuhnya, lalu Imam Aḥmad mendoakan rahmat ke atasnya. Tindakan beliau itu menjadi dalil paling nyata pada hematku bagi keharusan penentangan bersyarat—dalam sebuah kisah yang telah kubentangkan riwayat, perincian keadaan, dan fiqhnya dalam kitabku yang bakal terbit *Mawsū‘ah al-Taṭawwur al-Da‘wī*."
+              "text": "Lebih terang daripada sekadar ucapan-ucapan ulama ialah tindakan luhur lagi cemerlang oleh al-Syeikh al-Bukhārī al-Imām al-Baṭal Aḥmad bin Sayf bin Naṣr al-Khuzā‘ī, tokoh paling mulia dalam kalangan sahabat Imam Aḥmad bin Ḥanbal. Beliau bersembunyi selama seperempat abad penuh pada hari Khalifah al-Ma’mūn memasuki Baghdad sesudah menewaskan saudaranya al-Amīn; sepanjang tempoh penyembunyian positif tersebut beliau melengkapkan persediaan lalu bangkit menentang Khalifah al-Wāthiq, namun gagal akibat pengkhianatan sehingga al-Wāthiq membunuhnya, lalu Imam Aḥmad mendoakan rahmat ke atasnya. Tindakan beliau itu menjadi dalil paling nyata pada hematku bagi keharusan penentangan bersyarat—dalam sebuah kisah yang telah kubentangkan riwayat, perincian keadaan, dan fiqhnya dalam bukuku yang bakal terbit *Mawsū‘ah al-Taṭawwur al-Da‘wī*."
             },
             {
               "type": "p",
@@ -6492,7 +6492,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Oleh hal yang demikian, jihad sentiasa lebih afdal daripada mengekalkan solat di Masjidil Haram: *«Imam Aḥmad bin Ḥanbal pernah ditanya: Adakah bermukim di perbatasan jihad (al-tsaghr) lebih afdal daripada bermukim di Makkah? Beliau menjawab: Ya, demi Allah!»*[269] Bait-bait syair Ibnu al-Mubārak dalam menegur al-Fuḍayl—*«Yā ‘Ābid al-Ḥaramayn»* (Wahai Ahli Ibadah Dua Tanah Haram)—yang telah kita hidupkan kembali dalam kitab *al-Munṭalaq* turut menjadi saksi."
+              "text": "Oleh hal yang demikian, jihad sentiasa lebih afdal daripada mengekalkan solat di Masjidil Haram: *«Imam Aḥmad bin Ḥanbal pernah ditanya: Adakah bermukim di perbatasan jihad (al-tsaghr) lebih afdal daripada bermukim di Makkah? Beliau menjawab: Ya, demi Allah!»*[269] Bait-bait syair Ibnu al-Mubārak dalam menegur al-Fuḍayl—*«Yā ‘Ābid al-Ḥaramayn»* (Wahai Ahli Ibadah Dua Tanah Haram)—yang telah kita hidupkan kembali dalam buku *al-Munṭalaq* turut menjadi saksi."
             }
           ],
           "arabicBlocks": [
@@ -9331,7 +9331,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Aku berpandangan beliau tersilap dalam ucapannya *«dan al-Yamāmah»*; sebenarnya yang tepat ialah *Tihāmah*, iaitu wilayah al-Ṭā’if dan kawasan sekitarnya ke selatan hingga ke ‘Asīr. Sepatutnya seseorang mufti kontemporari tidak memenjarakan dirinya pada nas-nas ini semata-mata dan tidak menyempitkan dirinya dalam lingkungan ijtihad Ibnu Ḥajar serta al-Qurṭubī; sebaliknya hendaklah beliau meneroka pandangan baharu yang selari dengan data semasa serta realiti, berijtihad sepertimana ulama terdahulu berijtihad, serta merujuk seluruh kaedah qiyas, qiyas ke atas qiyas, hukum-hakam darurat dan maslahat, pertentangan mafsadah, kenisbian, kesederhanaan (*al-wasaṭiyyah*), dan langkah berjaga-jaga (*al-iḥtiyāṭ*) yang terkandung dalam kitab ini. Sesungguhnya hakikat kehidupan serta adat bangsa-bangsa telah pun berubah; perkembangan tamadun dan sivil telah melahirkan perlembagaan dan undang-undang yang lebih menghampiri keadilan serta menjamin hak-hak asasi manusia yang dapat dinikmati oleh Muslim muhajir di negara-negara kafir—sementara perancangan politik negara-negara kafir ini pula menuntut pengukuhan golongan zalim serta fasik agar memerintah dunia Islam, khususnya negara-negara yang berjiran dengan Palestin, demi mengekalkan penjajahan Yahudi ke atasnya serta menindas semangat jihad."
+              "text": "Aku berpandangan beliau tersilap dalam ucapannya *«dan al-Yamāmah»*; sebenarnya yang tepat ialah *Tihāmah*, iaitu wilayah al-Ṭā’if dan kawasan sekitarnya ke selatan hingga ke ‘Asīr. Sepatutnya seseorang mufti kontemporari tidak memenjarakan dirinya pada nas-nas ini semata-mata dan tidak menyempitkan dirinya dalam lingkungan ijtihad Ibnu Ḥajar serta al-Qurṭubī; sebaliknya hendaklah beliau meneroka pandangan baharu yang selari dengan data semasa serta realiti, berijtihad sepertimana ulama terdahulu berijtihad, serta merujuk seluruh kaedah qiyas, qiyas ke atas qiyas, hukum-hakam darurat dan maslahat, pertentangan mafsadah, kenisbian, kesederhanaan (*al-wasaṭiyyah*), dan langkah berjaga-jaga (*al-iḥtiyāṭ*) yang terkandung dalam buku ini. Sesungguhnya hakikat kehidupan serta adat bangsa-bangsa telah pun berubah; perkembangan tamadun dan sivil telah melahirkan perlembagaan dan undang-undang yang lebih menghampiri keadilan serta menjamin hak-hak asasi manusia yang dapat dinikmati oleh Muslim muhajir di negara-negara kafir—sementara perancangan politik negara-negara kafir ini pula menuntut pengukuhan golongan zalim serta fasik agar memerintah dunia Islam, khususnya negara-negara yang berjiran dengan Palestin, demi mengekalkan penjajahan Yahudi ke atasnya serta menindas semangat jihad."
             }
           ],
           "arabicBlocks": [
@@ -9489,11 +9489,11 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Ini merupakan tajuk luas yang tidak mungkin dijelaskan kesempurnaannya di sini, sebaliknya kita peruntukkan kajian-kajian tersendiri untuknya; sebahagian besar perinciannya telah pun kita kemukakan dalam fasal *«Tarbiyah dengan Inspirasi Perindustrian»* dalam kitab *Manhajiyyah al-Tarbiyah al-Da‘wiyyah* serta dalam fasal teori umum tentang harta dalam kitab ini. Cukuplah kita mengisyaratkan di sini kepada maksud ringkasnya, sambil memberi perhatian bahawa topik sebegini tidak hanya ditadbir oleh nas-nas syarak semata-mata, bahkan oleh neraca pergerakan hidup (*ḥarakah al-ḥayāh*) juga, serta penelitian kesan harta dan kekuatannya selaku instrumen melaksanakan pelbagai tindakan politik, tekanan, langkah berjaga-jaga keselamatan, pembangunan, dan penubuhan platform-platform media."
+              "text": "Ini merupakan tajuk luas yang tidak mungkin dijelaskan kesempurnaannya di sini, sebaliknya kita peruntukkan kajian-kajian tersendiri untuknya; sebahagian besar perinciannya telah pun kita kemukakan dalam fasal *«Tarbiyah dengan Inspirasi Perindustrian»* dalam buku *Manhajiyyah al-Tarbiyah al-Da‘wiyyah* serta dalam fasal teori umum tentang harta dalam buku ini. Cukuplah kita mengisyaratkan di sini kepada maksud ringkasnya, sambil memberi perhatian bahawa topik sebegini tidak hanya ditadbir oleh nas-nas syarak semata-mata, bahkan oleh neraca pergerakan hidup (*ḥarakah al-ḥayāh*) juga, serta penelitian kesan harta dan kekuatannya selaku instrumen melaksanakan pelbagai tindakan politik, tekanan, langkah berjaga-jaga keselamatan, pembangunan, dan penubuhan platform-platform media."
             },
             {
               "type": "p",
-              "text": "Begitu juga fatwa syarak dalam bidang ini tidak terbatas kepada ijtihad para fuqaha terdahulu semata-mata, sebaliknya neraca-neraca maslahat membuka ruang bagi wawasan baharu yang sepadan dengan hakikat pertarungan ekonomi masa kini—dan inilah antara medan penting yang dikuasai oleh kaedah serta neraca *ḥarakah al-ḥayāh* dalam berfatwa dan berijtihad, sebagaimana telah kita nyatakan dalam bahagian metodologi kitab ini. Kata al-Qarāfī: *«Adapun Imam Mālik raḥimahullāh, beliau mengutamakan bermuamalah bersama kaum Muslimin serta berkata: Aku membenci penukar wang daripada kalangan penukar wang ahl al-dzimmah, kerana firman Allah Taala: ﴿وَأَكْلِهِمُ ٱلرِّبَوٰا۟ وَقَدْ نُهُوا۟ عَنْهُ﴾ ‹dan pemakanan riba oleh mereka sedangkan mereka telah pun ditegah daripadanya›.»*[422]"
+              "text": "Begitu juga fatwa syarak dalam bidang ini tidak terbatas kepada ijtihad para fuqaha terdahulu semata-mata, sebaliknya neraca-neraca maslahat membuka ruang bagi wawasan baharu yang sepadan dengan hakikat pertarungan ekonomi masa kini—dan inilah antara medan penting yang dikuasai oleh kaedah serta neraca *ḥarakah al-ḥayāh* dalam berfatwa dan berijtihad, sebagaimana telah kita nyatakan dalam bahagian metodologi buku ini. Kata al-Qarāfī: *«Adapun Imam Mālik raḥimahullāh, beliau mengutamakan bermuamalah bersama kaum Muslimin serta berkata: Aku membenci penukar wang daripada kalangan penukar wang ahl al-dzimmah, kerana firman Allah Taala: ﴿وَأَكْلِهِمُ ٱلرِّبَوٰا۟ وَقَدْ نُهُوا۟ عَنْهُ﴾ ‹dan pemakanan riba oleh mereka sedangkan mereka telah pun ditegah daripadanya›.»*[422]"
             }
           ],
           "arabicBlocks": [
@@ -9976,7 +9976,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "quote",
-              "text": "*«Demikianlah jua, tidak harus ‹perdamaian kekal› (al-silm) dalam syariat Allah selagi masih tegak punca kewajipan jihad secara syarak, dan berterusanlah kewajipan jihad selama mana sebabnya masih wujud memandangkan sesuatu hukum berkisar bersama ilahnya dari sudut ada dan tiadanya; inilah yang telah kita perincikan dalam kitab ini bahawa hubungan Islam dengan musuh perampas lagi penjajah ialah hubungan permusuhan dan peperangan yang tidak sekali-kali bertukar menjadi hubungan damai sehinggalah pencerobohan berjaya ditolak dan lenyap kesannya—kerana Islam tidak pernah reda kepada kehinaan bertepatan ayat yang telah kita baca: ﴿فَلَا تَهِنُوا۟ وَتَدْعُوٓا۟ إِلَى ٱلسَّلْمِ وَأَنتُمُ ٱلْأَعْلَوْنَ﴾ ‹Janganlah kamu lemah lalu menyeru kepada perdamaian padahal kamulah paling tinggi›—sebaliknya ia hanyalah mengharuskan ‹gencatan senjata› (al-hudnah) bertempoh hingga batas waktu munasabah kerana darurat, sekira-kira tidak tergendala dengannya kewajipan jihad serta tidak memberi peluang kepada musuh untuk membina semula kekuatan ketenteraan dan ekonominya. Begitu jugalah hukumnya berkaitan peperangan apabila telah diisytiharkan kerana tegak sebabnya: tidak harus bagi mana-mana negara kaum Muslimin berpeluk tubuh daripada menyertainya kerana sikap itu adalah pengabaian yang haram, bahkan wajib dilancarkan kerahan umum (nafīr ‘āmm) menentang musuh.»*[447]"
+              "text": "*«Demikianlah jua, tidak harus ‹perdamaian kekal› (al-silm) dalam syariat Allah selagi masih tegak punca kewajipan jihad secara syarak, dan berterusanlah kewajipan jihad selama mana sebabnya masih wujud memandangkan sesuatu hukum berkisar bersama ilahnya dari sudut ada dan tiadanya; inilah yang telah kita perincikan dalam buku ini bahawa hubungan Islam dengan musuh perampas lagi penjajah ialah hubungan permusuhan dan peperangan yang tidak sekali-kali bertukar menjadi hubungan damai sehinggalah pencerobohan berjaya ditolak dan lenyap kesannya—kerana Islam tidak pernah reda kepada kehinaan bertepatan ayat yang telah kita baca: ﴿فَلَا تَهِنُوا۟ وَتَدْعُوٓا۟ إِلَى ٱلسَّلْمِ وَأَنتُمُ ٱلْأَعْلَوْنَ﴾ ‹Janganlah kamu lemah lalu menyeru kepada perdamaian padahal kamulah paling tinggi›—sebaliknya ia hanyalah mengharuskan ‹gencatan senjata› (al-hudnah) bertempoh hingga batas waktu munasabah kerana darurat, sekira-kira tidak tergendala dengannya kewajipan jihad serta tidak memberi peluang kepada musuh untuk membina semula kekuatan ketenteraan dan ekonominya. Begitu jugalah hukumnya berkaitan peperangan apabila telah diisytiharkan kerana tegak sebabnya: tidak harus bagi mana-mana negara kaum Muslimin berpeluk tubuh daripada menyertainya kerana sikap itu adalah pengabaian yang haram, bahkan wajib dilancarkan kerahan umum (nafīr ‘āmm) menentang musuh.»*[447]"
             },
             {
               "type": "p",
@@ -9988,7 +9988,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Dr. Jamāl Ḥamdān turut membuktikan bahawa takdir Mesir ialah memusuhi Yahudi dan dengan itulah tertegak kehidupan serta kelangsungannya—ia merupakan antara kesimpulan paling terserlah dalam bukunya *Miṣr: ‘Abqariyyah al-Makān*, dan disebabkan hal itulah dikatakan beliau mati dibunuh, bukannya mati secara biasa. Penggunaan mantik beliau yang tepat itu turut membawa kepada kesimpulan bahawa takdir Iraq, Syam, dan Semenanjung Arab jua ialah memusuhi Yahudi serta menyatukan dasar politik mereka dengan haluan Mesir yang beliau maksudkan itu. Dalam bab ini terdapat hujah serta sebab-musabab yang telah aku kemukakan dalam fatwaku yang termasyhur sembilan tahun lalu, dan aku lampirkannya pada penghujung kitab ini sebagai model fatwa politik dakwah."
+              "text": "Dr. Jamāl Ḥamdān turut membuktikan bahawa takdir Mesir ialah memusuhi Yahudi dan dengan itulah tertegak kehidupan serta kelangsungannya—ia merupakan antara kesimpulan paling terserlah dalam bukunya *Miṣr: ‘Abqariyyah al-Makān*, dan disebabkan hal itulah dikatakan beliau mati dibunuh, bukannya mati secara biasa. Penggunaan mantik beliau yang tepat itu turut membawa kepada kesimpulan bahawa takdir Iraq, Syam, dan Semenanjung Arab jua ialah memusuhi Yahudi serta menyatukan dasar politik mereka dengan haluan Mesir yang beliau maksudkan itu. Dalam bab ini terdapat hujah serta sebab-musabab yang telah aku kemukakan dalam fatwaku yang termasyhur sembilan tahun lalu, dan aku lampirkannya pada penghujung buku ini sebagai model fatwa politik dakwah."
             }
           ],
           "arabicBlocks": [
@@ -10750,7 +10750,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Sepatutnya bagi kepimpinan Islam memiliki hati yang hidup yang memperlihatkan kepadanya hakikat di sebalik nas serta lafaz-lafaz para fuqaha, serta melihat apa yang paling layak bagi seorang mukmin; bukan setiap perkara yang harus itu terus dilakukan, dan bukan setiap perkara yang makruh itu terus diabaikan serta dijauhi, bahkan kesaksian hati nurani menjadi pemutus hukum! Persoalan-persoalan rumit mempunyai fiqh yang hanya difahami oleh seorang mujtahid, manakala orang bertaklid terasing daripadanya, dan pemilik niat tercemar lebih terasing lagi—bahkan telah diceraikan oleh hikmah dengan talak tiga! Pada awal kitab ini telah kita sebutkan kewajipan seorang mufti untuk menaruh sangkaan ke atas dirinya serta gerakan dakwah perkara yang paling memberi petunjuk, paling bersedia, dan paling bertakwa; pada kedudukan sebeginilah diaktifkan sangkaan tersebut, kemudian Allah menurunkan pertolongan-Nya ke atas sesiapa yang Dia kehendaki dan menangguhkannya daripada sesiapa yang Dia kehendaki dengan hikmah-Nya yang mendalam serta rahsia *«al-qadar al-maṣūn»* yang tidak hampir kepada memahaminya melainkan seorang daripada setiap sejuta apabila dia mencapai darjat ihsan, sebati dengan perjuangan, serta menghadam undang-undang pergerakan kehidupan (*ḥarakah al-ḥayāh*). Segala puji bagi Allah, dan kesejahteraan ke atas para syuhada yang membenarkan janji mereka kepada Allah serta ke atas hamba-hamba-Nya yang terpilih."
+              "text": "Sepatutnya bagi kepimpinan Islam memiliki hati yang hidup yang memperlihatkan kepadanya hakikat di sebalik nas serta lafaz-lafaz para fuqaha, serta melihat apa yang paling layak bagi seorang mukmin; bukan setiap perkara yang harus itu terus dilakukan, dan bukan setiap perkara yang makruh itu terus diabaikan serta dijauhi, bahkan kesaksian hati nurani menjadi pemutus hukum! Persoalan-persoalan rumit mempunyai fiqh yang hanya difahami oleh seorang mujtahid, manakala orang bertaklid terasing daripadanya, dan pemilik niat tercemar lebih terasing lagi—bahkan telah diceraikan oleh hikmah dengan talak tiga! Pada awal buku ini telah kita sebutkan kewajipan seorang mufti untuk menaruh sangkaan ke atas dirinya serta gerakan dakwah perkara yang paling memberi petunjuk, paling bersedia, dan paling bertakwa; pada kedudukan sebeginilah diaktifkan sangkaan tersebut, kemudian Allah menurunkan pertolongan-Nya ke atas sesiapa yang Dia kehendaki dan menangguhkannya daripada sesiapa yang Dia kehendaki dengan hikmah-Nya yang mendalam serta rahsia *«al-qadar al-maṣūn»* yang tidak hampir kepada memahaminya melainkan seorang daripada setiap sejuta apabila dia mencapai darjat ihsan, sebati dengan perjuangan, serta menghadam undang-undang pergerakan kehidupan (*ḥarakah al-ḥayāh*). Segala puji bagi Allah, dan kesejahteraan ke atas para syuhada yang membenarkan janji mereka kepada Allah serta ke atas hamba-hamba-Nya yang terpilih."
             }
           ],
           "arabicBlocks": [
@@ -11741,7 +11741,7 @@ window.USUL_IFTA_DATA = {
           "keyPoints": [
             "Dr. Yūsuf al-Qaraḍāwī menyambut baik perkembangan pemikiran gerakan Islam berkerjasama dalam pilihan raya bersama Parti al-Wafd di Mesir dan pakatan menentang rejim taghut (`Ayna al-Khalal?`, hlm. 5).",
             "Syeikh Munīr al-Ghaḍbān turut menulis risalah mengharuskan *taḥāluf* semasa krisis Syria sebagai penerangan pendirian kepimpinan ketika itu.",
-            "Syeikh al-Rashid menjelaskan kajian al-Ghaḍbān tidak mendalam mengupas syarat-syarat ketat, faktor berhati-hati (*iḥtiyāṭ*), dan kemungkinan risiko seperti yang dibentangkan dalam kitab ini."
+            "Syeikh al-Rashid menjelaskan kajian al-Ghaḍbān tidak mendalam mengupas syarat-syarat ketat, faktor berhati-hati (*iḥtiyāṭ*), dan kemungkinan risiko seperti yang dibentangkan dalam buku ini."
           ]
         },
         {
@@ -12014,7 +12014,7 @@ window.USUL_IFTA_DATA = {
           "num": "39.20",
           "page": 286,
           "section": "fasal39",
-          "title": "Ilmu tentang Allah bertingkat-tingkat; kitab ini meletakkan pembaca pada martabat tinggi — jangan lepaskannya daripada genggaman",
+          "title": "Ilmu tentang Allah bertingkat-tingkat; buku ini meletakkan pembaca pada martabat tinggi — jangan lepaskannya daripada genggaman",
           "titleAr": "الْعِلْمُ بِاللَّهِ دَرَجَاتٌ، وَهٰذَا الْكِتَابُ يَضَعُكَ فِي الدَّرَجَةِ السَّامِيَةِ، فَلَا يَخْلُوَنَّ كَفُّكَ مِنْهُ",
           "status": "complete",
           "wordCount": 337,
@@ -12032,7 +12032,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Oleh sebab itulah terhasilnya penulisan kitab ini, keterlibatan para pendakwah dalam *fiqh al-da‘wah*, pemikatan hati mereka terhadap apa yang ada di sisi Allah Taala berupa rahmat, kelembutan, dan kasih sayang, serta penghadaman mutiara kata Aḥmad, al-Syāfi‘ī, al-Syāṭibī, dan Ibnu Taymiyyah—demi mengharap pengenalan mendalam terhadap hukum-hakam Allah serta apa yang berkait dengannya daripada maslahat dan maqasid. Kesemua itu tidak lain melainkan kerana ilmu tentang Allah bertingkat-tingkat: boleh sahaja seseorang menjadi pendakwah, namun dia kaku terhenti di martabat-martabat paling bawah tanpa banyak ilmu."
+              "text": "Oleh sebab itulah terhasilnya penulisan buku ini, keterlibatan para pendakwah dalam *fiqh al-da‘wah*, pemikatan hati mereka terhadap apa yang ada di sisi Allah Taala berupa rahmat, kelembutan, dan kasih sayang, serta penghadaman mutiara kata Aḥmad, al-Syāfi‘ī, al-Syāṭibī, dan Ibnu Taymiyyah—demi mengharap pengenalan mendalam terhadap hukum-hakam Allah serta apa yang berkait dengannya daripada maslahat dan maqasid. Kesemua itu tidak lain melainkan kerana ilmu tentang Allah bertingkat-tingkat: boleh sahaja seseorang menjadi pendakwah, namun dia kaku terhenti di martabat-martabat paling bawah tanpa banyak ilmu."
             },
             {
               "type": "p",
@@ -12065,10 +12065,10 @@ window.USUL_IFTA_DATA = {
               "ar": "إِنَّ إِحْيَاءَ فِقْهِ الدَّعْوَةِ يَجْعَلُكَ أَكْثَرَ عِلْماً بِاللَّهِ، وَيَنْقُلُكَ مِنْ دَرَجَةِ مَفْضُولٍ إِلَىٰ دَرَجَةِ فَاضِلٍ، وَمِنْ دَرَكٍ خَفِيضٍ إِلَىٰ «مَسَارٍ» سَامِقٍ، وَمِنْ ثَمَّ كَانَتِ النَّصِيحَةُ أَنْ لَا يَكُونَ كَفُّكَ خَالِياً مِنْ «أُصُولِ الِاجْتِهَادِ»."
             }
           ],
-          "summary": "Syeikh al-Rashid menutup seluruh rangkaian teori *fiqh al-da‘wah* dalam Juzuk 4 sebelum beralih ke Fasal 40 (contoh fatwa praktikal) dengan peringatan agung berpandukan hadis *«Inna atqākum wa a‘lamukum billāhi anā»* (`Fatḥ al-Bārī`, `1/77`): sesungguhnya ilmu mengenai Allah—sifat serta hukum-hakam syariat-Nya—bertingkat-tingkat! Ada pendakwah yang kaku pada kedudukan rendah tanpa banyak ilmu, sedangkan para pendakwah penggerak kebangkitan bagaikan elektron yang menyerap foton ketakwaan lalu melepaskan diri daripada tarikan nafsu untuk terbang di orbit tertinggi, memancarkan gelombang amar makruf dan nahi mungkar yang saling melengkapi sehingga bergema alunan jihad memakmurkan kehidupan. Justeru menghidupkan *fiqh al-da‘wah* mengangkat seseorang menuju martabat mulia dan diwasiatkan agar kitab *Uṣūl al-Iftā’* ini tidak lekang daripada genggaman.",
+          "summary": "Syeikh al-Rashid menutup seluruh rangkaian teori *fiqh al-da‘wah* dalam Juzuk 4 sebelum beralih ke Fasal 40 (contoh fatwa praktikal) dengan peringatan agung berpandukan hadis *«Inna atqākum wa a‘lamukum billāhi anā»* (`Fatḥ al-Bārī`, `1/77`): sesungguhnya ilmu mengenai Allah—sifat serta hukum-hakam syariat-Nya—bertingkat-tingkat! Ada pendakwah yang kaku pada kedudukan rendah tanpa banyak ilmu, sedangkan para pendakwah penggerak kebangkitan bagaikan elektron yang menyerap foton ketakwaan lalu melepaskan diri daripada tarikan nafsu untuk terbang di orbit tertinggi, memancarkan gelombang amar makruf dan nahi mungkar yang saling melengkapi sehingga bergema alunan jihad memakmurkan kehidupan. Justeru menghidupkan *fiqh al-da‘wah* mengangkat seseorang menuju martabat mulia dan diwasiatkan agar buku *Uṣūl al-Iftā’* ini tidak lekang daripada genggaman.",
           "keyPoints": [
             "Hadis Nabi SAW (*«Inna atqākum wa a‘lamukum billāhi anā»*, `Fatḥ al-Bārī`, `1/77`) menyingkap bahawa ilmu mengenai sifat dan hukum-hakam Allah mempunyai darjat bertingkat-tingkat yang menjadi hakikat iman.",
-            "Syeikh al-Rashid menyusun kitab ini dengan menukilkan mutiara ijtihad Aḥmad, al-Syāfi‘ī, al-Syāṭibī, dan Ibnu Taymiyyah agar pendakwah tidak kaku di darjat rendah tanpa penguasaan maqasid dan maslahat.",
+            "Syeikh al-Rashid menyusun buku ini dengan menukilkan mutiara ijtihad Aḥmad, al-Syāfi‘ī, al-Syāṭibī, dan Ibnu Taymiyyah agar pendakwah tidak kaku di darjat rendah tanpa penguasaan maqasid dan maslahat.",
             "Metafora sastera-fizik penutup teori: pendakwah kebangkitan bagaikan elektron yang mengumpul tenaga foton takwa, bebas menuju orbit lebih tinggi, lalu memancarkan dua gelombang serentak (*amar makruf* dan *nahi mungkar*) hingga memakmurkan kehidupan."
           ]
         }
@@ -13051,7 +13051,7 @@ window.USUL_IFTA_DATA = {
               "ar": "وَلَرُبَّمَا تَكُونُ بَعْضُ الدَّعَوَاتِ الْمُخَضْرَمَةِ قَدْ تَجَاوَزَتْ مِقْدَارَ هٰذَا الْحَدِيثِ، وَلٰكِنِّي أَظُنُّ أَنَّ مِثْلَ هٰذِهِ الْبُحُوثِ تَبْلُغُ الْأَقَاصِيَ، وَتُتَرْجَمُ إِلَىٰ لُغَاتٍ أُخْرَىٰ، لِتُوَافِيَ حَاجَةَ دَعَوَاتٍ نَاشِئَةٍ أَوْ مَا تَزَالُ تَرْتَقِي سُلَّمَ التَّطَوُّرِ، فَتُعِينَهَا عَلَىٰ أَنْ تَسْلُكَ السُّلُوكَ الشَّرْعِيَّ الصَّحِيحَ، وَتُعْفِيَهَا مِنْ أَخْطَاءَ، وَتَعْصِمَهَا مِنْ مِحَنٍ وَفِتَنٍ، وَتُوَحِّدَ الْفَهْمَ عِنْدَ رِجَالِ صَفِّهَا الدَّاخِلِيِّ، وَتَمْنَحَهَا عُنْصُرَ التَّنَاسُقِ فِي سِيَاسَاتِهَا الْخَارِجِيَّةِ، وَلِذٰلِكَ ارْتَضَيْتُ أَنْ أَنْشُرَهَا."
             }
           ],
-          "summary": "Pembuka *Khātimah* yang menjelaskan tujuan teras kitab *Uṣūl al-Iftā’*: menghimpunkan renungan fiqh yang bersebati dengan pengalaman lapangan bagi membantu gerakan Islam—terutamanya dakwah yang sedang bangkit serta bertapak naik—merangka perancangan teratur, perjalanan manhaji yang seimbang, tarbiah berkesedaran, kesatuan kefahaman dalaman, dan penyelarasan dasar luar.",
+          "summary": "Pembuka *Khātimah* yang menjelaskan tujuan teras buku *Uṣūl al-Iftā’*: menghimpunkan renungan fiqh yang bersebati dengan pengalaman lapangan bagi membantu gerakan Islam—terutamanya dakwah yang sedang bangkit serta bertapak naik—merangka perancangan teratur, perjalanan manhaji yang seimbang, tarbiah berkesedaran, kesatuan kefahaman dalaman, dan penyelarasan dasar luar.",
           "keyPoints": [
             "Gabungan teori fiqh dan pengalaman praktikal disediakan sebagai panduan perancangan, manhaj perjalanan, serta tarbiah berkesedaran.",
             "Kajian sebegini dijangka tersebar hingga ke rantau jauh dan diterjemahkan ke bahasa lain demi memelihara gerakan dakwah muda daripada ketergelinciran serta fitnah."
@@ -13063,7 +13063,7 @@ window.USUL_IFTA_DATA = {
           "num": "K.2",
           "page": 333,
           "section": "khatimah",
-          "title": "Metodologi usul dalam kitab ini menolak pihak yang cuba menjadikan maqasid sebagai pengganti nas syarak",
+          "title": "Metodologi usul dalam buku ini menolak pihak yang cuba menjadikan maqasid sebagai pengganti nas syarak",
           "titleAr": "الْمَنْهَجِيَّةُ الْأُصُولِيَّةُ الَّتِي حَوَاهَا الْكِتَابُ تُفَنِّدُ مَنْ يُرِيدُ جَعْلَ الْمَقَاصِدِ بَدِيلاً",
           "status": "complete",
           "wordCount": 309,
@@ -13077,11 +13077,11 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Sudah jelas di sisiku sejak sekian lama bahawa metodologi fiqh yang ketat kadangkala mengundang kebosanan ataupun sukar difahami oleh orang yang ketiadaan syeikh pembimbing; oleh sebab itu aku tidak menolak untuk mencampurkan perbicaraan dengan laporan realiti serta sentuhan-sentuhan emosi pada sesetengah waktu demi memecahkan ketegangan kekakuannya. Kesukaran tajuk pula tidak menghalangku daripada terus mendesak untuk meletakkan himpunan usul fiqh ini ke hadapan para pendakwah—kerana aku mahu ia menjadi jawapan menyeluruh terhadap satu seruan baharu yang memusuhi usul, yang mana segelintir pihak yang terkenal dengan kelonggaran iltizam syarak sengaja memperdayakan para pendakwah melaluinya demi meluluskan pandangan-pandangan longgar mereka apabila kesedaran usul lenyap dalam kalangan penggerak dakwah! Inilah intipati kitab ini dan rahsia masa penerbitannya; aku berharap para pemimpin dakwah bekerjasama denganku dengan memasukkan pengajian kitab ini ke dalam sukatan tarbiyah bagi membendung bisikan-bisikan yang meremehkan neraca usul, yang cuba meloloskan diri daripada sebahagian kelaziman syarak atas nama pembaharuan dan kemodenan serta mengada-adakan sambutan terhadap maqasid syarak lalu menonjolkannya sebagai pengganti kepada ilmu usul."
+              "text": "Sudah jelas di sisiku sejak sekian lama bahawa metodologi fiqh yang ketat kadangkala mengundang kebosanan ataupun sukar difahami oleh orang yang ketiadaan syeikh pembimbing; oleh sebab itu aku tidak menolak untuk mencampurkan perbicaraan dengan laporan realiti serta sentuhan-sentuhan emosi pada sesetengah waktu demi memecahkan ketegangan kekakuannya. Kesukaran tajuk pula tidak menghalangku daripada terus mendesak untuk meletakkan himpunan usul fiqh ini ke hadapan para pendakwah—kerana aku mahu ia menjadi jawapan menyeluruh terhadap satu seruan baharu yang memusuhi usul, yang mana segelintir pihak yang terkenal dengan kelonggaran iltizam syarak sengaja memperdayakan para pendakwah melaluinya demi meluluskan pandangan-pandangan longgar mereka apabila kesedaran usul lenyap dalam kalangan penggerak dakwah! Inilah intipati buku ini dan rahsia masa penerbitannya; aku berharap para pemimpin dakwah bekerjasama denganku dengan memasukkan pengajian buku ini ke dalam sukatan tarbiyah bagi membendung bisikan-bisikan yang meremehkan neraca usul, yang cuba meloloskan diri daripada sebahagian kelaziman syarak atas nama pembaharuan dan kemodenan serta mengada-adakan sambutan terhadap maqasid syarak lalu menonjolkannya sebagai pengganti kepada ilmu usul."
             },
             {
               "type": "p",
-              "text": "Sesungguhnya kitab ini ialah suatu «pembentukan semula» bagi kesedaran dakwah, pemberontakan ke atas khayalan, dan penghidupan semula sunnah-sunnah ijtihad dalam fiqh dakwah serta siasah. Dahulu aku sentiasa memahami bahawa «ilmu tidak diletakkan pada bukan ahlinya dan tidak dituturkan melainkan kepada sesiapa yang memahaminya» sepertimana kata Ibnu Ḥajar,[551] lalu kerana itu aku cenderung kepada pengkhususan perbahasan ijtihad dengan membataskannya kepada pendakwah senior yang memahami maksud-maksudnya serta meletakkan kata-kata pada tempatnya—disebabkan pemahaman kedua-duanya bergantung kepada wujudnya pendedahan pengalaman dan latar belakang syarak. Akan tetapi keluasan kawasan serta tersebarnya dakwah dengan pujian kepada Allah di lapan puluh buah negara menjadikan pengkhususan itu sukar; maka aku cenderung menyebarkannya secara umum serta menyampaikannya ke seluruh pelosok dunia sekalipun disertai kebarangkalian campur tangan segelintir orang yang kosong daripada ilmu dan pengalaman, kerana keberatan sudut kemanfaatan lebih besar insya-Allah."
+              "text": "Sesungguhnya buku ini ialah suatu «pembentukan semula» bagi kesedaran dakwah, pemberontakan ke atas khayalan, dan penghidupan semula sunnah-sunnah ijtihad dalam fiqh dakwah serta siasah. Dahulu aku sentiasa memahami bahawa «ilmu tidak diletakkan pada bukan ahlinya dan tidak dituturkan melainkan kepada sesiapa yang memahaminya» sepertimana kata Ibnu Ḥajar,[551] lalu kerana itu aku cenderung kepada pengkhususan perbahasan ijtihad dengan membataskannya kepada pendakwah senior yang memahami maksud-maksudnya serta meletakkan kata-kata pada tempatnya—disebabkan pemahaman kedua-duanya bergantung kepada wujudnya pendedahan pengalaman dan latar belakang syarak. Akan tetapi keluasan kawasan serta tersebarnya dakwah dengan pujian kepada Allah di lapan puluh buah negara menjadikan pengkhususan itu sukar; maka aku cenderung menyebarkannya secara umum serta menyampaikannya ke seluruh pelosok dunia sekalipun disertai kebarangkalian campur tangan segelintir orang yang kosong daripada ilmu dan pengalaman, kerana keberatan sudut kemanfaatan lebih besar insya-Allah."
             }
           ],
           "arabicBlocks": [
@@ -13098,10 +13098,10 @@ window.USUL_IFTA_DATA = {
               "ar": "إِنَّ هٰذَا الْكِتَابَ هُوَ «إِعَادَةُ صِيَاغَةٍ» لِلْوَعْيِ الدَّعْوِيِّ، وَتَمَرُّدٌ عَلَىٰ أَوْهَامٍ، وَإِحْيَاءٌ لِسُنَنِ الِاجْتِهَادِ فِي فِقْهِ الدَّعْوَةِ وَالسِّيَاسَةِ، وَكُنْتُ أَفْهَمُ دَائِماً (أَنَّ الْعِلْمَ لَا يُودَعُ عِنْدَ غَيْرِ أَهْلِهِ، وَلَا يُحَدَّثُ بِهِ إِلَّا مَنْ يَعْقِلُهُ) كَمَا يَقُولُ ابْنُ حَجَرٍ[551]، وَأَمِيلُ بِسَبَبِ ذٰلِكَ إِلَىٰ خُصُوصِيَّةِ مَبَاحِثِ الِاجْتِهَادِ وَقَصْرِهَا عَلَىٰ دُعَاةٍ قُدَمَاءَ يَفْقَهُونَ مَرَامِيَهَا وَيُنْزِلُونَ الْكَلَامَ مَنَازِلَهُ، وَذٰلِكَ لِتَوَقُّفِ فَهْمِهِمَا عَلَىٰ وُجُودِ مُعَانَاةٍ تَجْرِيبِيَّةٍ وَخَلْفِيَّةٍ شَرْعِيَّةٍ، وَلٰكِنَّ سَعَةَ الرُّقْعَةِ وَانْتِشَارَ الدَّعْوَةِ بِحَمْدِ اللَّهِ فِي ثَمَانِينَ بَلَدٍ جَعَلَ التَّخْصِيصَ صَعْباً، فَمِلْتُ إِلَىٰ تَعْمِيمِهَا وَإِيصَالِهَا إِلَىٰ أَنْحَاءِ الْعَالَمِ مَعَ مَا قَدْ يُخَالِطُ ذٰلِكَ مِنْ احْتِمَالِ فُضُولِ بَعْضِ الْعُرَاةِ عَنِ الْعِلْمِ وَالتَّجْرِيبِ، إِذْ رُجْحَانُ الِانْتِفَاعِ أَكْبَرُ إِنْ شَاءَ اللَّهُ."
             }
           ],
-          "summary": "Pengarang menjelaskan rahsia di sebalik penyertaan realiti serta sentuhan emosi bagi memecah kekakuan huraian usul, serta menegaskan matlamat utama kitab ini sebagai jawapan tuntas terhadap seruan longgar yang memuja *maqāṣid syar‘iyyah* secara dibuat-buat untuk melepaskan diri daripada kewajipan nas dan neraca ilmu usul. Beliau turut menerangkan pertimbangannya menyebarkan kitab ini secara meluas ke 80 negara mengatasi kegusaran awal tentang kecenderungan Ibnu Ḥajar (`Fatḥ al-Bārī`, `12/160`).",
+          "summary": "Pengarang menjelaskan rahsia di sebalik penyertaan realiti serta sentuhan emosi bagi memecah kekakuan huraian usul, serta menegaskan matlamat utama buku ini sebagai jawapan tuntas terhadap seruan longgar yang memuja *maqāṣid syar‘iyyah* secara dibuat-buat untuk melepaskan diri daripada kewajipan nas dan neraca ilmu usul. Beliau turut menerangkan pertimbangannya menyebarkan buku ini secara meluas ke 80 negara mengatasi kegusaran awal tentang kecenderungan Ibnu Ḥajar (`Fatḥ al-Bārī`, `12/160`).",
           "keyPoints": [
             "Penghujahan usul diselang-selikan laporan realiti dan sentuhan jiwa supaya tidak membosankan pembaca yang kehilangan mursyid pembimbing.",
-            "Kitab ini membantah pihak beriltizam longgar yang menggunakan slogan 'pembaharuan' dan 'maqasid' sebagai ganti kepada neraca ilmu usul serta tuntutan syarak.",
+            "Buku ini membantah pihak beriltizam longgar yang menggunakan slogan 'pembaharuan' dan 'maqasid' sebagai ganti kepada neraca ilmu usul serta tuntutan syarak.",
             "Keluasan dakwah di lapan puluh negara mendorong pengarang menerbitkan perbahasan ijtihad ini untuk khalayak umum kerana manfaatnya jauh lebih berat berbanding risiko."
           ]
         },
@@ -13125,7 +13125,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Turut dihajatkan agar kitab ini menjadi perangsang kepada bakat-bakat para pendakwah berstatus pimpinan dalam berijtihad, serta usaha menolak takdir kejahilan, berfatwa mengikut sangkaan, dan bersandar kepada taklid melalui takdir ilmu, pendalilan berteraskan Sunnah, dan latihan istinbat yang merdeka."
+              "text": "Turut dihajatkan agar buku ini menjadi perangsang kepada bakat-bakat para pendakwah berstatus pimpinan dalam berijtihad, serta usaha menolak takdir kejahilan, berfatwa mengikut sangkaan, dan bersandar kepada taklid melalui takdir ilmu, pendalilan berteraskan Sunnah, dan latihan istinbat yang merdeka."
             },
             {
               "type": "p",
@@ -13194,7 +13194,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Antara hasil terpenting tersebarnya kitab ini ke hadapan para pendakwah terletak pada pembentukan keyakinan dalam diri mereka bahawa kepimpinan Islam tidak lain melainkan suatu amal keimanan yang seiring dengan ilmu syarak dan prestasi ketamadunan, serta ia bukanlah suatu perusahaan mudah apabila kita mahu menjaga tahap kesempurnaan padanya! Oleh sebab itu tidaklah wajar bagi sesiapa yang belum mantap kakinya dalam ketiga-tiga medan tersebut menghulurkan tengkuknya mencalonkan diri untuk jawatan kepimpinan; dan sesiapa yang ingin beribadah dengannya—dan sebaik-baik ibadah ialah kepimpinan—hendaklah dia melekatkan dahinya lebih lama dalam sujud, bersungguh-sungguh meluangkan masa paling luas bersama kitab-kitab sahih (*al-Ṣiḥāḥ*) serta himpunan-himpunan fiqh, serta mencapai tahap paling jauh dalam kesyumulan."
+              "text": "Antara hasil terpenting tersebarnya buku ini ke hadapan para pendakwah terletak pada pembentukan keyakinan dalam diri mereka bahawa kepimpinan Islam tidak lain melainkan suatu amal keimanan yang seiring dengan ilmu syarak dan prestasi ketamadunan, serta ia bukanlah suatu perusahaan mudah apabila kita mahu menjaga tahap kesempurnaan padanya! Oleh sebab itu tidaklah wajar bagi sesiapa yang belum mantap kakinya dalam ketiga-tiga medan tersebut menghulurkan tengkuknya mencalonkan diri untuk jawatan kepimpinan; dan sesiapa yang ingin beribadah dengannya—dan sebaik-baik ibadah ialah kepimpinan—hendaklah dia melekatkan dahinya lebih lama dalam sujud, bersungguh-sungguh meluangkan masa paling luas bersama kitab-kitab sahih (*al-Ṣiḥāḥ*) serta himpunan-himpunan fiqh, serta mencapai tahap paling jauh dalam kesyumulan."
             }
           ],
           "arabicBlocks": [
@@ -13227,7 +13227,7 @@ window.USUL_IFTA_DATA = {
           "num": "K.5",
           "page": 335,
           "section": "khatimah",
-          "title": "Kelayakan kitab ini dijadikan silibus induk para da‘i dan matan cadangan mazhab Fiqh al-Da‘wah",
+          "title": "Kelayakan buku ini dijadikan silibus induk para da‘i dan matan cadangan mazhab Fiqh al-Da‘wah",
           "titleAr": "يَلِيقُ لِهٰذَا الْكِتَابِ أَنْ يَكُونَ مَنْهَجاً عَامّاً لِلدُّعَاةِ وَمَتْناً مُقْتَرَحاً لِمَذْهَبِ فِقْهِ الدَّعْوَةِ",
           "status": "complete",
           "wordCount": 341,
@@ -13239,11 +13239,11 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Berpaksikan tuntutan-tuntutan tersebut serta demi mengukuhkan perasaan ini dan roh pembinaan asas (*ta’ṣīl*), aku mencadangkan agar kitab ini dijadikan kitab sukatan manhaj dalam kalangan penggerak dakwah."
+              "text": "Berpaksikan tuntutan-tuntutan tersebut serta demi mengukuhkan perasaan ini dan roh pembinaan asas (*ta’ṣīl*), aku mencadangkan agar buku ini dijadikan kitab sukatan manhaj dalam kalangan penggerak dakwah."
             },
             {
               "type": "p",
-              "text": "Aku sendiri berasa takjub terhadap diriku pada penutup kitab ini bagaimana aku mendakwa kitab ini hanyalah tentang *uṣūl fiqh al-da‘wah* seakan-akan aku memisahkan antara jenis-jenis ilmu! Hakikatnya kitab ini ialah kitab usul, ya—tetapi ia juga kitab perancangan; kerana bagaimana mungkin engkau merangka pelan dakwahmu tanpa mengambil kira segala kaedah, neraca, serta pemerhatian ini kecil mahupun besarnya?"
+              "text": "Aku sendiri berasa takjub terhadap diriku pada penutup buku ini bagaimana aku mendakwa buku ini hanyalah tentang *uṣūl fiqh al-da‘wah* seakan-akan aku memisahkan antara jenis-jenis ilmu! Hakikatnya buku ini ialah kitab usul, ya—tetapi ia juga kitab perancangan; kerana bagaimana mungkin engkau merangka pelan dakwahmu tanpa mengambil kira segala kaedah, neraca, serta pemerhatian ini kecil mahupun besarnya?"
             },
             {
               "type": "p",
@@ -13251,7 +13251,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Demikian juga kitab ini ialah kitab tarbiah: ia mengajar para pendakwah erti takwa dalam maknanya yang terperinci lagi praktikal, mengarahkan mereka ke arah kemuliaan diri, serta menanam ke dalam lubuk jiwa mereka pemikiran bermanahj dan keupayaan berfikir secara mantik—dan bukankah kelebihan kita mengatasi orang ramai hanyalah dengan perkara sebegini?"
+              "text": "Demikian juga buku ini ialah kitab tarbiah: ia mengajar para pendakwah erti takwa dalam maknanya yang terperinci lagi praktikal, mengarahkan mereka ke arah kemuliaan diri, serta menanam ke dalam lubuk jiwa mereka pemikiran bermanahj dan keupayaan berfikir secara mantik—dan bukankah kelebihan kita mengatasi orang ramai hanyalah dengan perkara sebegini?"
             },
             {
               "type": "p",
@@ -13263,7 +13263,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Oleh sebab itu aku berazam—insya-Allah—untuk meringkaskan kitab ini dalam sebuah ringkasan padat (*mukhtaṣar*) serta mencetaknya dengan huruf kecil supaya di tangan setiap pendakwah ada senaskhah yang membantunya memandang secara menyeluruh kepada fiqh dakwah berkali-kali sehingga menghadirkan makna-maknanya menjadi tabiat semula jadi pada dirinya; dalam masa yang sama para murabbi serta anggota lama menghuraikan isi kandungan tersebut kepada generasi naik dan ahli baharu bersandarkan matan kitab besar ini. Malah terlintas dalam fikiranku suatu gagasan lebih jauh: agar aku memberi syarah tepi (*taḥsyiyah*) kepada ringkasan itu kelak dengan ringkasan-ringkasan lain daripada seluruh kitabku dalam fiqh dakwah, bermula daripada *al-Munṭalaq* sehinggalah *al-Masār*, supaya ringkasan itu merangkumi keseluruhan «mazhab fiqh dakwah»!"
+              "text": "Oleh sebab itu aku berazam—insya-Allah—untuk meringkaskan buku ini dalam sebuah ringkasan padat (*mukhtaṣar*) serta mencetaknya dengan huruf kecil supaya di tangan setiap pendakwah ada senaskhah yang membantunya memandang secara menyeluruh kepada fiqh dakwah berkali-kali sehingga menghadirkan makna-maknanya menjadi tabiat semula jadi pada dirinya; dalam masa yang sama para murabbi serta anggota lama menghuraikan isi kandungan tersebut kepada generasi naik dan ahli baharu bersandarkan matan kitab besar ini. Malah terlintas dalam fikiranku suatu gagasan lebih jauh: agar aku memberi syarah tepi (*taḥsyiyah*) kepada ringkasan itu kelak dengan ringkasan-ringkasan lain daripada seluruh bukuku dalam fiqh dakwah, bermula daripada *al-Munṭalaq* sehinggalah *al-Masār*, supaya ringkasan itu merangkumi keseluruhan «mazhab fiqh dakwah»!"
             }
           ],
           "arabicBlocks": [
@@ -13302,7 +13302,7 @@ window.USUL_IFTA_DATA = {
           ],
           "summary": "Pengarang mencadangkan *Uṣūl al-Iftā’* sebagai buku teks manhaj dalam kalangan pendakwah kerana ia merangkumi empat dimensi serentak: ilmu usul, perancangan strategik (bersama *al-Masār* dan *Ṣinā‘at al-Ḥayāh*), tarbiah takwa yang terperinci lagi membina kekuatan logik, serta rekod sejarah dakwah sejagat melalui tajuk-tajuk kecilnya yang bertenaga. Beliau turut berkongsi cita-cita meringkaskannya menjadi *matan* padat berserta syarah daripada siri lengkap *Iḥyā’ Fiqh al-Da‘wah*.",
           "keyPoints": [
-            "Kitab ini bukan sekadar buku usul, bahkan merangkap buku perancangan dakwah, kitab tarbiah ke arah kemuliaan dan pemikiran sistematik, serta catatan sejarah dakwah global.",
+            "Buku ini bukan sekadar buku usul, bahkan merangkap buku perancangan dakwah, kitab tarbiah ke arah kemuliaan dan pemikiran sistematik, serta catatan sejarah dakwah global.",
             "Rancangan pengarang untuk menyusun ringkasan padat (*mukhtaṣar*) bercetak kecil agar mudah dihafaz dan dijadikan rujukan matan bagi keseluruhan *Mażhab Fiqh al-Da‘wah* (dari *al-Munṭalaq* hingga *al-Masār*)."
           ]
         },
@@ -13326,7 +13326,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Kenyataanku bahawa seorang pendakwah mampu menghadirkan makna-makna sehingga menjadi tabiat semula jadi pada dirinya bukanlah ucapan melulu; kerana penyusunan bab dan pembahagian (*al-tabwīb wa al-tajzī’*) yang aku praktikkan dalam kitab ini mampu berkhidmat kepada pengkaji fiqh sepertimana khidmat pengkatalogan pengkelasan bagi pemilik perpustakaan dalam mengagihkan kitab kepada himpunan-himpunan—bagaimana ia meletakkan kitab-kitab mengikut susunan yang layak baginya lalu penuntut ilmu mencarinya di tempat-tempat jangkaan kewujudannya dan tangannya segera mencapainya; begitulah halnya pengkaji fiqh! Apabila dia meneliti suatu isu dalam fiqh dakwah, dia mencarinya menerusi lokasi yang terlintas dalam fikirannya, lalu melihat hal-hal seumpama dan berdekatan dengannya serta memerhati aspek perbezaannya daripada perkara sebelum dan sesudahnya. Hal itu tidak lain melainkan hasil kerja kami menyusun butiran-butiran fiqh serta menghubungkan setiap masalah kepada padanannya dalam menghimpunkannya di bawah satu kaedah atau teori apabila bersatu ilah dan sebabnya ataupun serupa permulaan serta natijahnya; kemudian diikuti pula oleh apa yang dituntut oleh penyusunan bab ini berupa proses berlawanan yang menyempurnakan maksud menerusi pencerakinan analitikal (*al-tajzi’ah al-taḥlīliyyah*) terhadap sebahagian fenomena dan amalan, dengan menghitung komponen-komponennya sehingga keseluruhan garapan lebih hampir kepada hasil kerja ahli *al-asybāh wa al-naẓā’ir* diikuti hasil kerja ahli *al-furūq*."
+              "text": "Kenyataanku bahawa seorang pendakwah mampu menghadirkan makna-makna sehingga menjadi tabiat semula jadi pada dirinya bukanlah ucapan melulu; kerana penyusunan bab dan pembahagian (*al-tabwīb wa al-tajzī’*) yang aku praktikkan dalam buku ini mampu berkhidmat kepada pengkaji fiqh sepertimana khidmat pengkatalogan pengkelasan bagi pemilik perpustakaan dalam mengagihkan kitab kepada himpunan-himpunan—bagaimana ia meletakkan kitab-kitab mengikut susunan yang layak baginya lalu penuntut ilmu mencarinya di tempat-tempat jangkaan kewujudannya dan tangannya segera mencapainya; begitulah halnya pengkaji fiqh! Apabila dia meneliti suatu isu dalam fiqh dakwah, dia mencarinya menerusi lokasi yang terlintas dalam fikirannya, lalu melihat hal-hal seumpama dan berdekatan dengannya serta memerhati aspek perbezaannya daripada perkara sebelum dan sesudahnya. Hal itu tidak lain melainkan hasil kerja kami menyusun butiran-butiran fiqh serta menghubungkan setiap masalah kepada padanannya dalam menghimpunkannya di bawah satu kaedah atau teori apabila bersatu ilah dan sebabnya ataupun serupa permulaan serta natijahnya; kemudian diikuti pula oleh apa yang dituntut oleh penyusunan bab ini berupa proses berlawanan yang menyempurnakan maksud menerusi pencerakinan analitikal (*al-tajzi’ah al-taḥlīliyyah*) terhadap sebahagian fenomena dan amalan, dengan menghitung komponen-komponennya sehingga keseluruhan garapan lebih hampir kepada hasil kerja ahli *al-asybāh wa al-naẓā’ir* diikuti hasil kerja ahli *al-furūq*."
             },
             {
               "type": "p",
@@ -13377,7 +13377,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Begitulah aku menyangkamu wahai saudara pendakwah bahawa engkau telah pun memerhati—sesudah pembentangan barang dagangan kami ini—apa yang kami sasarkan berupa pemantapan kaedah (*taq‘īd*) yang membantu memecahkan cabang-cabang hukum (*furū‘*) di atas usulnya, serta penyingkapan terhadap prinsip-prinsip silam yang terungkap pada lidah fuqaha salaf dalam fiqh dakwah; cuma pengutipan fatwa warisan yang amat kami jaga untuk menzahirkannya ini telah sampai kepadamu dalam keadaan tidak lengkap, maka wajarlah engkau melengkapkannya dengan merujuk kepada siri-siri lain dalam *Iḥyā’ Fiqh al-Da‘wah*, memandangkan tuntutan kesegeraan sepanjang tahun-tahun lalu telah mengharuskan kami memetik mutiara-mutiara ucapan salaf yang sepatutnya bertempat dalam kitab ini, namun telah mengisi tempat-tempat gantian dalam *al-Munṭalaq*, *al-‘Awā’iq*, *al-Masār*, dan *al-‘Ayn*—penelaahanmu terhadap kalam fuqaha di sana akan melengkapkan gambaran yang kurang di sini."
+              "text": "Begitulah aku menyangkamu wahai saudara pendakwah bahawa engkau telah pun memerhati—sesudah pembentangan barang dagangan kami ini—apa yang kami sasarkan berupa pemantapan kaedah (*taq‘īd*) yang membantu memecahkan cabang-cabang hukum (*furū‘*) di atas usulnya, serta penyingkapan terhadap prinsip-prinsip silam yang terungkap pada lidah fuqaha salaf dalam fiqh dakwah; cuma pengutipan fatwa warisan yang amat kami jaga untuk menzahirkannya ini telah sampai kepadamu dalam keadaan tidak lengkap, maka wajarlah engkau melengkapkannya dengan merujuk kepada siri-siri lain dalam *Iḥyā’ Fiqh al-Da‘wah*, memandangkan tuntutan kesegeraan sepanjang tahun-tahun lalu telah mengharuskan kami memetik mutiara-mutiara ucapan salaf yang sepatutnya bertempat dalam buku ini, namun telah mengisi tempat-tempat gantian dalam *al-Munṭalaq*, *al-‘Awā’iq*, *al-Masār*, dan *al-‘Ayn*—penelaahanmu terhadap kalam fuqaha di sana akan melengkapkan gambaran yang kurang di sini."
             },
             {
               "type": "p",
@@ -13389,7 +13389,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Tidak dapat tidak bagiku untuk mengakui bahawa diriku—sesudah menyempurnakan penulisan kitab ini—mendapati diriku berada di bawah paras yang aku cita-citakan dari sudut ijtihad; maka aku merasakan diriku tidak mengistinbatkan hukum baharu melainkan sedikit sahaja, dan keupayaanku tidak berdaya memanfaatkan usul serta kaedah secara meluas untuk mendatangkan penyelesaian dan fatwa bagi isu-isu dakwah semasa! Akan tetapi aku menyangka diriku telah membawakan suatu ganti buat para pendakwah bagi kekurangan tersebut yang tersembunyi dalam metodologi penyelidikan: sesungguhnya aku telah mengagihkan makna-makna secara seimbang, meletakkan nas-nas pada tempat-tempatnya yang layak, menghimpunkan bentuk-bentuk sepadan dan bandingan, membawakan konteks serta susunan bertingkat dalam membentuk isu dan menghuraikan bahagian-bahagian, turutan, serta pecahannya; aku mendahulukan mana patut didahulukan, mengemudiankan, menggabungkan, serta membezakan—sehingga terbinalah struktur bentuk bagi teori-teori yang aku dakwa lebih hampir kepada kesyumulan dan kajian menyeluruh! Dengan itu aku telah membuka ruang buat pengkaji fiqh yang berniat berijtihad dalam fiqh dakwah suatu pandangan umum ke atas pentas keprihatinan dakwah serta tinjauan menyeluruh dari atas terhadap tindak balas para fuqaha terdahulu, logik mereka, dan fatwa-fatwa mereka—yang saling melengkapi dengan sumbangan-sumbangan moden serta semasa! Kesemua itu kini menjadi satu metodologi komprehensif yang sempurna—pada nilaian tepatnya merupakan instrumen mujtahid terkemudian yang menyusuliku; penggunaannya oleh beliau menjadikannya lebih hampir kepada ketepatan berfatwa serta lebih jauh daripada keganjilan! Memadailah bagiku dan bagi ahli-ahli ijtihad sesudahku untukku merujuk kepada hal ini dan mereka pun merujuk kepadanya; memandangkan binaan fiqh masih terus memanjat tinggi ke atas sambil menambah ilmu baharu di atas warisan silam—hampir sahaja kajian bersemayam di atas satu puncak, sudah terserlah kepadanya kilauan ketinggian yang lebih agung, lalu disambung kembali dan tidak akan putus-putus terus menjulang tinggi."
+              "text": "Tidak dapat tidak bagiku untuk mengakui bahawa diriku—sesudah menyempurnakan penulisan buku ini—mendapati diriku berada di bawah paras yang aku cita-citakan dari sudut ijtihad; maka aku merasakan diriku tidak mengistinbatkan hukum baharu melainkan sedikit sahaja, dan keupayaanku tidak berdaya memanfaatkan usul serta kaedah secara meluas untuk mendatangkan penyelesaian dan fatwa bagi isu-isu dakwah semasa! Akan tetapi aku menyangka diriku telah membawakan suatu ganti buat para pendakwah bagi kekurangan tersebut yang tersembunyi dalam metodologi penyelidikan: sesungguhnya aku telah mengagihkan makna-makna secara seimbang, meletakkan nas-nas pada tempat-tempatnya yang layak, menghimpunkan bentuk-bentuk sepadan dan bandingan, membawakan konteks serta susunan bertingkat dalam membentuk isu dan menghuraikan bahagian-bahagian, turutan, serta pecahannya; aku mendahulukan mana patut didahulukan, mengemudiankan, menggabungkan, serta membezakan—sehingga terbinalah struktur bentuk bagi teori-teori yang aku dakwa lebih hampir kepada kesyumulan dan kajian menyeluruh! Dengan itu aku telah membuka ruang buat pengkaji fiqh yang berniat berijtihad dalam fiqh dakwah suatu pandangan umum ke atas pentas keprihatinan dakwah serta tinjauan menyeluruh dari atas terhadap tindak balas para fuqaha terdahulu, logik mereka, dan fatwa-fatwa mereka—yang saling melengkapi dengan sumbangan-sumbangan moden serta semasa! Kesemua itu kini menjadi satu metodologi komprehensif yang sempurna—pada nilaian tepatnya merupakan instrumen mujtahid terkemudian yang menyusuliku; penggunaannya oleh beliau menjadikannya lebih hampir kepada ketepatan berfatwa serta lebih jauh daripada keganjilan! Memadailah bagiku dan bagi ahli-ahli ijtihad sesudahku untukku merujuk kepada hal ini dan mereka pun merujuk kepadanya; memandangkan binaan fiqh masih terus memanjat tinggi ke atas sambil menambah ilmu baharu di atas warisan silam—hampir sahaja kajian bersemayam di atas satu puncak, sudah terserlah kepadanya kilauan ketinggian yang lebih agung, lalu disambung kembali dan tidak akan putus-putus terus menjulang tinggi."
             },
             {
               "type": "quote",
@@ -13453,11 +13453,11 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Aku menyangka bahawa seorang mufti dakwah di setiap negara, apabila mahu menguasai ketepatan berfatwa dalam isu-isu baharu (*al-nawāzil*) yang dihadapi oleh dakwah, maka jalan paling dekat menuju ke situ ialah dia meluangkan daripada masanya empat jam pada setiap kali berfatwa—menelaah pantas dalam setiap satu jam salah satu bahagian kitab ini—mudah-mudahan dia menemui butiran logik dan dalil-dalil fatwanya tersembunyi celah lipatan bab-bab serta di antara baris-baris kata, ataupun imbasan menyeluruh ini bakal mengingatkannya akan sebahagian komponen hujah dan bukti yang pernah dilupakannya serta terhijab daripada fikirannya kaitan isu tersebut dengan tajuk fatwa yang dikehendaki, lalu imbasan tersebut menjadi pencetus kepada dasar pemikirannya."
+              "text": "Aku menyangka bahawa seorang mufti dakwah di setiap negara, apabila mahu menguasai ketepatan berfatwa dalam isu-isu baharu (*al-nawāzil*) yang dihadapi oleh dakwah, maka jalan paling dekat menuju ke situ ialah dia meluangkan daripada masanya empat jam pada setiap kali berfatwa—menelaah pantas dalam setiap satu jam salah satu bahagian buku ini—mudah-mudahan dia menemui butiran logik dan dalil-dalil fatwanya tersembunyi celah lipatan bab-bab serta di antara baris-baris kata, ataupun imbasan menyeluruh ini bakal mengingatkannya akan sebahagian komponen hujah dan bukti yang pernah dilupakannya serta terhijab daripada fikirannya kaitan isu tersebut dengan tajuk fatwa yang dikehendaki, lalu imbasan tersebut menjadi pencetus kepada dasar pemikirannya."
             },
             {
               "type": "p",
-              "text": "Para imam fiqh dan usul hampir bersepakat bahawa kewujudan seorang mujtahid pada setiap zaman ialah fardu kifayah, serta sekiranya para ulama berasa malas untuk salah seorang daripada mereka mencapai martabat ini bagi mencukupkan keperluan manusia terhadap fatwa dalam isu-isu baharu, maka kesemuanya menanggung dosa akibat sikap culas mereka; Imam al-Suyūṭī telah pun membentangkan ucapan-ucapan salaf dalam isu ini menerusi kitabnya *«al-Radd ‘alā Man Akhlada ilā al-Arḍ wa Jahila anna al-Ijtihād fī Kull ‘Aṣr Farḍ»*. Kita tidak berjuang di sini untuk membuktikan kewajipan berijtihad dalam fiqh umum kerana tajuk kitab ini tidak merangkuminya, tetapi kita mewajibkan agar dakwah Islam mempunyai mujtahid yang memfatwakannya dalam isu-isu fiqh dakwah serta hubungannya bersama parti-parti, kerajaan-kerajaan dunia Islam, dan negara-negara kafir, di samping memfatwakannya dalam hal ehwal dalaman serta hukum-hukum yang mengawal hubungan pemimpin dakwah dengan pengikut mereka dalam kalangan para pendakwah. Hampir-hampir hari ini Yang Berbahagia Syeikh al-Qaraḍāwī menjadi mujtahid umum dalam fiqh dakwah yang kata-katanya menjadi pemutus muktamad! Asalnya para pemimpin sendirilah ahli ijtihad sebagai qiyas ke atas sifat ijtihad yang disyaratkan pada imam kaum Muslimin; namun darurat telah memaksa majoriti pendakwah menggugurkan syarat ini dalam perlembagaan jemaah dan mengharuskan pendahuluan orang bukan mujtahid—perkara ini menuntut agar para pemimpin mendapatkan bantuan seorang mujtahid yang berijtihad dan menyatakan secara tegas lagi yakin bahawa fatwa syarak dalam perkara-perkara baharu ialah sekian-sekian. Akan tetapi kerumitan hidup moden dari sudut lain mewajibkan langkah melangkaui kebergantungan kepada fatwa seorang mujtahid tunggal menuju penubuhan sebuah **majlis ijtihad bagi pengeluar fatwa dakwah** yang dianggotai oleh sejumlah fuqaha daripada pelbagai bidang kepakaran demi membentuk pandangan-pandangan kolektif yang diperkukuh oleh keputusan majlis-majlis syura; sementara kemudahan sivil yang tersedia pada hari ini serta rekaan-rekaan moden mampu melicinkan tugas majlis ijtihad ini. Kita telah pun menyaksikan kebingungan dan keraguan dalam kalangan ramai pemimpin serta fuqaha dakwah dalam mencatat, mematangkan, serta memuktamadkan pandangan-pandangan penting untuk memutuskan isu penyertaan pilihan raya parlimen, penyertaan dalam pemerintahan, berpakat dengan parti bukan Islam, dan seumpamanya—hinggakan ia memakan masa begitu panjang diiringi perdebatan serta ketakutan! Hal itu menjadikan penubuhan majlis ijtihad ini sebagai wasilah menghuraikan kemelut; malah sewajarnya kita menubuhkannya dengan segera kerana suasana dakwah kini semakin hangat, hampir mencapai kematangan, serta pengukuhan kuasa (*tamkīn*) kian dekat dengan izin Allah—justeru keperluan terhadap fatwa akan semakin meningkat, dan isu-isu baharu bakal muncul bagi dakwah mengikut kadar hubungan, aktiviti, cabaran, pelan, serta pendirian politik dan jihad yang diterokainya; keperluan itu tidak sekali-kali akan tertampung melainkan menerusi ijtihad kolektif yang berpusat pada majlis ijtihad tersebut."
+              "text": "Para imam fiqh dan usul hampir bersepakat bahawa kewujudan seorang mujtahid pada setiap zaman ialah fardu kifayah, serta sekiranya para ulama berasa malas untuk salah seorang daripada mereka mencapai martabat ini bagi mencukupkan keperluan manusia terhadap fatwa dalam isu-isu baharu, maka kesemuanya menanggung dosa akibat sikap culas mereka; Imam al-Suyūṭī telah pun membentangkan ucapan-ucapan salaf dalam isu ini menerusi kitabnya *«al-Radd ‘alā Man Akhlada ilā al-Arḍ wa Jahila anna al-Ijtihād fī Kull ‘Aṣr Farḍ»*. Kita tidak berjuang di sini untuk membuktikan kewajipan berijtihad dalam fiqh umum kerana tajuk buku ini tidak merangkuminya, tetapi kita mewajibkan agar dakwah Islam mempunyai mujtahid yang memfatwakannya dalam isu-isu fiqh dakwah serta hubungannya bersama parti-parti, kerajaan-kerajaan dunia Islam, dan negara-negara kafir, di samping memfatwakannya dalam hal ehwal dalaman serta hukum-hukum yang mengawal hubungan pemimpin dakwah dengan pengikut mereka dalam kalangan para pendakwah. Hampir-hampir hari ini Yang Berbahagia Syeikh al-Qaraḍāwī menjadi mujtahid umum dalam fiqh dakwah yang kata-katanya menjadi pemutus muktamad! Asalnya para pemimpin sendirilah ahli ijtihad sebagai qiyas ke atas sifat ijtihad yang disyaratkan pada imam kaum Muslimin; namun darurat telah memaksa majoriti pendakwah menggugurkan syarat ini dalam perlembagaan jemaah dan mengharuskan pendahuluan orang bukan mujtahid—perkara ini menuntut agar para pemimpin mendapatkan bantuan seorang mujtahid yang berijtihad dan menyatakan secara tegas lagi yakin bahawa fatwa syarak dalam perkara-perkara baharu ialah sekian-sekian. Akan tetapi kerumitan hidup moden dari sudut lain mewajibkan langkah melangkaui kebergantungan kepada fatwa seorang mujtahid tunggal menuju penubuhan sebuah **majlis ijtihad bagi pengeluar fatwa dakwah** yang dianggotai oleh sejumlah fuqaha daripada pelbagai bidang kepakaran demi membentuk pandangan-pandangan kolektif yang diperkukuh oleh keputusan majlis-majlis syura; sementara kemudahan sivil yang tersedia pada hari ini serta rekaan-rekaan moden mampu melicinkan tugas majlis ijtihad ini. Kita telah pun menyaksikan kebingungan dan keraguan dalam kalangan ramai pemimpin serta fuqaha dakwah dalam mencatat, mematangkan, serta memuktamadkan pandangan-pandangan penting untuk memutuskan isu penyertaan pilihan raya parlimen, penyertaan dalam pemerintahan, berpakat dengan parti bukan Islam, dan seumpamanya—hinggakan ia memakan masa begitu panjang diiringi perdebatan serta ketakutan! Hal itu menjadikan penubuhan majlis ijtihad ini sebagai wasilah menghuraikan kemelut; malah sewajarnya kita menubuhkannya dengan segera kerana suasana dakwah kini semakin hangat, hampir mencapai kematangan, serta pengukuhan kuasa (*tamkīn*) kian dekat dengan izin Allah—justeru keperluan terhadap fatwa akan semakin meningkat, dan isu-isu baharu bakal muncul bagi dakwah mengikut kadar hubungan, aktiviti, cabaran, pelan, serta pendirian politik dan jihad yang diterokainya; keperluan itu tidak sekali-kali akan tertampung melainkan menerusi ijtihad kolektif yang berpusat pada majlis ijtihad tersebut."
             },
             {
               "type": "p",
@@ -13554,9 +13554,9 @@ window.USUL_IFTA_DATA = {
               "ar": "وَفِي هٰذِهِ الظَّوَاهِرِ مَا يُؤَيِّدُ مَا ذَهَبْنَا إِلَيْهِ مِنْ وُجُوبِ الْعِنَايَةِ بِالتَّرْبِيَةِ الْإِيمَانِيَّةِ إِلَىٰ جَانِبِ التَّوْعِيَةِ الْفِقْهِيَّةِ وَالتَّحْلِيلَاتِ السِّيَاسِيَّةِ، فَإِنَّ التَّرْبِيَةَ الْعَمِيقَةَ هِيَ مَظِنَّةُ اسْتِجَابَةِ الْمَجْمُوعِ لِلْقَائِدِ إِذَا رَأَى الِانْدِفَاعَ نَحْوَ الْمَجْهُولِ وَعَزَمَ عَلَىٰ رَفْضِ الْفَوْضَوِيَّةِ وَالْمُغَامَرَةِ وَجَزَمَ أَنْ يَلُوذَ بِمُفَادِ التَّخْطِيطِ."
             }
           ],
-          "summary": "Syeikh al-Rashid menasihatkan setiap mufti dakwah menelaah keempat-empat bahagian kitab ini selama empat jam sebelum mengeluarkan fatwa baharu, dan menyeru penubuhan segera **Majlis Ijtihad Fatwa Dakwah (*Majma‘ Fiqhī Da‘wī*)** secara kolektif yang bebas daripada kawalan kepimpinan gerakan sebagaimana pendirian merdeka sahabat Abū Dzarr al-Ghifārī dalam berfatwa (`Fatḥ al-Bārī`, `1/194`). Di bawah tajuk kecil *«Kata «Tidak» Kepimpinan Bergema Sebagai «Ya» yang Berkesedaran»* (`hlm. 341`), beliau menganalisis tekanan pendapat umum dalam krisis Syria dan Afghanistan berbanding keberanian kepimpinan Algeria berkata «Tidak» bagi mengelakkan kehancuran.",
+          "summary": "Syeikh al-Rashid menasihatkan setiap mufti dakwah menelaah keempat-empat bahagian buku ini selama empat jam sebelum mengeluarkan fatwa baharu, dan menyeru penubuhan segera **Majlis Ijtihad Fatwa Dakwah (*Majma‘ Fiqhī Da‘wī*)** secara kolektif yang bebas daripada kawalan kepimpinan gerakan sebagaimana pendirian merdeka sahabat Abū Dzarr al-Ghifārī dalam berfatwa (`Fatḥ al-Bārī`, `1/194`). Di bawah tajuk kecil *«Kata «Tidak» Kepimpinan Bergema Sebagai «Ya» yang Berkesedaran»* (`hlm. 341`), beliau menganalisis tekanan pendapat umum dalam krisis Syria dan Afghanistan berbanding keberanian kepimpinan Algeria berkata «Tidak» bagi mengelakkan kehancuran.",
           "keyPoints": [
-            "Mufti dakwah disyorkan mengimbas empat bahagian kitab ini selama 4 jam sebelum berfatwa bagi menyegarkan bukti dan kaitan tersembunyi.",
+            "Mufti dakwah disyorkan mengimbas empat bahagian buku ini selama 4 jam sebelum berfatwa bagi menyegarkan bukti dan kaitan tersembunyi.",
             "Menyeru penubuhan segera Majlis Ijtihad Kolektif (merujuk kedudukan semasa Syeikh al-Qaraḍāwī sebagai mujtahid umum dakwah) yang mesti bebas daripada penguasaan kepimpinan organisasi menurut manhaj Abū Dzarr al-Ghifārī RA.",
             "Tekanan emosi pendapat umum pernah memaksa kepimpinan dalam isu Syria dan Afghanistan, berbeza dengan keberanian pemimpin dakwah Algeria berkata «Tidak» yang terbukti benar melalui tarbiah keimanan mendalam."
           ]
@@ -13579,7 +13579,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Akhir sekali wahai pendakwah... Sesungguhnya aku tidak terlepas daripada kekeruhan duniawi sewaktu menulis himpunan kitab ini untukmu; namun pendorong dan penggerak utamanya tidak lain melainkan harapanku untuk menjadikannya sebahagian harga yang aku persembahkan demi memiliki sebidang tempat di syurga tempat aku menikmati nikmat abadi! Kerana hidupku amat melelahkan serta penuh dengan masalah-masalah yang memerah tenagaku; maka apabila engkau selesai menamatkan kitabku, doakanlah untukku dan ucapkanlah:"
+              "text": "Akhir sekali wahai pendakwah... Sesungguhnya aku tidak terlepas daripada kekeruhan duniawi sewaktu menulis himpunan buku ini untukmu; namun pendorong dan penggerak utamanya tidak lain melainkan harapanku untuk menjadikannya sebahagian harga yang aku persembahkan demi memiliki sebidang tempat di syurga tempat aku menikmati nikmat abadi! Kerana hidupku amat melelahkan serta penuh dengan masalah-masalah yang memerah tenagaku; maka apabila engkau selesai menamatkan bukuku, doakanlah untukku dan ucapkanlah:"
             },
             {
               "type": "quote",
@@ -13595,7 +13595,7 @@ window.USUL_IFTA_DATA = {
             },
             {
               "type": "p",
-              "text": "Akhir doa kami ialah segala puji bagi Allah Tuhan sekalian alam. Selawat dan salam Allah ke atas penghulu kami Nabi Muḥammad SAW serta ke atas ahli keluarga dan para sahabat Baginda seluruhnya. **Tamatlah kitab Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī fī Naẓariyyāt Fiqh al-Da‘wah al-Islāmiyyah, dan segala puji bagi Allah yang dengan nikmat-Nya sempurnalah segala kebaikan.**"
+              "text": "Akhir doa kami ialah segala puji bagi Allah Tuhan sekalian alam. Selawat dan salam Allah ke atas penghulu kami Nabi Muḥammad SAW serta ke atas ahli keluarga dan para sahabat Baginda seluruhnya. **Tamatlah buku Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī fī Naẓariyyāt Fiqh al-Da‘wah al-Islāmiyyah, dan segala puji bagi Allah yang dengan nikmat-Nya sempurnalah segala kebaikan.**"
             }
           ],
           "arabicBlocks": [
@@ -13626,13 +13626,13 @@ window.USUL_IFTA_DATA = {
           ],
           "summary": "Munajat penutup yang menyentuh hati daripada Syeikh Muḥammad Aḥmad al-Rashid: pengakuan ikhlas bahawa karya ini ditulis sebagai sebahagian mahar untuk meraih syurga dan ketenangan selepas hidup penuh mehnah, penganiayaan, dan fitnah pendengki, seraya memohon doa istighfar yang tulus daripada para pembaca selepas menunaikan solat—diakhiri dengan hamdalah, selawat, serta kolofon penamat Juzuk 4.",
           "keyPoints": [
-            "Pengarang berharap kitab ini menjadi sebahagian bayaran untuk mewarisi tempat teduh di antara empat sungai syurga selepas perjalanan hidup yang meletihkan.",
+            "Pengarang berharap buku ini menjadi sebahagian bayaran untuk mewarisi tempat teduh di antara empat sungai syurga selepas perjalanan hidup yang meletihkan.",
             "Permintaan mudah kepada para pembaca sebagai balasan ilmu: mendoakan keampunan dan ketenangan hati baginya di belakang solat fardu agar terus dikurniakan ilham ijtihad buat masa depan Islam."
           ]
         }
       ],
       "chapterSummary": {
-        "overview": "Penutup Juzuk 4 (`9` subtopik, `hlm. 333–343`) merumuskan falsafah penulisan kitab *Uṣūl al-Iftā’*, memantapkan kedudukannya sebagai sukatan tarbiyah, perancangan, dan catatan sejarah dakwah sedunia (`K.1–K.6`), menyarankan bacaan bersepadu siri *Iḥyā’ Fiqh al-Da‘wah* (`K.7`), serta melontarkan gagasan institusi kemuncak: **Majlis Ijtihad Kolektif (*Majma‘ Fiqhī Da‘wī*)** yang bebas merdeka (`K.8`) sebelum diakhiri munajat tulus pengarang memohon doa istighfar daripada pembaca (`K.9`).",
+        "overview": "Penutup Juzuk 4 (`9` subtopik, `hlm. 333–343`) merumuskan falsafah penulisan buku *Uṣūl al-Iftā’*, memantapkan kedudukannya sebagai sukatan tarbiyah, perancangan, dan catatan sejarah dakwah sedunia (`K.1–K.6`), menyarankan bacaan bersepadu siri *Iḥyā’ Fiqh al-Da‘wah* (`K.7`), serta melontarkan gagasan institusi kemuncak: **Majlis Ijtihad Kolektif (*Majma‘ Fiqhī Da‘wī*)** yang bebas merdeka (`K.8`) sebelum diakhiri munajat tulus pengarang memohon doa istighfar daripada pembaca (`K.9`).",
         "highlights": [
           "**Benteng Usul Menolak Manipulasi Maqāṣid (`K.2–K.3`)**: Menjawab aliran beriltizam longgar yang memuja *maqāṣid syar‘iyyah* secara dibuat-buat untuk menolak disiplin ilmu usul, serta memerangi amaran terangkatnya ilmu (*Fatḥ al-Bārī* `13/300`).",
           "**Kepimpinan Berintegrasi & Kurikulum Matan (`K.4–K.6`)**: Menetapkan tiga teras kepimpinan (iman mendalam, ilmu *al-Ṣiḥāḥ* & fiqh, prestasi tamadun) dan menyusun kaedah *al-asybāh wa al-naẓā’ir* serta pencerakinan *al-tajzi’ah al-taḥlīliyyah* demi membumikan slogan *«Setiap orang ialah faqih bagi dirinya sendiri»*.",
@@ -13645,7 +13645,7 @@ window.USUL_IFTA_DATA = {
   ],
   "executiveSummary": {
     "title": "Gambaran Keseluruhan Juzuk 4: al-Siyāsāt al-Da‘wiyyah al-Khārijiyyah",
-    "intro": "Juzuk Keempat kitab Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī membahaskan kerangka asas hubungan luar dan dasar politik dakwah Islamiyyah merentasi lima fasal utama (Fasal 36–40) serta penutup kitab (Khatimah), merangkumi 150 subtopik fihris pada halaman bercetak 5–342.",
+    "intro": "Juzuk Keempat buku Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī membahaskan kerangka asas hubungan luar dan dasar politik dakwah Islamiyyah merentasi lima fasal utama (Fasal 36–40) serta penutup kitab (Khatimah), merangkumi 150 subtopik fihris pada halaman bercetak 5–342.",
     "pillars": [
       {
         "code": "Fasal 36",
@@ -14271,7 +14271,7 @@ window.USUL_IFTA_DATA = {
       "id": "q74",
       "section": "Khatimah · hlm. 342",
       "ar": "فَإِنِّي لَمْ أَبْرَأْ مِنْ شَوَائِبَ دُنْيَوِيَّةٍ حِينَ كَتَبْتُ لَكَ هٰذِهِ الْمُدَوَّنَةَ، لٰكِنَّ الدَّافِعَ وَالْمُحَرِّكَ الرَّئِيسَ إِنَّمَا كَانَ مَا أَرَدْتُهُ مِنْ أَنْ أَجْعَلَهَا بَعْضَ الثَّمَنِ الَّذِي أُقَدِّمُهُ لِحِيَازَةِ بُقْعَةٍ مِنَ الْجَنَّةِ أَنْعَمُ فِيهَا مُخَلَّداً.",
-      "bm": "Sesungguhnya aku tidak terlepas daripada kekeruhan duniawi sewaktu menulis himpunan kitab ini untukmu; namun pendorong utamanya ialah harapanku menjadikannya sebahagian harga yang aku persembahkan demi memiliki sebidang tempat di syurga tempat aku menikmati nikmat abadi! (Syeikh Muḥammad Aḥmad al-Rashid)"
+      "bm": "Sesungguhnya aku tidak terlepas daripada kekeruhan duniawi sewaktu menulis himpunan buku ini untukmu; namun pendorong utamanya ialah harapanku menjadikannya sebahagian harga yang aku persembahkan demi memiliki sebidang tempat di syurga tempat aku menikmati nikmat abadi! (Syeikh Muḥammad Aḥmad al-Rashid)"
     },
     {
       "id": "q75",
@@ -14283,7 +14283,7 @@ window.USUL_IFTA_DATA = {
       "id": "q76",
       "section": "Fasal 36 · Fikr Siyasi · 36.14 · hlm. 35",
       "ar": "وَعَسَىٰ أَنْ يُحَقِّقَ هٰذَا الْكِتَابُ الشَّرْطَ الْأَوَّلَ مِنْ هٰذِهِ الثَّلَاثِ: شَرْطَ التَّنَاسُقِ النَّظَرِيِّ، فَهَاهُنَا مُحَاوَلَةٌ فِقْهِيَّةٌ مُتَنَاسِقَةٌ لِعَرْضِ نَظَرِيَّةٍ شَامِلَةٍ فِي الدَّعْوَةِ وَالْعَمَلِ السِّيَاسِيِّ.",
-      "bm": "Mudah-mudahan kitab ini merealisasikan syarat pertama daripada ketiga-tiga perkara tersebut iaitu syarat keselarasan teori; maka di sinilah tersaji suatu usaha fiqh yang tersusun rapi bagi membentangkan teori menyeluruh dalam dakwah dan gerak kerja politik."
+      "bm": "Mudah-mudahan buku ini merealisasikan syarat pertama daripada ketiga-tiga perkara tersebut iaitu syarat keselarasan teori; maka di sinilah tersaji suatu usaha fiqh yang tersusun rapi bagi membentangkan teori menyeluruh dalam dakwah dan gerak kerja politik."
     },
     {
       "id": "q77",
@@ -14397,7 +14397,7 @@ window.USUL_IFTA_DATA = {
       "id": "q95",
       "section": "Fasal 36 · Fikr Siyasi · 36.57 · hlm. 119",
       "ar": "وَنَقَلْنَا فِي «الْمَسَارِ» الْقَوْلَ الصَّرِيحَ لِابْنِ حَجَرٍ الْعَسْقَلَانِيِّ فِي مَعْرِضِ تَوْثِيقِهِ لِصَالِحِ بْنِ حَيٍّ مِنْ كَوْنِ الْخُرُوجِ مَذْهَباً قَدِيماً مَعْرُوفاً فِي السَّلَفِ، وَإِنَّمَا صَارَ الْمَنْعُ بَعْدَئِذٍ حِينَ كَثُرَتِ الدِّمَاءُ سَدّاً لِلذَّرِيعَةِ، وَأَمَّا فِي أَصْلِ الْمَنْطِقِ الشَّرْعِيِّ فَهُوَ سَائِغٌ.",
-      "bm": "Kami juga telah menukilkan dalam kitab al-Masār kalam terang Ibnu Ḥajar al-‘Asqalānī sewaktu beliau menilai thiqah perawi Ṣāliḥ bin Ḥayy bahawa menentang penguasa (al-khurūj) merupakan satu mazhab silam yang masyhur dalam kalangan salaf; larangan hanya berlaku sesudah itu apabila banyak tertumpah darah demi menutup pintu kerosakan (sadd al-dzarī‘ah), manakala pada asal mantik syarak ia memang diharuskan."
+      "bm": "Kami juga telah menukilkan dalam buku al-Masār kalam terang Ibnu Ḥajar al-‘Asqalānī sewaktu beliau menilai thiqah perawi Ṣāliḥ bin Ḥayy bahawa menentang penguasa (al-khurūj) merupakan satu mazhab silam yang masyhur dalam kalangan salaf; larangan hanya berlaku sesudah itu apabila banyak tertumpah darah demi menutup pintu kerosakan (sadd al-dzarī‘ah), manakala pada asal mantik syarak ia memang diharuskan."
     },
     {
       "id": "q96",
@@ -14721,19 +14721,19 @@ window.USUL_IFTA_DATA = {
       "id": "q149",
       "section": "Khatimah · K.3 · hlm. 334",
       "ar": "كَمَا يُرَادُ لِهٰذَا الْكِتَابِ أَنْ يَكُونَ اسْتِفْزَازاً لِقَابِلِيَّاتِ الدُّعَاةِ الْقِيَادِيِّينَ فِي الِاجْتِهَادِ، وَمُحَاوَلَةً لِدَفْعِ قَدَرِ الْجَهْلِ وَالْقَوْلِ بِالظَّنِّ وَالرُّكُونِ إِلَىٰ التَّقْلِيدِ بِقَدَرِ الْعِلْمِ وَالِاسْتِدْلَالِ بِالسُّنَّةِ وَتَجْرِيبِ الِاسْتِنْبَاطِ الْحُرِّ.",
-      "bm": "Turut dihajatkan agar kitab ini menjadi perangsang kepada bakat-bakat para pendakwah berstatus pimpinan dalam berijtihad, serta usaha menolak takdir kejahilan, berfatwa mengikut sangkaan, dan bersandar kepada taklid melalui takdir ilmu, pendalilan berteraskan Sunnah, dan latihan istinbat yang merdeka."
+      "bm": "Turut dihajatkan agar buku ini menjadi perangsang kepada bakat-bakat para pendakwah berstatus pimpinan dalam berijtihad, serta usaha menolak takdir kejahilan, berfatwa mengikut sangkaan, dan bersandar kepada taklid melalui takdir ilmu, pendalilan berteraskan Sunnah, dan latihan istinbat yang merdeka."
     },
     {
       "id": "q150",
       "section": "Khatimah · K.5 · hlm. 335",
       "ar": "وَمِنْ أَجْلِ هٰذِهِ الْإِمْلَاءَاتِ، وَتَرْسِيخاً لِهٰذِهِ الْمَشَاعِرِ وَرُوحِ التَّأْصِيلِ، فَإِنِّي أَقْتَرِحُ أَنْ يَكُونَ هٰذَا الْكِتَابُ كِتَاباً مَنْهَجِيّاً فِي الْأَوْسَاطِ الدَّعْوِيَّةِ.",
-      "bm": "Berpaksikan tuntutan-tuntutan tersebut serta demi mengukuhkan perasaan ini dan roh pembinaan asas (ta’ṣīl), aku mencadangkan agar kitab ini dijadikan kitab sukatan manhaj dalam kalangan penggerak dakwah."
+      "bm": "Berpaksikan tuntutan-tuntutan tersebut serta demi mengukuhkan perasaan ini dan roh pembinaan asas (ta’ṣīl), aku mencadangkan agar buku ini dijadikan kitab sukatan manhaj dalam kalangan penggerak dakwah."
     },
     {
       "id": "q151",
       "section": "Khatimah · K.5 · hlm. 335",
       "ar": "كَمَا إِنَّ الْكِتَابَ كِتَابُ تَرْبِيَةٍ أَيْضاً، يُعَلِّمُ الدُّعَاةَ التَّقْوَىٰ فِي مَعْنَاهَا التَّفْصِيلِيِّ التَّطْبِيقِيِّ، وَيُوَجِّهُهُمْ نَحْوَ الْعِزَّةِ، وَيَغْرِسُ فِي أَعْمَاقِهِمُ الْفِكْرَ الْمَنْهَجِيَّ وَالْقُدْرَةَ الْمَنْطِقِيَّةَ، وَهَلْ يَكُونُ امْتِيَازُنَا عَنْ عَامَّةِ النَّاسِ إِلَّا بِمِثْلِ ذٰلِكَ؟",
-      "bm": "Demikian juga kitab ini ialah kitab tarbiah: ia mengajar para pendakwah erti takwa dalam maknanya yang terperinci lagi praktikal, mengarahkan mereka ke arah kemuliaan diri, serta menanam ke dalam lubuk jiwa mereka pemikiran bermanahj dan keupayaan berfikir secara mantik—dan bukankah kelebihan kita mengatasi orang ramai hanyalah dengan perkara sebegini?"
+      "bm": "Demikian juga buku ini ialah kitab tarbiah: ia mengajar para pendakwah erti takwa dalam maknanya yang terperinci lagi praktikal, mengarahkan mereka ke arah kemuliaan diri, serta menanam ke dalam lubuk jiwa mereka pemikiran bermanahj dan keupayaan berfikir secara mantik—dan bukankah kelebihan kita mengatasi orang ramai hanyalah dengan perkara sebegini?"
     },
     {
       "id": "q152",
@@ -16677,7 +16677,7 @@ window.USUL_IFTA_DATA = {
         "Membatalkan semua perbahasan siasah dalam siri *Iḥyā’ Fiqh al-Da‘wah*"
       ],
       "answer": 1,
-      "explain": "Pada hlm. 333 (`K.2`), pengarang menegaskan kitab ini ialah reaksi tuntas terhadap golongan yang cuba meloloskan diri daripada kelaziman syarak dengan menjadikan slogan pembaharuan dan *maqāṣid* sebagai pengganti kepada neraca ilmu usul."
+      "explain": "Pada hlm. 333 (`K.2`), pengarang menegaskan buku ini ialah reaksi tuntas terhadap golongan yang cuba meloloskan diri daripada kelaziman syarak dengan menjadikan slogan pembaharuan dan *maqāṣid* sebagai pengganti kepada neraca ilmu usul."
     },
     {
       "chapterGroup": "f40k",
@@ -20029,7 +20029,7 @@ window.USUL_IFTA_DATA = {
     {
       "num": 493,
       "section": "fasal39",
-      "text": "Al-Ḥāzimī, al-I‘tibār fī al-Nāsikh wa al-Mansūkh min al-Ātsār, hlm. 174. Catatan pengarang: Aku melihat dalam kitab ini terdapat banyak faedah walaupun kecil saiznya, dan aku berpesan kepada para penuntut ilmu agar menekuninya.",
+      "text": "Al-Ḥāzimī, al-I‘tibār fī al-Nāsikh wa al-Mansūkh min al-Ātsār, hlm. 174. Catatan pengarang: Aku melihat dalam buku ini terdapat banyak faedah walaupun kecil saiznya, dan aku berpesan kepada para penuntut ilmu agar menekuninya.",
       "ar": "الِاعْتِبَارُ فِي النَّاسِخِ وَالْمَنْسُوخِ مِنَ الْآثَارِ لِلْحَازِمِيِّ، ص ١٧٤. وَرَأَيْتُ فِي هَذَا الْكِتَابِ فَوَائِدَ جَمَّةً عَلَىٰ صِغَرِ حَجْمِهِ، وَأَنَا أُوصِي طُلَّابَ الْعِلْمِ بِهِ."
     },
     {
@@ -20412,7 +20412,7 @@ window.USUL_IFTA_DATA = {
     "positioning": {
       "heading": "Kedudukan Strategik Uṣūl al-Iftā’ Juzuk 4: Menyatukan Semula ILMU Usul dengan KUASA Siasah",
       "paragraphs": [
-        "Sekiranya tetralogi asas Syeikh al-Rashid membina titik tolak fikrah (*al-Munṭalaq*), sistem imuniti tarbiyah dan kawalan risiko dalaman (*al-‘Awā’iq*), enjin kesucian batin serta komuniti rabbani (*al-Raqā’iq*), dan seni bina dasar serta perancangan kuasa (*al-Masār*), maka kitab *Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī (Juzuk 4: al-Siyāsāt al-Da‘wiyyah al-Khārijiyyah)* berperanan sebagai **Kanun Usul dan Enjin Fatwa Dasar Luar** bagi keseluruhan gagasan tersebut.",
+        "Sekiranya tetralogi asas Syeikh al-Rashid membina titik tolak fikrah (*al-Munṭalaq*), sistem imuniti tarbiyah dan kawalan risiko dalaman (*al-‘Awā’iq*), enjin kesucian batin serta komuniti rabbani (*al-Raqā’iq*), dan seni bina dasar serta perancangan kuasa (*al-Masār*), maka buku *Uṣūl al-Iftā’ wa al-Ijtihād al-Taṭbīqī (Juzuk 4: al-Siyāsāt al-Da‘wiyyah al-Khārijiyyah)* berperanan sebagai **Kanun Usul dan Enjin Fatwa Dasar Luar** bagi keseluruhan gagasan tersebut.",
         "Ia menjawab punca akar kejatuhan pasca-1924 serta lompong Abad Pertama Kebangkitan Islam (1924–2024)—iaitu terpisahnya ilmu usul daripada pengurusan kuasa sehingga gerakan dakwah terperangkap sama ada dalam kejumudan taklid, kegopohan emosi tanpa neraca fiqh, mahupun pelonggaran prinsip atas nama *maqāṣid* untuk meruntuhkan nas syarak. Melalui 150 subtopik merentasi Fasal 36 hingga Khatimah, Juzuk 4 membekalkan kaedah istinbat sebenar untuk membina **Ummah Fadhilah (UM)**, memperkukuh **Kuasa Nasional (KN)**, dan merintis **Peradaban Baru Islam (PBI)**."
       ]
     },
