@@ -1,4 +1,4 @@
-const CACHE_NAME = 'usul-ifta-juz4-v76-translit-drawer-r2-pbi-buku-infaq';
+const CACHE_NAME = 'usul-ifta-juz4-v76-translit-drawer-r2-pbi-buku-infaq-v2';
 const CORE_ASSETS = [
   './images/qr-infaq-duitnow.jpg',
   './',
